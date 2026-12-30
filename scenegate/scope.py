@@ -11,7 +11,7 @@ EXPECT = {  # type: (required fields, optional fields)
     "moved": ({"object", "by"}, {"tolerance", "frame"}),
     "unmoved": ({"object"}, {"tolerance", "frame"}),
     "gap": ({"object", "other", "axis", "value"}, {"tolerance", "frame"}),
-    "follows": ({"object", "control"}, set()),
+    "follows": ({"object", "control"}, {"rigid"}),
     "independent": ({"object", "control"}, set()),
     "exists": ({"object"}, set()),
     "absent": ({"object"}, set()),
@@ -115,6 +115,15 @@ def validate(scope, before):
     if problems:
         raise ScopeError("\n".join(problems))
     return clean
+
+
+def merge(old, more, before):
+    """A locked scope plus an amendment. Rules are only added. Expectations are replaced when given."""
+    data = {**old, **{k: old[k] + more.get(k, []) for k in ("change", "add", "remove")}}
+    if more.get("expect"):
+        data["expect"] = more["expect"]
+    data.pop("amended", None)
+    return validate(data, before)
 
 
 def extra_frames(scope):

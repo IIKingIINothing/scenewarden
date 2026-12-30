@@ -226,18 +226,24 @@ def stored():
     return blocks, links
 
 
-def final_shape(evaluated):
+def final_shape(evaluated, scale):
+    """Local signature of the final surface, and its true world bounds, which corners of a turned box overstate."""
     if evaluated.type not in {"MESH", "CURVE", "SURFACE", "FONT", "META"}:
-        return None
+        return None, None
     try:
         mesh = evaluated.to_mesh()
     except RuntimeError:
-        return None
+        return None, None
     if mesh is None:
-        return None
-    result = [*spread(array(mesh.vertices, "co", 3).reshape(-1, 3)), len(mesh.polygons)]
+        return None, None
+    points = array(mesh.vertices, "co", 3).reshape(-1, 3)
+    result, box = [*spread(points), len(mesh.polygons)], None
+    if len(points):
+        m = np.array(evaluated.matrix_world)
+        world = (points @ m[:3, :3].T + m[:3, 3]) * scale
+        box = [world.min(0).tolist(), world.max(0).tolist()]
     evaluated.to_mesh_clear()
-    return result
+    return result, box
 
 
 def tips(matrix, scale):
@@ -253,7 +259,7 @@ def world_box(evaluated, scale):
     return [[f(c[i] for c in corners) * scale for i in range(3)] for f in (min, max)]
 
 
-def pose(scene, scale, shapes):
+def pose(scene, scale):
     graph = bpy.context.evaluated_depsgraph_get()
     rows = {}
     for obj in scene.objects:
@@ -262,16 +268,18 @@ def pose(scene, scale, shapes):
                "hidden": [ev.hide_render, not obj.visible_get()]}
         if obj.type == "ARMATURE":
             row["bones"] = {b.name: tips(ev.matrix_world @ b.matrix, scale) for b in ev.pose.bones}
-        if shapes:
-            row["shape"] = final_shape(ev)
+        row["shape"], box = final_shape(ev, scale)
+        row["box"] = box or row["box"]
         rows[key(obj)] = row
     copies = {}
     for inst in graph.object_instances:
         if inst.is_instance and inst.parent:
-            copies.setdefault(key(inst.parent.original), []).append(inst.matrix_world.translation[:])
-    for name, where in copies.items():
+            box = [inst.matrix_world @ Vector(c) for c in inst.object.bound_box]
+            copies.setdefault(key(inst.parent.original), {}).setdefault(
+                key(inst.object.original), []).extend(c[:] for c in box)
+    for name, shown in copies.items():
         if name in rows:
-            rows[name]["copies"] = spread(np.array(where) * scale)
+            rows[name]["copies"] = {n: spread(np.array(points) * scale) for n, points in shown.items()}
     return rows
 
 
@@ -436,7 +444,7 @@ def main():
     faults, posed = broken(), {}
     for f in wanted or frames(scene):
         scene.frame_set(f)
-        posed[str(f)] = pose(scene, scale, shapes=True)
+        posed[str(f)] = pose(scene, scale)
     scene.frame_set(now)
     result = {"blender": bpy.app.version_string, "scale": scale, "frame": now, "scene": key(scene),
               "stored": blocks, "links": links, "broken": faults, "posed": posed,

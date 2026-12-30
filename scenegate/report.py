@@ -59,7 +59,9 @@ def write(job, pictures=True):
          "not checked" if r["ok"] else "stopped with an error") +
         f"</td><td><a href=\"{r['script']}\">script</a></td></tr>" for r in job.rows if r["event"] == "attempt")
     done = job.last("approve", "reject")
-    verdict = "The edit stayed inside its scope and did what it promised" if result["verdict"] == "PASS" \
+    amended = [f"{r['reason']} ({json.dumps(r['added'])[:300]})" for r in job.rows if r["event"] == "amend"]
+    verdict = "The edit passes, after the AI changed its own scope. Read the changes below" \
+        if result["verdict"] == "REVIEW" else "The edit stayed inside its scope and did what it promised" if result["verdict"] == "PASS" \
         else f"{len(bad)} problems. Approving this overrides the checker"
     page = f"""<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
 <title>{escape(job.info['request'][:70])}</title><style>{STYLE}</style><main>
@@ -72,6 +74,7 @@ def write(job, pictures=True):
 <h2>Would break when the scene is used</h2><p class="soft">Found by nudging every part that others depend on, before and after the edit.</p>{items(later)}
 <h2>What was promised, as measured</h2>{items([('Met: ' if c['ok'] else 'Not met: ') + c['text'] for c in result['expectations']])}
 <h2>What the edit was allowed to touch</h2><p class="soft">The AI wrote this before editing. Check that it matches the request.</p>{items(allowed)}
+{'<h2>Changes the AI made to its scope</h2>' + items(amended) if amended else ''}
 <h2>Expected consequences and notes</h2>{items(notes[:40])}
 <h2>Attempts</h2><table><tr><th>No.</th><th>Started from</th><th>Result</th><th></th></tr>{tries}</table>
 <h2>The accepted script</h2><pre>{escape(current.with_suffix('.py').read_text(encoding='utf8'))}</pre>

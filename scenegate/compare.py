@@ -121,7 +121,8 @@ class Review:
                 self.add("unmet", full(item.get("object", item.get("block", ""))), text)
         self.findings.sort(key=lambda f: (ORDER.index(f["kind"]), f["name"]))
         bad = sum(f["violation"] for f in self.findings)
-        return {"verdict": "FAIL" if bad else "PASS", "violations": bad,
+        verdict = "FAIL" if bad else "REVIEW" if self.scope.get("amended") else "PASS"
+        return {"verdict": verdict, "violations": bad,
                 "findings": self.findings, "expectations": self.checks}
 
     def members(self):
@@ -174,6 +175,8 @@ class Review:
                     for part in self.swapped(a, b) if p == "data" else [aspect(p)]:
                         groups[part].append(p)
                 for part, items in groups.items():
+                    if all(p.startswith('["') for p in items) and self.allows(name, "settings", "animation"):
+                        continue  # a custom property may be listed as either
                     if not self.allows(name, part):
                         self.outside(name, part, items, a, b)
             elif kind == "collection":
@@ -262,7 +265,7 @@ class Review:
         for name in self.objects:
             if name not in self.after["stored"]:
                 continue
-            worst, shape, hidden, where = 0, False, False, None
+            worst, shape, hidden, where, shown = 0, False, False, None, set()
             for f in frames:
                 a, b = self.before["posed"][f].get(name), self.after["posed"][f].get(name)
                 if a is None or b is None:
@@ -274,9 +277,14 @@ class Review:
                         move = max(move, *(math.dist(p, q) for p, q in zip(tips, b["bones"][bone])))
                 if move > worst:
                     worst, where = move, f
-                shape |= not alike(a.get("shape"), b.get("shape")) or \
-                    not alike(a.get("copies"), b.get("copies"))
+                shape |= not alike(a.get("shape"), b.get("shape"))
+                one, two = a.get("copies", {}), b.get("copies", {})
+                if worst <= TOLERANCE_M:  # an instancer that moved takes everything it shows along
+                    shown |= {n for n in {**one, **two} if not alike(one.get(n), two.get(n))}
                 hidden |= a["hidden"] != b["hidden"]
+            if shown and not self.allows(name, "geometry", "settings") and not any(map(self.allows_shared, shown)):
+                self.add("shared", name, f"{label(name)} shows copies of {', '.join(map(label, sorted(shown)[:4]))}, "
+                         "which changed there too. Give the edited place its own copy")
             if worst <= TOLERANCE_M and not shape and not hidden:
                 continue
             causes = {u for u in self.upstream(name) if u in self.touched or u not in self.after["stored"]
@@ -284,7 +292,7 @@ class Review:
             carried = causes and name not in self.touched and all(
                 self.any_change_ok(c) or not c.startswith("object:") for c in causes)
             say = []
-            if worst > TOLERANCE_M and not self.allows(name, "transform"):
+            if worst > TOLERANCE_M and not self.allows(name, "transform", "animation", "relations"):
                 say.append(f"ended up {worst * 1000:.1f} mm from where it was" +
                            (f" at frame {where}" if len(frames) > 1 else ""))
             if shape and not self.allows(name, "geometry", "modifiers"):
@@ -392,6 +400,7 @@ def expectation(e, before, after):
         return ok, f"{label(name)} {'exists' if ok else 'does not exist'}"
     if kind == "setting":
         block = full(e["block"])
+        e = {**e, "path": known_path(after["stored"].get(block, {}), e["path"])}
         value = after["stored"].get(block, {}).get(e["path"], "(absent)")
         ok = value == e["value"] or type(value) in (int, float) and type(e["value"]) in (int, float) \
             and abs(value - e["value"]) <= tolerance
@@ -401,7 +410,7 @@ def expectation(e, before, after):
     if kind in ("follows", "independent"):
         control = full(e["control"])
         row = after["responses"].get(control, {}).get(name)
-        ok = bool(row and row[0] == "rigid") if kind == "follows" else row is None
+        ok = bool(row and (row[0] == "rigid" or not e.get("rigid"))) if kind == "follows" else row is None
         state = "does not move" if row is None else "moves rigidly" if row[0] == "rigid" else "moves partly"
         return ok, f"{label(name)} {state} with {label(control)}"
     if kind == "color":
@@ -444,6 +453,16 @@ def expectation(e, before, after):
         f"{label(name)} moved by {[round(v, 4) for v in moved]} m, expected {goal}"
 
 
+def known_path(facts, path):
+    """Accept the usual Python spelling of a path, such as a bare custom property or quoted keys."""
+    if path in facts:
+        return path
+    for guess in (f'["{path}"]', re.sub(r'\[(["\'])(.*?)\1\]', r"[\2]", path)):
+        if guess in facts:
+            return guess
+    return path
+
+
 def object_colors(stored, name):
     """Base colours of the principled shaders this object shows."""
     out = []
@@ -452,6 +471,84 @@ def object_colors(stored, name):
             mat = stored.get(value["ref"], {})
             out += [v for p, v in mat.items() if "nodes[" in p and p.endswith("inputs[Base Color].default_value")]
     return out
+
+
+def briefing(before, scope):
+    """What an editor should know about the things a scope names, before touching them."""
+    stored, users, lines = before["stored"], Review._users(before), []
+    wanted = [c["name"] for c in scope["change"]] + scope["remove"]
+    named = [n for n in stored if any(matches(n, w) for w in wanted)]
+    inside = lambda n: any(matches(n, w) for w in wanted)
+    shared = {full(c["name"]) for c in scope["change"] if c["shared"]}
+    few = lambda names: ", ".join(map(label, sorted(names)[:5])) + (f" and {len(names) - 5} more" if len(names) > 5 else "")
+    grouped = defaultdict(list)
+
+    def say(text, who=None):
+        """Lines that differ only in who they are about become one line."""
+        if text not in grouped:
+            lines.append(text)
+        if who not in grouped[text]:
+            grouped[text].append(who)
+
+    def about(name, *aspects):
+        return any(matches(name, c["name"]) and {"any", *aspects} & set(c["aspects"]) for c in scope["change"])
+    for name in named:
+        data = stored[name]
+        refs = {r for _, r in before["links"].get(name, [])}
+        for block in sorted({name, *refs, *(q for r in refs if r.startswith("mesh:") for _, q in before["links"].get(r, []))}):
+            if block.startswith("object:") or block in shared:
+                continue
+            if block != name and not about(name, "material", *([] if block.startswith("material:") else ["geometry"])):
+                continue
+            others = {u for u in users(block) if not inside(u)}
+            if others:
+                say(f"{label(block)} is also used by {few(others)}. Changing it changes them")
+        if not name.startswith("object:"):
+            for other, links in before["links"].items():
+                for path, target in links:
+                    if target == name and ".driver." in path:
+                        say(f"{{}} has a driver that reads {label(name)}", other)
+            continue
+        for other, links in before["links"].items():
+            if other.startswith(("scene:", "collection:")) or other == name:
+                continue
+            for path, target in links:
+                if target != name:
+                    continue
+                if path == "parent":
+                    kind = stored[other].get("parent_type")
+                    if kind not in (None, "OBJECT"):
+                        say(f"{label(other)} is parented to {label(name)} by {kind.lower()} {stored[other].get('parent_bone', '')}".strip())
+                elif "constraints[" in path:
+                    say(f"{{}} has a constraint, {path.split('constraints[')[1].split(']')[0]}, aimed at {label(name)}", other)
+                elif "modifiers[" in path:
+                    say(f"{{}} has a modifier, {path.split('modifiers[')[1].split(']')[0]}, that uses {label(name)}", other)
+                elif "driver" in path:
+                    read = sorted({v for p, v in stored[other].items() if p.startswith(path.rsplit(".", 1)[0] + ".")
+                                   and p.endswith("data_path") and v})
+                    say(f"{{}} has a driver that reads {label(name)}" +
+                        (f" ({', '.join(map(str, read))})" if read else ""), other)
+        moves = before["responses"].get(name, {})
+        if moves:
+            say(f"Moving {label(name)} also moves {few(set(moves))}")
+        for control, rows in before["responses"].items():
+            if "|" in control and name in rows:
+                owner, path = control.split("|", 1)
+                say(f"{label(name)} answers to {label(owner)} {path}, which also changes {few(set(rows) - {name}) or 'nothing else'}")
+        for p, v in data.items():
+            if p.startswith("modifiers[") and p.endswith(("use_mirror_x", "use_axis", "].count")):
+                mod = p.split("[")[1].split("]")[0]
+                say(f"{{}} has a modifier, {mod}, that repeats it. Check which copies the request means", name)
+        moving = sorted(p for p, v in data.items() if v == "(animated or driven)")
+        if moving:
+            say(f"{label(name)} has animated or driven {', '.join(moving[:4])}. A value set there is overwritten")
+        if any(p.startswith("constraints[") for p in data):
+            say(f"{label(name)} is held by constraints: {', '.join(sorted({p.split('[')[1].split(']')[0] for p in data if p.startswith('constraints[')}))}")
+        shows = {n for n, row in before["posed"][str(before["frame"])].items() if name in row.get("copies", {}) and not inside(n)}
+        if shows:
+            say(f"{few(shows)} show copies of {label(name)}. Changing it changes every copy")
+    return [t if None in grouped[t] else t.replace("{} has", "{} have" if len(grouped[t]) > 1 else "{} has")
+            .replace("{}", few(grouped[t]), 1) for t in lines]
 
 
 def review(before, after, scope):

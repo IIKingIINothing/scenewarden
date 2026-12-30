@@ -8,14 +8,15 @@ import sys
 
 from . import __version__
 from .blender import BlenderError
-from .cli import feedback
+from .cli import explain, feedback
 from .job import Job, JobError, inventory
 from .report import write
 from .scope import ASPECTS, EXPECT, SCHEMA, ScopeError
 
-GUIDE = f"""Edit a Blender scene safely. Order: begin, list and inspect, lock, edit (repeat until it
-passes), review. Lock a scope before editing. It says which objects may change and in which respects,
-and what must be measurably true afterwards. It cannot be widened, so look first. Aspects:
+GUIDE = f"""Edit a Blender scene safely. Order: begin, list and inspect, preview, lock, edit (repeat until it
+passes), review. A scope says which objects may change and in which respects, and what must be
+measurably true afterwards. Preview it first: that names hidden links and measures each expectation
+now. If a locked scope turns out wrong, amend it with a reason, and the person will see that. Aspects:
 {', '.join(sorted(ASPECTS))}. Expectation types: {', '.join(sorted(EXPECT))}. Metres, world axes.
 An edit script is Python with bpy. It must not save or open files. If the edit cannot be done inside
 the scope, say so to the person: they can start a new job."""
@@ -36,7 +37,8 @@ SCOPE = {"type": "object", "required": ["schema", "expect"], "properties": {
 
 
 def _tool(name, text, needs, **fields):
-    kinds = {"text": {"type": "string"}, "flag": {"type": "boolean"}, "scope": SCOPE}
+    kinds = {"text": {"type": "string"}, "flag": {"type": "boolean"}, "scope": SCOPE,
+             "change": {**SCOPE, "required": []}}
     return {"name": name, "description": text, "inputSchema": {
         "type": "object", "required": needs, "properties": {k: kinds[v] for k, v in fields.items()}}}
 
@@ -48,6 +50,10 @@ TOOLS = [
           ["folder"], folder="text", pattern="text"),
     _tool("inspect", "Run Python that prints what it finds. Its changes are thrown away.",
           ["folder", "code"], folder="text", code="text", original="flag"),
+    _tool("preview", "Show what depends on the parts a scope names, and measure its expectations now.",
+          ["folder", "scope"], folder="text", scope="scope"),
+    _tool("amend", "Widen a locked scope or replace its expectations. Recorded and shown to the person.",
+          ["folder", "scope", "reason"], folder="text", scope="change", reason="text"),
     _tool("lock", "Fix the scope of the edit. This can be done once.", ["folder", "scope"],
           folder="text", scope="scope"),
     _tool("edit", "Run an edit script on the latest attempt and check the whole scene.",
@@ -68,8 +74,12 @@ def call(name, a, blender):
         ok, text = job.inspect(a["code"], a.get("original", False))
         return text if ok else f"The script stopped with an error:\n{text}"
     if name == "lock":
-        job.lock(a["scope"])
-        return "Scope locked."
+        return explain(*job.lock(a["scope"])) + "\nScope locked."
+    if name == "preview":
+        return explain(*job.preview(a["scope"]))
+    if name == "amend":
+        job.amend(a["scope"], a["reason"])
+        return "Amended. The person will see this change and its reason."
     if name == "edit":
         row = job.edit(a["code"], a.get("fresh", False))
         if not row["ok"]:

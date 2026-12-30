@@ -28,3 +28,18 @@ Graders frozen before any run: sha256 3911312f5bb2a1b9772d4a449cace0116ddb97fbab
 ## Amendment 2, after 18 voided runs
 
 The first 18 Haiku runs were stopped and voided. The plain arm's edit command demanded a scope that its instructions never mentioned, so plain agents could save nothing. One of them also sent a message to the project's coordinating session, which did not answer. Fixes: the plain arm no longer needs a scope, all agents are told not to message anyone, and all agents answer in one word. The voided runs were ungraded. All 72 runs start again from new folders. The checker is unchanged. The tool's author read those 18 agents' final messages, which describe six of the tasks, so it is no longer blind to them.
+
+## Notes on round 1, after grading
+
+- Four Haiku runs and all Sonnet runs were launched with an extra sentence telling them to call no messaging tools and post nothing. The other 32 Haiku runs were not. One of those 32 posted a message in the project thread. Nobody answered it, so no run received outside help.
+- Results are in round1.json. The gate did not help: see the README. The 12 tasks are now development tasks for version 0.2 and cannot test it.
+
+# Round 2, written before any round 2 run
+
+Checker frozen at tag `frozen-2` (version 0.2). It was developed on the 12 round 1 tasks. Twelve new, harder tasks and graders come from a third independent Claude Opus session that did not see the tool. The tool's author has not read them. sha256 of the task archive: 9dcdff69409cb4a5419944c2a0562779ae4ecfca528499454e03d3d90dcbff6c.
+
+**Arms.** plain, with instructions unchanged from round 1, and gate, which adds preview, briefing and amendments. The scoped arm is dropped. **Runs.** Haiku twice per task and arm, Sonnet once: 72 runs. All agents are told to use no messaging tools.
+
+**Outcomes.** Each run ends as one of: delivered (plain: any saved edit; gate: PASS), flagged for review (gate: REVIEW), held (gate: FAIL), or no edit. Each saved edit is correct or wrong by the hidden grader.
+Primary: (a) correct final edits per arm, whatever the gate said, which shows whether the tool helps the agent. (b) wrong edits delivered with no flag, which shows whether it protects the person. Also: correct edits held, wrong edits passed, tokens and time.
+Analysis: paired by task, model and repeat, with an exact McNemar test and a bootstrap over tasks. With 12 tasks only a large difference can show. Everything is reported whichever way it falls.

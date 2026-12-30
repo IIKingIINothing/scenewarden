@@ -86,32 +86,60 @@ class Job:
 
     @property
     def scope(self):
-        row = self.last("scope")
-        return row["scope"] if row else None
+        """The scope in force. Once amended after an edit it says so, and a PASS becomes a REVIEW."""
+        row = self.last("scope", "amend")
+        if not row:
+            return None
+        return {**row["scope"], "amended": True} if row["event"] == "amend" else row["scope"]
 
     def open(self):
         done = self.last("approve", "reject")
         if done:
             raise JobError(f"This job was already closed: {done['event']}")
 
-    def lock(self, scope):
-        """Fix what the edit may touch before anything is edited. It cannot be widened later."""
-        self.open()
-        if self.scope:
-            raise JobError("The scope is already locked. A person can start a new job with another one")
+    def prepare(self, clean):
+        """Read any extra frames the expectations need, then measure every expectation now."""
         before = self.before
-        clean = scopes.validate(scope, before)
         frames = [f for f in scopes.extra_frames(clean) if str(f) not in before["posed"]]
         if frames:
             wanted = sorted({*map(int, before["posed"]), *frames})
             before = blender.snapshot(self.blender, self.folder / "original.blend", wanted,
                                       trust=self.info["trust"])
             (self.folder / "before.json").write_text(json.dumps(before), encoding="utf8")
-        already = [compare.expectation(e, before, before) for e in clean["expect"]]
-        if all(ok for ok, _ in already):
+        return before, [compare.expectation(e, before, before) for e in clean["expect"]]
+
+    def preview(self, scope):
+        """What a scope means before it is locked: hidden links, and each promise as measured now."""
+        clean = scopes.validate(scope, self.before)
+        before, measured = self.prepare(clean)
+        return compare.briefing(before, clean), measured
+
+    def lock(self, scope):
+        """Fix what the edit may touch before anything is edited."""
+        self.open()
+        if self.scope:
+            raise JobError("The scope is already locked. Use amend, which marks the edit for review")
+        clean = scopes.validate(scope, self.before)
+        before, measured = self.prepare(clean)
+        if all(ok for ok, _ in measured):
             raise JobError("Every expectation is already true before the edit, so they cannot show "
-                           "that it happened:\n" + "\n".join(t for _, t in already))
-        return self.log("scope", scope=clean)
+                           "that it happened:\n" + "\n".join(t for _, t in measured))
+        self.log("scope", scope=clean)
+        return compare.briefing(before, clean), measured
+
+    def amend(self, more, reason):
+        """Widen the scope or replace the expectations, on the record. A person sees every amendment."""
+        self.open()
+        if not self.scope:
+            raise JobError("Lock a scope first")
+        if not reason.strip():
+            raise JobError("An amendment needs a reason")
+        if not isinstance(more, dict) or set(more) - {"schema", "change", "add", "remove", "expect"}:
+            raise JobError("An amendment may hold change, add, remove and expect")
+        clean = scopes.merge(self.scope, more, self.before)
+        self.prepare(clean)
+        return self.log("amend", scope=clean, added={k: v for k, v in more.items() if k != "schema"},
+                        reason=reason)
 
     def current(self):
         row = next((r for r in reversed(self.rows) if r["event"] == "attempt" and r["ok"]), None)
@@ -152,7 +180,8 @@ class Job:
         current = self.current()
         if current.name == "original.blend":
             raise JobError("There is no edit to check yet")
-        stored = current.with_suffix(".check.json")
+        number = sum(r["event"] == "amend" for r in self.rows)
+        stored = current.with_suffix(f".check{number or ''}.json")
         if stored.exists():
             return json.loads(stored.read_text(encoding="utf8"))
         before = self.before
@@ -183,7 +212,7 @@ class Job:
             raise JobError(f"{output} already exists")
         shutil.copy2(self.current(), output)
         return self.log("approve", by=by, reason=reason, file=self.current().name, output=str(output),
-                        verdict=result["verdict"], overrode_checker=result["verdict"] != "PASS")
+                        verdict=result["verdict"], overrode_checker=result["verdict"] == "FAIL")
 
 
 def inventory(before, pattern=None):

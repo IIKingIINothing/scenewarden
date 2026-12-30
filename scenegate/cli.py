@@ -25,6 +25,14 @@ def feedback(result, limit=25):
     return "\n".join(lines)
 
 
+def explain(told, measured):
+    """The briefing, and each expectation as it measures right now."""
+    lines = ["Know before you edit:"] + [f"  - {t}" for t in told] if told else \
+        ["Nothing outside the scope is known to depend on these parts."]
+    lines += ["Your expectations, measured on the original:"]
+    return "\n".join(lines + [f"  {'already true' if ok else 'not yet true'}: {t}" for ok, t in measured])
+
+
 def parser():
     top = argparse.ArgumentParser(prog="scenegate", description="Check AI edits to Blender scenes.")
     top.add_argument("--version", action="version", version=__version__)
@@ -39,6 +47,11 @@ def parser():
     p.add_argument("folder"); p.add_argument("pattern", nargs="?")
     p = sub.add_parser("lock", help="fix what the edit may touch, before editing")
     p.add_argument("folder"); p.add_argument("scope", help="a JSON file")
+    p = sub.add_parser("preview", help="show what a scope would touch, without locking it")
+    p.add_argument("folder"); p.add_argument("scope", help="a JSON file")
+    p = sub.add_parser("amend", help="widen the scope or replace its expectations, on the record")
+    p.add_argument("folder"); p.add_argument("scope", help="a JSON file with only what changes")
+    p.add_argument("--reason", required=True)
     p = sub.add_parser("inspect", help="run a script that only looks")
     p.add_argument("folder"); p.add_argument("script"); p.add_argument("--original", action="store_true")
     p = sub.add_parser("edit", help="run an edit script, then check the result")
@@ -76,8 +89,13 @@ def main(argv=None):
         if a.command == "list":
             print(inventory(job.before, a.pattern))
         elif a.command == "lock":
-            job.lock(json.loads(Path(a.scope).read_text(encoding="utf8")))
+            print(explain(*job.lock(json.loads(Path(a.scope).read_text(encoding="utf8")))))
             print("Scope locked.")
+        elif a.command == "preview":
+            print(explain(*job.preview(json.loads(Path(a.scope).read_text(encoding="utf8")))))
+        elif a.command == "amend":
+            job.amend(json.loads(Path(a.scope).read_text(encoding="utf8")), a.reason)
+            print("Amended. A person will see this change and its reason.")
         elif a.command == "inspect":
             ok, text = job.inspect(Path(a.script).read_text(encoding="utf8"), a.original)
             print(text)
@@ -92,7 +110,7 @@ def main(argv=None):
                     return 2
             result = job.check()
             print(feedback(result))
-            return result["verdict"] != "PASS"
+            return result["verdict"] == "FAIL"
         elif a.command == "review":
             from .report import write
             print(write(job, pictures=not a.no_pictures))

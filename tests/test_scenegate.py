@@ -54,6 +54,10 @@ CASES = [
     ("cutter moved", make([("Hole", ["transform"])], expect=[{"type": "moved", "object": "Hole", "by": [-.5, 0, 0]}]),
      OBJ + 'o["Hole"].location.x -= .5', None, None),
     ("instance source changed", TALLER, TALL + 'bpy.data.meshes["Post"].vertices[3].co.z = 2', "outside", "mesh:Post"),
+    ("copies in other places changed", make([("Post", ["geometry"])], expect=[{"type": "setting", "block": "Post", "path": "scale", "value": [1, 1, 2]}]),
+     OBJ + 'o["Post"].scale.z = 2', "shared", "Post copy 1"),
+    ("one copy moved", make([("Post copy 1", ["transform"])], expect=[{"type": "position", "object": "Post copy 1", "axis": "X", "value": .5}]),
+     OBJ + 'o["Post copy 1"].location.x = .5', None, None),
     ("hidden object", TALLER, TALL + 'o["Chair B"].hide_render = True', "outside", "Chair B"),
     ("stray object", TALLER, TALL + 'bpy.context.scene.collection.objects.link(o.new("Helper", None))', "added", "Helper"),
     ("allowed object", make(add=[{"name": "Vase*"}], expect=[{"type": "exists", "object": "Vase"}]),
@@ -143,6 +147,30 @@ class Damage(unittest.TestCase):
         job = Job.begin(self.scene, "x", self.dir / "vacuous", BLENDER)
         with self.assertRaisesRegex(JobError, "already true"):
             job.lock(make([("Door", ["geometry"])], expect=[{"type": "exists", "object": "Door"}]))
+
+    def test_preview_names_hidden_links(self):
+        job = Job.begin(self.scene, "x", self.dir / "preview", BLENDER)
+        told, measured = job.preview(make([("Door", ["transform"]), ("Rig", ["settings"]), ("Chair A", ["geometry"]),
+                                           ("Hole", ["transform"]), ("Fan", ["transform"]), ("Post", ["geometry"])],
+                                          expect=[{"type": "size", "object": "Door", "axis": "Z", "value": 2.2}]))
+        text = "\n".join(told)
+        for piece in ("Lamp has a constraint", "Flap has a driver that reads Rig", "mesh Chair A is also used by Chair B",
+                      "Wall has a modifier", "Fan has animated or driven rotation_euler", "Post copy 1, Post copy 2 show copies"):
+            self.assertIn(piece, text)
+        self.assertEqual([ok for ok, _ in measured], [False])
+        self.assertIn("2.0000 m", measured[0][1])
+        self.assertIsNone(job.scope)
+
+    def test_amendment_is_recorded_and_needs_review(self):
+        job = Job.begin(self.scene, "x", self.dir / "amend", BLENDER)
+        job.lock(copy.deepcopy(TALLER))
+        job.edit(TALL + 'o["Floor"].location.z = -.06')
+        self.assertEqual(job.check()["verdict"], "FAIL")
+        with self.assertRaises(JobError):
+            job.amend({"change": [{"name": "Floor", "aspects": ["transform"]}]}, " ")
+        job.amend({"change": [{"name": "Floor", "aspects": ["transform"]}]}, "The floor must drop to fit the door")
+        self.assertEqual(job.check()["verdict"], "REVIEW")
+        self.assertEqual(job.verify(), [])
 
     def test_mcp_conversation(self):
         folder = str(self.dir / "mcp")
