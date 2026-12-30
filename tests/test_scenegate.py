@@ -207,6 +207,17 @@ class Scope(unittest.TestCase):
         self.assertTrue(compare.close([0.1, 1], [0.10000001, 1]))
         self.assertFalse(compare.close([0.1], [0.1001]))
 
+    def test_wildcard_expectation_covers_every_match(self):
+        def scene(second):
+            return {"frame": 1, "stored": {"object:Door 1": {}, "object:Door 2": {}}, "posed": {"1": {
+                "object:Door 1": {"box": [[0, 0, 0], [1, 1, 1]]}, "object:Door 2": {"box": [[0, 0, 0], [second, 1, 1]]}}}}
+        want = {"type": "size", "object": "Door *", "axis": "X", "value": 1}
+        self.assertTrue(compare.expectation(want, scene(1), scene(1))[0])
+        met, text = compare.expectation(want, scene(1), scene(2))
+        self.assertFalse(met)
+        self.assertIn("1 of 2", text)
+        self.assertFalse(compare.expectation({**want, "object": "Drawer *"}, scene(1), scene(1))[0])
+
     def test_hash_covers_order(self):
         self.assertNotEqual(_hash({"a": [1, 2]}), _hash({"a": [2, 1]}))
 

@@ -43,3 +43,5 @@ Checker frozen at tag `frozen-2` (version 0.2). It was developed on the 12 round
 **Outcomes.** Each run ends as one of: delivered (plain: any saved edit; gate: PASS), flagged for review (gate: REVIEW), held (gate: FAIL), or no edit. Each saved edit is correct or wrong by the hidden grader.
 Primary: (a) correct final edits per arm, whatever the gate said, which shows whether the tool helps the agent. (b) wrong edits delivered with no flag, which shows whether it protects the person. Also: correct edits held, wrong edits passed, tokens and time.
 Analysis: paired by task, model and repeat, with an exact McNemar test and a bootstrap over tasks. With 12 tasks only a large difference can show. Everything is reported whichever way it falls.
+
+Before any round 2 run, a dry run on a round 1 scene showed that a wildcard in an expectation was read as an object name. It now covers every match. The checker used for round 2 is tag `frozen-2b`.

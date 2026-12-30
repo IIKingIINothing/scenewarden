@@ -406,7 +406,14 @@ def expectation(e, before, after):
             and abs(value - e["value"]) <= tolerance
         return ok, f"{label(block)} {e['path']} is {show(value)}, expected {show(e['value'])}"
     if name not in after["stored"]:
-        return False, f"{label(name)} does not exist"
+        found = sorted(n for n in before["stored"] | after["stored"] if n != name and matches(n, e["object"])) \
+            if "*" in name else []
+        if not found:
+            return False, f"{label(name)} does not exist"
+        each = [expectation({**e, "object": n}, before, after) for n in found]
+        wrong = [text for ok, text in each if not ok]
+        return (False, f"{len(wrong)} of {len(each)} matching {e['object']} are not as expected, such as: {wrong[0]}") \
+            if wrong else (True, f"all {len(each)} matching {e['object']}, such as: {each[0][1]}")
     if kind in ("follows", "independent"):
         control = full(e["control"])
         row = after["responses"].get(control, {}).get(name)
