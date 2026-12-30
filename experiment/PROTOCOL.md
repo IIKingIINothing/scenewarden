@@ -24,3 +24,7 @@ Checker frozen at tag `frozen-1`. Tasks and graders written by a separate Claude
 The tool's author (Claude) deleted the original graders, reference edits and builder scripts by mistake while moving them out of the agents' reach: the encryption step failed and the delete still ran. The 12 scenes and requests survived unchanged. A second independent Claude Opus session, which also did not see the tool, wrote new graders from the scenes and requests alone, before any run. The tool's author still had not read the tasks.
 
 Graders frozen before any run: sha256 3911312f5bb2a1b9772d4a449cace0116ddb97fbab74de2ec244b671f9a561b3.
+
+## Amendment 2, after 18 voided runs
+
+The first 18 Haiku runs were stopped and voided. The plain arm's edit command demanded a scope that its instructions never mentioned, so plain agents could save nothing. One of them also sent a message to the project's coordinating session, which did not answer. Fixes: the plain arm no longer needs a scope, all agents are told not to message anyone, and all agents answer in one word. The voided runs were ungraded. All 72 runs start again from new folders. The checker is unchanged. The tool's author read those 18 agents' final messages, which describe six of the tasks, so it is no longer blind to them.
