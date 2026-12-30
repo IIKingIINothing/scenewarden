@@ -53,3 +53,11 @@ Before any round 2 run, a dry run on a round 1 scene showed that a wildcard in a
 - The tool's author read all 13 wrong edits, and the task notes, after grading. Two tasks turn on a judgement: u02 counts a platform and lamps that follow the shutter further as damage, and u11 counts floor studs that move with the ladder as damage. A reader could disagree. Without both tasks the count is 24 of 30 right alone and 29 of 30 with the checker.
 - `round2.json` holds every result, `runs_round2/` every script, scope, amendment and verdict, and `tasks_round2/` the tasks and graders. Grading each run's first attempt was added after the results were seen.
 - Round 1's scenes are not in the repository. Their builder scripts were lost, and the files total about 200 MB.
+
+## Where the frozen versions are
+
+| Name in this file | Commit |
+|---|---|
+| `frozen-1` | 3a62a2d7276005a475874240f0cf737f603a172b |
+| `frozen-2` | bfb787edafcfe53c8d21779a7d5201f624b909f0 |
+| `frozen-2b`, used for every round 2 run | 8489fcd4cf50c8a0eacf37b720b682ec0b1c402b |
