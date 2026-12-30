@@ -86,7 +86,7 @@ def call(name, a, blender):
             return f"{row['output']}\nThis attempt stopped with an error and was discarded."
         return f"{row['output']}\n{feedback(job.check())}".strip()
     if name == "review":
-        return f"Ask the person to read {write(job)} and then run scenegate approve or reject."
+        return f"Ask the person to read {write(job)} and then run scenewarden approve or reject."
     raise JobError(f"There is no tool called {name}")
 
 
@@ -95,7 +95,7 @@ def answer(message, blender):
     if method == "initialize":
         return {"protocolVersion": params.get("protocolVersion", "2025-06-18"),
                 "capabilities": {"tools": {}}, "instructions": GUIDE,
-                "serverInfo": {"name": "scenegate", "version": __version__}}
+                "serverInfo": {"name": "scenewarden", "version": __version__}}
     if method == "tools/list":
         return {"tools": TOOLS}
     if method == "ping":

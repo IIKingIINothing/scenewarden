@@ -14,9 +14,9 @@ class BlenderError(Exception):
 
 
 def find(path=None):
-    found = path or os.environ.get("SCENEGATE_BLENDER") or shutil.which("blender")
+    found = path or os.environ.get("SCENEWARDEN_BLENDER") or shutil.which("blender")
     if not found:
-        raise BlenderError("Blender was not found. Set SCENEGATE_BLENDER to its full path")
+        raise BlenderError("Blender was not found. Set SCENEWARDEN_BLENDER to its full path")
     return str(found)
 
 
@@ -37,7 +37,7 @@ def run(blender, scene, script, args=(), timeout=300, trust=False, cwd=None):
 
 
 def snapshot(blender, scene, frames=None, timeout=600, trust=False):
-    with tempfile.TemporaryDirectory(prefix="scenegate_") as tmp:
+    with tempfile.TemporaryDirectory(prefix="scenewarden_") as tmp:
         out = Path(tmp, "snapshot.json")
         args = [out] + ([json.dumps(frames)] if frames else [])
         code, text = run(blender, scene, HERE / "snapshot.py", args, timeout, trust)

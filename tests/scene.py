@@ -1,4 +1,4 @@
-"""Build one small scene with every kind of dependency SceneGate should notice.
+"""Build one small scene with every kind of dependency SceneWarden should notice.
 Usage: blender --background --factory-startup --python tests/scene.py -- OUT.blend"""
 import sys
 

@@ -1,5 +1,7 @@
 # The experiment
 
+The tool was called SceneGate when these runs were made. The records keep that name.
+
 - `PROTOCOL.md`: the plan, every change to it, and notes after grading.
 - `round1.json`, `round2.json`: one row per run.
 - `runs_round2/`: every scope, script, amendment and verdict, named task, model, arm, repeat.

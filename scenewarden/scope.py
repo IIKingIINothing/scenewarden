@@ -2,7 +2,7 @@
 from fnmatch import fnmatchcase
 import math
 
-SCHEMA = "scenegate-scope/1"
+SCHEMA = "scenewarden-scope/1"
 ASPECTS = {"transform", "geometry", "material", "animation", "relations", "modifiers",
            "visibility", "collection", "settings", "any"}
 EXPECT = {  # type: (required fields, optional fields)

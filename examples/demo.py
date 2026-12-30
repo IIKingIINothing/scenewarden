@@ -7,8 +7,8 @@ here, job = Path(__file__).resolve().parent, sys.argv[1]
 
 
 def step(*words):
-    print("\n$ scenegate", " ".join(Path(w).name if "/" in w or "\\" in w else w for w in words), flush=True)
-    return subprocess.run([sys.executable, "-m", "scenegate", *words], cwd=here.parent).returncode
+    print("\n$ scenewarden", " ".join(Path(w).name if "/" in w or "\\" in w else w for w in words), flush=True)
+    return subprocess.run([sys.executable, "-m", "scenewarden", *words], cwd=here.parent).returncode
 
 
 step("begin", str(here / "sideboard.blend"), job, "--request", "Make the hinged door 5 cm narrower at its free edge")

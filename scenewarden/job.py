@@ -29,7 +29,7 @@ class Job:
         self.folder = Path(folder).resolve()
         self.blender = blender_path
         if not (self.folder / "ledger.jsonl").exists():
-            raise JobError(f"{folder} is not a SceneGate job. Start one with begin")
+            raise JobError(f"{folder} is not a SceneWarden job. Start one with begin")
         self.rows = [json.loads(x) for x in
                      (self.folder / "ledger.jsonl").read_text(encoding="utf8").splitlines()]
         self.info = self.rows[0]

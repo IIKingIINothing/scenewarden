@@ -1,4 +1,4 @@
-"""Command line: python -m scenegate COMMAND ..."""
+"""Command line: python -m scenewarden COMMAND ..."""
 import argparse
 import json
 from pathlib import Path
@@ -34,9 +34,9 @@ def explain(told, measured):
 
 
 def parser():
-    top = argparse.ArgumentParser(prog="scenegate", description="Check AI edits to Blender scenes.")
+    top = argparse.ArgumentParser(prog="scenewarden", description="Check AI edits to Blender scenes.")
     top.add_argument("--version", action="version", version=__version__)
-    top.add_argument("--blender", help="Path to Blender (or set SCENEGATE_BLENDER)")
+    top.add_argument("--blender", help="Path to Blender (or set SCENEWARDEN_BLENDER)")
     sub = top.add_subparsers(dest="command", required=True)
     p = sub.add_parser("begin", help="copy a scene into a new job folder and describe it")
     p.add_argument("scene"); p.add_argument("folder")

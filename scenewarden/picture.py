@@ -22,7 +22,7 @@ scene.render.image_settings.media_type = "IMAGE"
 scene.render.image_settings.file_format = "JPEG"
 scene.render.use_compositing = scene.render.use_sequencer = False
 if not any(o.type == "LIGHT" for o in scene.objects) or scene.world is None:
-    scene.world = bpy.data.worlds.new("SceneGate light")
+    scene.world = bpy.data.worlds.new("SceneWarden light")
     scene.world.color = (.8, .8, .8)
 
 if view.exists():
@@ -46,7 +46,7 @@ def shoot(name, camera):
 if scene.camera:
     shoot("scene", scene.camera)
 if plan:
-    camera = bpy.data.objects.new("SceneGate view", bpy.data.cameras.new("SceneGate view"))
+    camera = bpy.data.objects.new("SceneWarden view", bpy.data.cameras.new("SceneWarden view"))
     scene.collection.objects.link(camera)
     towards = Vector((-.55, 1, -.45)).normalized()
     distance = plan["radius"] * 1.9 / tan(camera.data.angle / 2)

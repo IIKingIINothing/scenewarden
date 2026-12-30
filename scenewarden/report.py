@@ -78,7 +78,7 @@ def write(job, pictures=True):
 <h2>Expected consequences and notes</h2>{items(notes[:40])}
 <h2>Attempts</h2><table><tr><th>No.</th><th>Started from</th><th>Result</th><th></th></tr>{tries}</table>
 <h2>The accepted script</h2><pre>{escape(current.with_suffix('.py').read_text(encoding='utf8'))}</pre>
-<p class="soft">Original {job.info['sha256'][:16]}, Blender {escape(job.info['blender'])}, SceneGate {job.info['version']}.</p>
+<p class="soft">Original {job.info['sha256'][:16]}, Blender {escape(job.info['blender'])}, SceneWarden {job.info['version']}.</p>
 </main></html>"""
     path = job.folder / "review.html"
     path.write_text(page, encoding="utf8")

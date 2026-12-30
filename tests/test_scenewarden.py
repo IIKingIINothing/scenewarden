@@ -1,6 +1,6 @@
 """Damage a scene in known ways and see that each is caught, and that correct edits pass.
 
-Set SCENEGATE_BLENDER, or have blender on the path, to run the end to end tests.
+Set SCENEWARDEN_BLENDER, or have blender on the path, to run the end to end tests.
 """
 from concurrent.futures import ThreadPoolExecutor
 import copy
@@ -12,8 +12,8 @@ import subprocess
 import tempfile
 import unittest
 
-from scenegate import blender, compare, mcp, scope
-from scenegate.job import Job, JobError, _hash
+from scenewarden import blender, compare, mcp, scope
+from scenewarden.job import Job, JobError, _hash
 
 try:
     BLENDER = blender.find()

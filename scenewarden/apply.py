@@ -14,7 +14,7 @@ start = bpy.data.filepath
 exec(compile(source, "edit.py", "exec"), {"__name__": "__main__", "bpy": bpy})
 if len(args) > 1:
     if bpy.data.filepath != start:
-        raise RuntimeError("The script opened or saved another file. Leave saving to SceneGate")
+        raise RuntimeError("The script opened or saved another file. Leave saving to SceneWarden")
     if bpy.context.object and bpy.context.object.mode != "OBJECT":
         bpy.ops.object.mode_set(mode="OBJECT")
     # Data-blocks nobody uses would vanish on save anyway. Paths stay valid from the new folder.

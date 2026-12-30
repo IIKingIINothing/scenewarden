@@ -1,4 +1,4 @@
-{"schema": "scenegate-scope/1",
+{"schema": "scenewarden-scope/1",
  "change": [{"name": "Hinged door", "aspects": ["geometry"]}],
  "expect": [{"type": "size", "object": "Hinged door", "axis": "X", "value": 0.625},
             {"type": "follows", "object": "Door pull", "control": "Hinged door"}]}
