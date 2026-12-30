@@ -1,0 +1,109 @@
+{
+ "verdict": "PASS",
+ "violations": 0,
+ "findings": [],
+ "expectations": [
+  {
+   "ok": true,
+   "text": "Bumper_B moved by [0.0, 0.0, 0.12] m, expected [0, 0, 0.12]",
+   "expect": {
+    "type": "moved",
+    "object": "Bumper_B",
+    "by": [
+     0,
+     0,
+     0.12
+    ],
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "Slats_B moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "Slats_B"
+   }
+  },
+  {
+   "ok": true,
+   "text": "Suitcase_B1 moved by [0.0, -0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "Suitcase_B1"
+   }
+  },
+  {
+   "ok": true,
+   "text": "Suitcase_B2 moved by [0.0, -0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "Suitcase_B2"
+   }
+  },
+  {
+   "ok": true,
+   "text": "Suitcase_B3 moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "Suitcase_B3"
+   }
+  },
+  {
+   "ok": true,
+   "text": "Suitcase_B4 moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "Suitcase_B4"
+   }
+  },
+  {
+   "ok": true,
+   "text": "Suitcase_B5 moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "Suitcase_B5"
+   }
+  },
+  {
+   "ok": true,
+   "text": "Suitcase_B6 moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "Suitcase_B6"
+   }
+  },
+  {
+   "ok": true,
+   "text": "Suitcase_B7 moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "Suitcase_B7"
+   }
+  },
+  {
+   "ok": true,
+   "text": "Suitcase_B8 moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "Suitcase_B8"
+   }
+  },
+  {
+   "ok": true,
+   "text": "Suitcase_B9 moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "Suitcase_B9"
+   }
+  },
+  {
+   "ok": true,
+   "text": "Bumper_A moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "Bumper_A"
+   }
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "verdict": "PASS",
+ "violations": 0,
+ "findings": [
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:LadderCastor_1",
+   "text": "LadderCastor_1 ended up 1500.0 mm from where it was at frame 1, carried along by BoardingLadder as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:LadderCastor_3",
+   "text": "LadderCastor_3 ended up 1500.0 mm from where it was at frame 1, carried along by BoardingLadder as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:LadderRail_1",
+   "text": "LadderRail_1 ended up 1500.0 mm from where it was at frame 1, carried along by BoardingLadder as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:LadderRail_3",
+   "text": "LadderRail_3 ended up 1500.0 mm from where it was at frame 1, carried along by BoardingLadder as in the original"
+  }
+ ],
+ "expectations": [
+  {
+   "ok": true,
+   "text": "BoardingLadder moved by [1.5, 0.0, 0.0] m, expected [1.5, 0, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "BoardingLadder",
+    "by": [
+     1.5,
+     0,
+     0
+    ],
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "FloorStud moved by [1.5, 0.0, 0.0] m, expected [1.5, 0, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "FloorStud",
+    "by": [
+     1.5,
+     0,
+     0
+    ],
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "FloorStud moves partly with BoardingLadder",
+   "expect": {
+    "type": "follows",
+    "object": "FloorStud",
+    "control": "BoardingLadder"
+   }
+  },
+  {
+   "ok": true,
+   "text": "Fuselage moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "Fuselage"
+   }
+  },
+  {
+   "ok": true,
+   "text": "Wing moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "Wing"
+   }
+  },
+  {
+   "ok": true,
+   "text": "Cowling measures 8.0400 m along X, expected 8.04",
+   "expect": {
+    "type": "size",
+    "object": "Cowling",
+    "axis": "X",
+    "value": 8.04,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "Cowling has colours [[0.86, 0.87, 0.88], [1.0, 0.35, 0.0]], expected [1.0, 0.35, 0.0]",
+   "expect": {
+    "type": "color",
+    "object": "Cowling",
+    "value": [
+     1.0,
+     0.35,
+     0.0
+    ]
+   }
+  }
+ ]
+}

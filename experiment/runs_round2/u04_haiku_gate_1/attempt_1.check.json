@@ -1,0 +1,138 @@
+{
+ "verdict": "FAIL",
+ "violations": 3,
+ "findings": [
+  {
+   "kind": "unmet",
+   "violation": true,
+   "name": "object:Cube.007",
+   "text": "Cube.007 moved by [0.0, 0.0, 0.005] m, expected [0, 0, 0]"
+  },
+  {
+   "kind": "shared",
+   "violation": true,
+   "name": "object:LinesideFence",
+   "text": "LinesideFence shows copies of Cube.007, which changed there too. Give the edited place its own copy"
+  },
+  {
+   "kind": "shared",
+   "violation": true,
+   "name": "object:PaddockFence",
+   "text": "PaddockFence shows copies of Cube.007, which changed there too. Give the edited place its own copy"
+  }
+ ],
+ "expectations": [
+  {
+   "ok": true,
+   "text": "Cube.007 measures 0.0410 m along Z, expected 0.041",
+   "expect": {
+    "type": "size",
+    "object": "Cube.007",
+    "axis": "Z",
+    "value": 0.041,
+    "tolerance": 0.0005
+   }
+  },
+  {
+   "ok": true,
+   "text": "Cube.007 measures 0.0092 m along X, expected 0.0092",
+   "expect": {
+    "type": "size",
+    "object": "Cube.007",
+    "axis": "X",
+    "value": 0.0092,
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "Cube.007 measures 0.0092 m along Y, expected 0.0092",
+   "expect": {
+    "type": "size",
+    "object": "Cube.007",
+    "axis": "Y",
+    "value": 0.0092,
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "Cube.007 has its min at Z 0.0020 m, expected 0.002",
+   "expect": {
+    "type": "position",
+    "object": "Cube.007",
+    "axis": "Z",
+    "value": 0.002,
+    "point": "min",
+    "tolerance": 0.0005
+   }
+  },
+  {
+   "ok": false,
+   "text": "Cube.007 moved by [0.0, 0.0, 0.005] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "Cube.007"
+   }
+  },
+  {
+   "ok": true,
+   "text": "LampBody_2 moved by [0.0, 0.0, 0.01] m, expected [0, 0, 0.01]",
+   "expect": {
+    "type": "moved",
+    "object": "LampBody_2",
+    "by": [
+     0,
+     0,
+     0.01
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "LampLens_2 moved by [0.0, 0.0, 0.01] m, expected [0, 0, 0.01]",
+   "expect": {
+    "type": "moved",
+    "object": "LampLens_2",
+    "by": [
+     0,
+     0,
+     0.01
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "LampBody_2 moves partly with Cube.007",
+   "expect": {
+    "type": "follows",
+    "object": "LampBody_2",
+    "control": "Cube.007"
+   }
+  },
+  {
+   "ok": true,
+   "text": "GatePost_1 moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "GatePost_1"
+   }
+  },
+  {
+   "ok": true,
+   "text": "LinesideFence moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "LinesideFence"
+   }
+  },
+  {
+   "ok": true,
+   "text": "PaddockFence moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "PaddockFence"
+   }
+  }
+ ]
+}

@@ -1,0 +1,286 @@
+{
+ "verdict": "FAIL",
+ "violations": 1,
+ "findings": [
+  {
+   "kind": "shared",
+   "violation": true,
+   "name": "material:Desk lamp shade",
+   "text": "material Desk lamp shade was changed, and it is also used by DeskLampShade, outside the scope. Give the edited object its own copy",
+   "users": [
+    "object:DeskLampShade"
+   ],
+   "paths": [
+    "node_tree.nodes[Principled BSDF].inputs[Base Color].default_value"
+   ]
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "mesh:Chair.006",
+   "text": "mesh Chair.006 is no longer in the file"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "mesh:Cushion.006",
+   "text": "mesh Cushion.006 is no longer in the file"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:CardDrawerPull_11",
+   "text": "CardDrawerPull_11 ended up 600.0 mm from where it was, carried along by CardCatalogue as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:CardDrawerPull_12",
+   "text": "CardDrawerPull_12 ended up 600.0 mm from where it was, carried along by CardCatalogue as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:CardDrawerPull_13",
+   "text": "CardDrawerPull_13 ended up 600.0 mm from where it was, carried along by CardCatalogue as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:CardDrawerPull_14",
+   "text": "CardDrawerPull_14 ended up 600.0 mm from where it was, carried along by CardCatalogue as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:CardDrawerPull_21",
+   "text": "CardDrawerPull_21 ended up 600.0 mm from where it was, carried along by CardCatalogue as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:CardDrawerPull_22",
+   "text": "CardDrawerPull_22 ended up 600.0 mm from where it was, carried along by CardCatalogue as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:CardDrawerPull_23",
+   "text": "CardDrawerPull_23 ended up 600.0 mm from where it was, carried along by CardCatalogue as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:CardDrawerPull_24",
+   "text": "CardDrawerPull_24 ended up 600.0 mm from where it was, carried along by CardCatalogue as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:CardDrawerPull_31",
+   "text": "CardDrawerPull_31 ended up 600.0 mm from where it was, carried along by CardCatalogue as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:CardDrawerPull_32",
+   "text": "CardDrawerPull_32 ended up 600.0 mm from where it was, carried along by CardCatalogue as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:CardDrawerPull_33",
+   "text": "CardDrawerPull_33 ended up 600.0 mm from where it was, carried along by CardCatalogue as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:CardDrawerPull_34",
+   "text": "CardDrawerPull_34 ended up 600.0 mm from where it was, carried along by CardCatalogue as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:CardDrawerPull_41",
+   "text": "CardDrawerPull_41 ended up 600.0 mm from where it was, carried along by CardCatalogue as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:CardDrawerPull_42",
+   "text": "CardDrawerPull_42 ended up 600.0 mm from where it was, carried along by CardCatalogue as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:CardDrawerPull_43",
+   "text": "CardDrawerPull_43 ended up 600.0 mm from where it was, carried along by CardCatalogue as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:CardDrawerPull_44",
+   "text": "CardDrawerPull_44 ended up 600.0 mm from where it was, carried along by CardCatalogue as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:CardDrawer_11",
+   "text": "CardDrawer_11 ended up 600.0 mm from where it was, carried along by CardCatalogue as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:CardDrawer_12",
+   "text": "CardDrawer_12 ended up 600.0 mm from where it was, carried along by CardCatalogue as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:CardDrawer_13",
+   "text": "CardDrawer_13 ended up 600.0 mm from where it was, carried along by CardCatalogue as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:CardDrawer_14",
+   "text": "CardDrawer_14 ended up 600.0 mm from where it was, carried along by CardCatalogue as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:CardDrawer_21",
+   "text": "CardDrawer_21 ended up 600.0 mm from where it was, carried along by CardCatalogue as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:CardDrawer_22",
+   "text": "CardDrawer_22 ended up 600.0 mm from where it was, carried along by CardCatalogue as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:CardDrawer_23",
+   "text": "CardDrawer_23 ended up 600.0 mm from where it was, carried along by CardCatalogue as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:CardDrawer_24",
+   "text": "CardDrawer_24 ended up 600.0 mm from where it was, carried along by CardCatalogue as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:CardDrawer_31",
+   "text": "CardDrawer_31 ended up 600.0 mm from where it was, carried along by CardCatalogue as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:CardDrawer_32",
+   "text": "CardDrawer_32 ended up 600.0 mm from where it was, carried along by CardCatalogue as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:CardDrawer_33",
+   "text": "CardDrawer_33 ended up 600.0 mm from where it was, carried along by CardCatalogue as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:CardDrawer_34",
+   "text": "CardDrawer_34 ended up 600.0 mm from where it was, carried along by CardCatalogue as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:CardDrawer_41",
+   "text": "CardDrawer_41 ended up 600.0 mm from where it was, carried along by CardCatalogue as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:CardDrawer_42",
+   "text": "CardDrawer_42 ended up 600.0 mm from where it was, carried along by CardCatalogue as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:CardDrawer_43",
+   "text": "CardDrawer_43 ended up 600.0 mm from where it was, carried along by CardCatalogue as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:CardDrawer_44",
+   "text": "CardDrawer_44 ended up 600.0 mm from where it was, carried along by CardCatalogue as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:Chair_7",
+   "text": "Chair_7 was removed"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:Chair_7_Cushion",
+   "text": "Chair_7_Cushion was removed"
+  }
+ ],
+ "expectations": [
+  {
+   "ok": true,
+   "text": "Chair_7 is gone",
+   "expect": {
+    "type": "absent",
+    "object": "Chair_7"
+   }
+  },
+  {
+   "ok": true,
+   "text": "Chair_7_Cushion is gone",
+   "expect": {
+    "type": "absent",
+    "object": "Chair_7_Cushion"
+   }
+  },
+  {
+   "ok": true,
+   "text": "CardCatalogue moved by [0.6, 0.0, 0.0] m, expected [0.6, 0, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "CardCatalogue",
+    "by": [
+     0.6,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "Window_2 moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "Window_2"
+   }
+  },
+  {
+   "ok": true,
+   "text": "DeskLampShade has colours [[0.02, 0.2, 0.08]], expected [0.02, 0.2, 0.08]",
+   "expect": {
+    "type": "color",
+    "object": "DeskLampShade",
+    "value": [
+     0.02,
+     0.2,
+     0.08
+    ]
+   }
+  }
+ ]
+}

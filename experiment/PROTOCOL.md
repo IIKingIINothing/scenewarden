@@ -45,3 +45,11 @@ Primary: (a) correct final edits per arm, whatever the gate said, which shows wh
 Analysis: paired by task, model and repeat, with an exact McNemar test and a bootstrap over tasks. With 12 tasks only a large difference can show. Everything is reported whichever way it falls.
 
 Before any round 2 run, a dry run on a round 1 scene showed that a wildcard in an expectation was read as an object name. It now covers every match. The checker used for round 2 is tag `frozen-2b`.
+
+## Notes on round 2, after grading
+
+- All 72 runs finished and were graded with the frozen graders. No grader was changed.
+- The sentence forbidding messaging tools was in all 72 launch prompts. Several Haiku agents reported one stray call to a read only documentation tool. One tried to send a message and was refused. Nothing was posted.
+- The tool's author read all 13 wrong edits, and the task notes, after grading. Two tasks turn on a judgement: u02 counts a platform and lamps that follow the shutter further as damage, and u11 counts floor studs that move with the ladder as damage. A reader could disagree. Without both tasks the count is 24 of 30 right alone and 29 of 30 with the checker.
+- `round2.json` holds every result, `runs_round2/` every script, scope, amendment and verdict, and `tasks_round2/` the tasks and graders. Grading each run's first attempt was added after the results were seen.
+- Round 1's scenes are not in the repository. Their builder scripts were lost, and the files total about 200 MB.

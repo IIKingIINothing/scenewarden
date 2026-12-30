@@ -1,0 +1,1 @@
+Repaint the four clock dials ivory (base colour, linear RGB 0.80, 0.74, 0.58), and lengthen the four minute hands so each reaches 1.4 m from its pivot instead of 1.2 m.

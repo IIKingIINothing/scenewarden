@@ -1,0 +1,91 @@
+{
+ "verdict": "PASS",
+ "violations": 0,
+ "findings": [
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:Bumper_B_RailProfile",
+   "text": "Bumper_B_RailProfile was added"
+  }
+ ],
+ "expectations": [
+  {
+   "ok": true,
+   "text": "Bumper_B has its min at Z 0.3400 m, expected 0.34",
+   "expect": {
+    "type": "position",
+    "object": "Bumper_B",
+    "axis": "Z",
+    "point": "min",
+    "value": 0.34,
+    "tolerance": 0.002
+   }
+  },
+  {
+   "ok": true,
+   "text": "Bumper_B measures 8.7200 m along X, expected 8.72",
+   "expect": {
+    "type": "size",
+    "object": "Bumper_B",
+    "axis": "X",
+    "value": 8.72,
+    "tolerance": 0.002
+   }
+  },
+  {
+   "ok": true,
+   "text": "Bumper_B measures 3.5200 m along Y, expected 3.52",
+   "expect": {
+    "type": "size",
+    "object": "Bumper_B",
+    "axis": "Y",
+    "value": 3.52,
+    "tolerance": 0.002
+   }
+  },
+  {
+   "ok": true,
+   "text": "Bumper_B measures 0.1200 m along Z, expected 0.12",
+   "expect": {
+    "type": "size",
+    "object": "Bumper_B",
+    "axis": "Z",
+    "value": 0.12,
+    "tolerance": 0.002
+   }
+  },
+  {
+   "ok": true,
+   "text": "Bumper_A moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "Bumper_A"
+   }
+  },
+  {
+   "ok": true,
+   "text": "Slats_B moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "Slats_B"
+   }
+  },
+  {
+   "ok": true,
+   "text": "Suitcase_B1 moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "Suitcase_B1"
+   }
+  },
+  {
+   "ok": true,
+   "text": "Suitcase_B9 moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "Suitcase_B9"
+   }
+  }
+ ]
+}

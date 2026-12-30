@@ -1,0 +1,1 @@
+Replace the two-finger gripper on the robot with a vacuum cup: a plain cylinder 80 mm in diameter and 120 mm long, centred on the tool flange, its top face against the flange's outer face so its bottom ends where the finger tips are now.

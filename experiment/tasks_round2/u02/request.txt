@@ -1,0 +1,1 @@
+When it is fully open, the observatory dome's sliding shutter should have travelled 2.4 m from its closed position instead of 1.6 m. It should start opening and finish opening on the same frames as now.

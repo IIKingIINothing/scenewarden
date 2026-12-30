@@ -1,0 +1,160 @@
+{
+ "verdict": "PASS",
+ "violations": 0,
+ "findings": [
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:Carriage",
+   "text": "Carriage ended up 1500.0 mm from where it was at frame 1, carried along by HandWinch as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:WinchCrank",
+   "text": "WinchCrank ended up 1500.0 mm from where it was at frame 1, carried along by HandWinch as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:WinchDrum",
+   "text": "WinchDrum ended up 1500.0 mm from where it was at frame 1, carried along by HandWinch as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:WinchGrip",
+   "text": "WinchGrip ended up 1500.0 mm from where it was at frame 110, carried along by HandWinch as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:WinchRail",
+   "text": "WinchRail ended up 1500.0 mm from where it was at frame 1, carried along by HandWinch as in the original"
+  }
+ ],
+ "expectations": [
+  {
+   "ok": true,
+   "text": "HandWinch moved by [1.5, 0.0, 0.0] m, expected [1.5, 0, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "HandWinch",
+    "by": [
+     1.5,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "Carriage moved by [1.5, 0.0, 0.0] m, expected [1.5, 0, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "Carriage",
+    "by": [
+     1.5,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "WinchDrum moved by [1.5, 0.0, 0.0] m, expected [1.5, 0, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "WinchDrum",
+    "by": [
+     1.5,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "WinchCrank moved by [1.5, 0.0, 0.0] m, expected [1.5, 0, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "WinchCrank",
+    "by": [
+     1.5,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "WinchGrip moved by [1.5, 0.0, 0.0] m, expected [1.5, 0, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "WinchGrip",
+    "by": [
+     1.5,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "WinchRail moved by [1.5, 0.0, 0.0] m, expected [1.5, 0, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "WinchRail",
+    "by": [
+     1.5,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "Bollard_04 moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "Bollard_04"
+   }
+  },
+  {
+   "ok": true,
+   "text": "Leaf_E moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "Leaf_E"
+   }
+  },
+  {
+   "ok": true,
+   "text": "Paddle moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "Paddle"
+   }
+  },
+  {
+   "ok": true,
+   "text": "Heel_E constraints[Transformation].from_min_x is 6.5, expected 6.5",
+   "expect": {
+    "type": "setting",
+    "block": "object:Heel_E",
+    "path": "constraints[\"Transformation\"].from_min_x",
+    "value": 6.5
+   }
+  },
+  {
+   "ok": true,
+   "text": "Heel_E constraints[Transformation].from_max_x is 7.1, expected 7.1",
+   "expect": {
+    "type": "setting",
+    "block": "object:Heel_E",
+    "path": "constraints[\"Transformation\"].from_max_x",
+    "value": 7.1
+   }
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "verdict": "FAIL",
+ "violations": 3,
+ "findings": [
+  {
+   "kind": "unmet",
+   "violation": true,
+   "name": "object:Envelope_Red",
+   "text": "Envelope_Red measures 10.2960 m along Z, expected 10.068"
+  },
+  {
+   "kind": "relation",
+   "violation": true,
+   "name": "object:Envelope_Red",
+   "text": "Envelope_Red responds differently to InflationFan [\"pressure\"]",
+   "control": "object:InflationFan|[\"pressure\"]"
+  },
+  {
+   "kind": "relation",
+   "violation": true,
+   "name": "object:Pennant_Red",
+   "text": "Pennant_Red responds differently to Drift_Red (and 1 more changed link)",
+   "control": "object:Drift_Red",
+   "also": 1
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:Pennant_Red",
+   "text": "Pennant_Red ended up 2472.0 mm from where it was at frame 180, carried along by Envelope_Red as in the original"
+  }
+ ],
+ "expectations": [
+  {
+   "ok": true,
+   "text": "Basket_Red moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "Basket_Red"
+   }
+  },
+  {
+   "ok": true,
+   "text": "MouthRing_Red moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "MouthRing_Red"
+   }
+  },
+  {
+   "ok": true,
+   "text": "Envelope_Blue moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "Envelope_Blue"
+   }
+  },
+  {
+   "ok": true,
+   "text": "Envelope_Green moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "Envelope_Green"
+   }
+  },
+  {
+   "ok": true,
+   "text": "MouthRing_Red has its origin at Z 3.2000 m, expected 3.2",
+   "expect": {
+    "type": "position",
+    "object": "MouthRing_Red",
+    "axis": "Z",
+    "value": 3.2,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "Envelope_Red has its origin at Z 3.2000 m, expected 3.2",
+   "expect": {
+    "type": "position",
+    "object": "Envelope_Red",
+    "axis": "Z",
+    "value": 3.2,
+    "point": "origin",
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "Envelope_Red has its min at Z 3.2000 m, expected 3.2",
+   "expect": {
+    "type": "position",
+    "object": "Envelope_Red",
+    "axis": "Z",
+    "value": 3.2,
+    "point": "min",
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": false,
+   "text": "Envelope_Red measures 10.2960 m along Z, expected 10.068",
+   "expect": {
+    "type": "size",
+    "object": "Envelope_Red",
+    "axis": "Z",
+    "value": 10.068,
+    "tolerance": 0.02
+   }
+  },
+  {
+   "ok": true,
+   "text": "Envelope_Red measures 5.6400 m along X, expected 5.64",
+   "expect": {
+    "type": "size",
+    "object": "Envelope_Red",
+    "axis": "X",
+    "value": 5.64,
+    "tolerance": 0.001
+   }
+  }
+ ]
+}

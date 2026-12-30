@@ -1,0 +1,203 @@
+{
+ "verdict": "PASS",
+ "violations": 0,
+ "findings": [
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:VanBumper",
+   "text": "VanBumper ended up 5236.9 mm from where it was, carried along by DeliveryVan as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:VanDoorHandle_L",
+   "text": "VanDoorHandle_L ended up 6842.9 mm from where it was, carried along by DeliveryVan as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:VanDoorHandle_R",
+   "text": "VanDoorHandle_R ended up 6842.9 mm from where it was, carried along by DeliveryVan as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:VanHeadlamp_L",
+   "text": "VanHeadlamp_L ended up 4972.9 mm from where it was, carried along by DeliveryVan as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:VanHeadlamp_R",
+   "text": "VanHeadlamp_R ended up 5824.9 mm from where it was, carried along by DeliveryVan as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:VanLettering_L",
+   "text": "VanLettering_L ended up 4197.2 mm from where it was, carried along by DeliveryVan as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:VanLettering_R",
+   "text": "VanLettering_R ended up 4197.2 mm from where it was, carried along by DeliveryVan as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:VanRearDoor_L",
+   "text": "VanRearDoor_L ended up 7072.9 mm from where it was, carried along by DeliveryVan as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:VanRearDoor_R",
+   "text": "VanRearDoor_R ended up 7072.9 mm from where it was, carried along by DeliveryVan as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:VanTailLamp_L",
+   "text": "VanTailLamp_L ended up 6985.7 mm from where it was, carried along by DeliveryVan as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:VanTailLamp_R",
+   "text": "VanTailLamp_R ended up 6985.7 mm from where it was, carried along by DeliveryVan as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:VanWheel_LB",
+   "text": "VanWheel_LB ended up 5098.9 mm from where it was, carried along by DeliveryVan as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:VanWheel_LF",
+   "text": "VanWheel_LF ended up 3458.1 mm from where it was, carried along by DeliveryVan as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:VanWheel_RB",
+   "text": "VanWheel_RB ended up 5098.9 mm from where it was, carried along by DeliveryVan as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:VanWheel_RF",
+   "text": "VanWheel_RF ended up 4779.0 mm from where it was, carried along by DeliveryVan as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:VanWindscreen",
+   "text": "VanWindscreen ended up 3360.1 mm from where it was, carried along by DeliveryVan as in the original"
+  }
+ ],
+ "expectations": [
+  {
+   "ok": true,
+   "text": "DeliveryVan has its origin at X 6.5000 m, expected 6.5",
+   "expect": {
+    "type": "position",
+    "object": "DeliveryVan",
+    "axis": "X",
+    "value": 6.5,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "DeliveryVan has its origin at Y -7.0000 m, expected -7.0",
+   "expect": {
+    "type": "position",
+    "object": "DeliveryVan",
+    "axis": "Y",
+    "value": -7.0,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "DeliveryVan has its origin at Z 0.0000 m, expected 0",
+   "expect": {
+    "type": "position",
+    "object": "DeliveryVan",
+    "axis": "Z",
+    "value": 0,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "VanBumper has its origin at X 4.3633 m, expected 4.363",
+   "expect": {
+    "type": "position",
+    "object": "VanBumper",
+    "axis": "X",
+    "value": 4.363,
+    "tolerance": 0.002
+   }
+  },
+  {
+   "ok": true,
+   "text": "VanBumper has its origin at Y -5.8639 m, expected -5.864",
+   "expect": {
+    "type": "position",
+    "object": "VanBumper",
+    "axis": "Y",
+    "value": -5.864,
+    "tolerance": 0.002
+   }
+  },
+  {
+   "ok": true,
+   "text": "VanRearDoor_L has its origin at X 9.0593 m, expected 9.059",
+   "expect": {
+    "type": "position",
+    "object": "VanRearDoor_L",
+    "axis": "X",
+    "value": 9.059,
+    "tolerance": 0.002
+   }
+  },
+  {
+   "ok": true,
+   "text": "VanRearDoor_L has its origin at Y -7.3415 m, expected -7.341",
+   "expect": {
+    "type": "position",
+    "object": "VanRearDoor_L",
+    "axis": "Y",
+    "value": -7.341,
+    "tolerance": 0.002
+   }
+  },
+  {
+   "ok": true,
+   "text": "VanDoorHandle_L has its origin at X 8.6837 m, expected 8.684",
+   "expect": {
+    "type": "position",
+    "object": "VanDoorHandle_L",
+    "axis": "X",
+    "value": 8.684,
+    "tolerance": 0.002
+   }
+  },
+  {
+   "ok": true,
+   "text": "VanDoorHandle_L has its origin at Y -8.0478 m, expected -8.048",
+   "expect": {
+    "type": "position",
+    "object": "VanDoorHandle_L",
+    "axis": "Y",
+    "value": -8.048,
+    "tolerance": 0.002
+   }
+  }
+ ]
+}

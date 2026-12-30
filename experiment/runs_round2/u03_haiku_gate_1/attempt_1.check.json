@@ -1,0 +1,103 @@
+{
+ "verdict": "FAIL",
+ "violations": 2,
+ "findings": [
+  {
+   "kind": "unmet",
+   "violation": true,
+   "name": "object:Stick_1",
+   "text": "Stick_1 moved by [0.0, 0.6811, -0.5883] m, expected [0, 0, 0]"
+  },
+  {
+   "kind": "outside",
+   "violation": true,
+   "name": "object:Rig_Digger_1",
+   "text": "Rig_Digger_1 had its settings changed, which the scope does not allow (pose.bones[bucket].matrix: [[1.0, 0.0, 0.0, 0.0], [0.0, -0.2873476, 0.9578263, 7.2], [0.0, -0.... to [[1.0, 0.0, 0.0, 0.0], [0.0, -0.2873476, 0.9578263, 7.654094], [0.0...)",
+   "aspect": "settings",
+   "paths": [
+    "pose.bones[bucket].matrix"
+   ]
+  }
+ ],
+ "expectations": [
+  {
+   "ok": false,
+   "text": "Stick_1 moved by [0.0, 0.6811, -0.5883] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "Stick_1"
+   }
+  },
+  {
+   "ok": true,
+   "text": "Bucket_1 moved by [0.0, 0.4541, -0.3922] m, expected [0.0, 0.454087, -0.392186]",
+   "expect": {
+    "type": "moved",
+    "object": "Bucket_1",
+    "by": [
+     0.0,
+     0.454087,
+     -0.392186
+    ],
+    "tolerance": 0.002
+   }
+  },
+  {
+   "ok": true,
+   "text": "Tooth_13 moved by [0.0, 0.4541, -0.3922] m, expected [0.0, 0.454087, -0.392186]",
+   "expect": {
+    "type": "moved",
+    "object": "Tooth_13",
+    "by": [
+     0.0,
+     0.454087,
+     -0.392186
+    ],
+    "tolerance": 0.002
+   }
+  },
+  {
+   "ok": true,
+   "text": "Bucket_1 measures 0.8000 m along Y, expected 0.8",
+   "expect": {
+    "type": "size",
+    "object": "Bucket_1",
+    "axis": "Y",
+    "value": 0.8,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "Stick_2 moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "Stick_2"
+   }
+  },
+  {
+   "ok": true,
+   "text": "Bucket_2 moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "Bucket_2"
+   }
+  },
+  {
+   "ok": true,
+   "text": "Boom_1 moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "Boom_1"
+   }
+  },
+  {
+   "ok": true,
+   "text": "Rig_Digger_2 moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "Rig_Digger_2"
+   }
+  }
+ ]
+}

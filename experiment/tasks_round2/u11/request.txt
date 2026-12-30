@@ -1,0 +1,1 @@
+Paint the engine cowling on the fuel truck's side of the aircraft orange (RGB 1.0, 0.35, 0.0), and pull the boarding ladder 1.5 m straight out sideways, away from the fuselage.

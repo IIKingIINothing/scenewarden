@@ -1,0 +1,1 @@
+Three changes in the library reading room: take away the chair that has tipped over, push the card catalogue 600 mm straight towards the window wall, and make the shade of the lamp on the librarian's desk dark green (RGB 0.02, 0.20, 0.08).

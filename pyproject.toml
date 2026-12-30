@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scenegate"
+description = "Checks AI edits to Blender scenes against what the edit was allowed to change"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE"]
+authors = [{name = "Christian Lunsford"}]
+dynamic = ["version"]
+
+[project.scripts]
+scenegate = "scenegate.cli:main"
+
+[tool.setuptools]
+packages = ["scenegate"]
+
+[tool.setuptools.dynamic]
+version = {attr = "scenegate.__version__"}

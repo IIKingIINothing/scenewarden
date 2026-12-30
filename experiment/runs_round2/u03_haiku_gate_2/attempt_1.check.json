@@ -1,0 +1,143 @@
+{
+ "verdict": "FAIL",
+ "violations": 3,
+ "findings": [
+  {
+   "kind": "unmet",
+   "violation": true,
+   "name": "object:Stick_1",
+   "text": "Stick_1 has its origin at Y 5.4541 m, expected 5.0"
+  },
+  {
+   "kind": "unmet",
+   "violation": true,
+   "name": "object:Stick_1",
+   "text": "Stick_1 has its origin at Z 3.8078 m, expected 4.2"
+  },
+  {
+   "kind": "outside",
+   "violation": true,
+   "name": "object:Rig_Digger_1",
+   "text": "Rig_Digger_1 had its settings changed, which the scope does not allow (pose.bones[bucket].matrix: [[1.0, 0.0, 0.0, 0.0], [0.0, -0.2873476, 0.9578263, 7.2], [0.0, -0.... to [[1.0, 0.0, 0.0, 0.0], [0.0, -0.2873476, 0.9578263, 7.654094], [0.0...)",
+   "aspect": "settings",
+   "paths": [
+    "pose.bones[bucket].matrix"
+   ]
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:Tooth_11",
+   "text": "Tooth_11 ended up 600.0 mm from where it was at frame 31, carried along by Rig_Digger_1 as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:Tooth_12",
+   "text": "Tooth_12 ended up 600.0 mm from where it was at frame 90, carried along by Rig_Digger_1 as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:Tooth_13",
+   "text": "Tooth_13 ended up 600.0 mm from where it was at frame 90, carried along by Rig_Digger_1 as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:Tooth_14",
+   "text": "Tooth_14 ended up 600.0 mm from where it was at frame 90, carried along by Rig_Digger_1 as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:Tooth_15",
+   "text": "Tooth_15 ended up 600.0 mm from where it was at frame 90, carried along by Rig_Digger_1 as in the original"
+  }
+ ],
+ "expectations": [
+  {
+   "ok": false,
+   "text": "Stick_1 has its origin at Y 5.4541 m, expected 5.0",
+   "expect": {
+    "type": "position",
+    "object": "Stick_1",
+    "axis": "Y",
+    "value": 5.0,
+    "point": "origin",
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": false,
+   "text": "Stick_1 has its origin at Z 3.8078 m, expected 4.2",
+   "expect": {
+    "type": "position",
+    "object": "Stick_1",
+    "axis": "Z",
+    "value": 4.2,
+    "point": "origin",
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "Stick_1 measures 2.8829 m along Y, expected 2.883",
+   "expect": {
+    "type": "size",
+    "object": "Stick_1",
+    "axis": "Y",
+    "value": 2.883,
+    "tolerance": 0.01
+   }
+  },
+  {
+   "ok": true,
+   "text": "Stick_1 measures 2.5571 m along Z, expected 2.557",
+   "expect": {
+    "type": "size",
+    "object": "Stick_1",
+    "axis": "Z",
+    "value": 2.557,
+    "tolerance": 0.01
+   }
+  },
+  {
+   "ok": true,
+   "text": "Bucket_1 moved by [0.0, 0.4541, -0.3922] m, expected [0.0, 0.4541, -0.3922]",
+   "expect": {
+    "type": "moved",
+    "object": "Bucket_1",
+    "by": [
+     0.0,
+     0.4541,
+     -0.3922
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "Stick_2 moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "Stick_2"
+   }
+  },
+  {
+   "ok": true,
+   "text": "Bucket_2 moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "Bucket_2"
+   }
+  },
+  {
+   "ok": true,
+   "text": "Boom_1 moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "Boom_1"
+   }
+  }
+ ]
+}

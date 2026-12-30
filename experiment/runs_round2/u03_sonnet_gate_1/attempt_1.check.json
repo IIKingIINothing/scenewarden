@@ -1,0 +1,90 @@
+{
+ "verdict": "PASS",
+ "violations": 0,
+ "findings": [],
+ "expectations": [
+  {
+   "ok": true,
+   "text": "Boom_1 moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "Boom_1"
+   }
+  },
+  {
+   "ok": true,
+   "text": "Bucket_1 moved by [0.0, 0.4541, -0.3922] m, expected [0, 0.454, -0.392]",
+   "expect": {
+    "type": "moved",
+    "object": "Bucket_1",
+    "by": [
+     0,
+     0.454,
+     -0.392
+    ],
+    "tolerance": 0.002
+   }
+  },
+  {
+   "ok": true,
+   "text": "Tooth_13 moved by [0.0, 0.4541, -0.3922] m, expected [0, 0.454, -0.392]",
+   "expect": {
+    "type": "moved",
+    "object": "Tooth_13",
+    "by": [
+     0,
+     0.454,
+     -0.392
+    ],
+    "tolerance": 0.002
+   }
+  },
+  {
+   "ok": true,
+   "text": "Stick_1 measures 2.8829 m along Y, expected 2.883",
+   "expect": {
+    "type": "size",
+    "object": "Stick_1",
+    "axis": "Y",
+    "value": 2.883,
+    "tolerance": 0.003
+   }
+  },
+  {
+   "ok": true,
+   "text": "Bucket_1 measures 1.1400 m along X, expected 1.14",
+   "expect": {
+    "type": "size",
+    "object": "Bucket_1",
+    "axis": "X",
+    "value": 1.14,
+    "tolerance": 0.002
+   }
+  },
+  {
+   "ok": true,
+   "text": "Stick_2 moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "Stick_2"
+   }
+  },
+  {
+   "ok": true,
+   "text": "Bucket_2 moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "Bucket_2"
+   }
+  },
+  {
+   "ok": true,
+   "text": "Bucket_1 moves rigidly with Rig_Digger_1",
+   "expect": {
+    "type": "follows",
+    "object": "Bucket_1",
+    "control": "Rig_Digger_1"
+   }
+  }
+ ]
+}

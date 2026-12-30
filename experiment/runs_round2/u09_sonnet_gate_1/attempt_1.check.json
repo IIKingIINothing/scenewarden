@@ -1,0 +1,64 @@
+{
+ "verdict": "PASS",
+ "violations": 0,
+ "findings": [
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:Display.Pod004",
+   "text": "Display.Pod004 was added"
+  }
+ ],
+ "expectations": [
+  {
+   "ok": true,
+   "text": "Pod.004 moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "Pod.004"
+   }
+  },
+  {
+   "ok": true,
+   "text": "Display moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "Display"
+   }
+  },
+  {
+   "ok": true,
+   "text": "Printer moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "Printer"
+   }
+  },
+  {
+   "ok": true,
+   "text": "Printer exists",
+   "expect": {
+    "type": "exists",
+    "object": "Printer"
+   }
+  },
+  {
+   "ok": true,
+   "text": "Display.Pod004 exists",
+   "expect": {
+    "type": "exists",
+    "object": "Display.Pod004"
+   }
+  },
+  {
+   "ok": true,
+   "text": "Display.Pod004 has its origin at Z 89.0000 m, expected 89.0",
+   "expect": {
+    "type": "position",
+    "object": "Display.Pod004",
+    "axis": "Z",
+    "value": 89.0
+   }
+  }
+ ]
+}

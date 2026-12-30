@@ -1,0 +1,208 @@
+{
+ "verdict": "FAIL",
+ "violations": 3,
+ "findings": [
+  {
+   "kind": "unmet",
+   "violation": true,
+   "name": "object:P4 Display",
+   "text": "P4 Display is not in the scene at frame 1"
+  },
+  {
+   "kind": "outside",
+   "violation": true,
+   "name": "object:Pod.004",
+   "text": "Pod.004 had its settings changed, which the scope does not allow (instance_collection: LIB_Desk to LIB_Desk_P4)",
+   "aspect": "settings",
+   "paths": [
+    "instance_collection"
+   ]
+  },
+  {
+   "kind": "shared",
+   "violation": true,
+   "name": "object:Pod.004",
+   "text": "Pod.004 shows copies of ChairBack, ChairBase, ChairSeat, ChairStem, which changed there too. Give the edited place its own copy"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:P4 ChairBack",
+   "text": "P4 ChairBack was added"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:P4 ChairBase",
+   "text": "P4 ChairBase was added"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:P4 ChairSeat",
+   "text": "P4 ChairSeat was added"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:P4 ChairStem",
+   "text": "P4 ChairStem was added"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:P4 DeskLeg_1",
+   "text": "P4 DeskLeg_1 was added"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:P4 DeskLeg_2",
+   "text": "P4 DeskLeg_2 was added"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:P4 DeskLeg_3",
+   "text": "P4 DeskLeg_3 was added"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:P4 DeskLeg_4",
+   "text": "P4 DeskLeg_4 was added"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:P4 DeskTop",
+   "text": "P4 DeskTop was added"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:P4 Display",
+   "text": "P4 Display was added"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:P4 Keyboard",
+   "text": "P4 Keyboard was added"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:P4 Mouse",
+   "text": "P4 Mouse was added"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:P4 Pedestal",
+   "text": "P4 Pedestal was added"
+  }
+ ],
+ "expectations": [
+  {
+   "ok": true,
+   "text": "P4 Display exists",
+   "expect": {
+    "type": "exists",
+    "object": "P4 Display"
+   }
+  },
+  {
+   "ok": false,
+   "text": "P4 Display is not in the scene at frame 1",
+   "expect": {
+    "type": "position",
+    "object": "P4 Display",
+    "axis": "Z",
+    "value": 89,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "Display moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "Display"
+   }
+  },
+  {
+   "ok": true,
+   "text": "Printer moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "Printer"
+   }
+  },
+  {
+   "ok": true,
+   "text": "PrinterTray moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "PrinterTray"
+   }
+  },
+  {
+   "ok": true,
+   "text": "Screen moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "Screen"
+   }
+  },
+  {
+   "ok": true,
+   "text": "Foot moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "Foot"
+   }
+  },
+  {
+   "ok": true,
+   "text": "Neck moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "Neck"
+   }
+  },
+  {
+   "ok": true,
+   "text": "Panel moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "Panel"
+   }
+  },
+  {
+   "ok": true,
+   "text": "P4 Printer is gone",
+   "expect": {
+    "type": "absent",
+    "object": "P4 Printer"
+   }
+  },
+  {
+   "ok": true,
+   "text": "P4 PrinterTray is gone",
+   "expect": {
+    "type": "absent",
+    "object": "P4 PrinterTray"
+   }
+  },
+  {
+   "ok": true,
+   "text": "2 objects match Printer*, expected 2",
+   "expect": {
+    "type": "count",
+    "object": "Printer*",
+    "value": 2
+   }
+  }
+ ]
+}

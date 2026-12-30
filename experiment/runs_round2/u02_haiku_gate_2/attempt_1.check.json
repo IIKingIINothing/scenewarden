@@ -1,0 +1,134 @@
+{
+ "verdict": "FAIL",
+ "violations": 4,
+ "findings": [
+  {
+   "kind": "outside",
+   "violation": true,
+   "name": "light:WallLamp_1",
+   "text": "light WallLamp_1 had its geometry changed, which the scope does not allow, used by WallLamp_1 (animation_data.drivers[energy#0].driver.expression: 60 - 30 * x to 60 - x * 20)",
+   "aspect": "geometry",
+   "paths": [
+    "animation_data.drivers[energy#0].driver.expression"
+   ]
+  },
+  {
+   "kind": "outside",
+   "violation": true,
+   "name": "light:WallLamp_2",
+   "text": "light WallLamp_2 had its geometry changed, which the scope does not allow, used by WallLamp_2 (animation_data.drivers[energy#0].driver.expression: 60 - 30 * x to 60 - x * 20)",
+   "aspect": "geometry",
+   "paths": [
+    "animation_data.drivers[energy#0].driver.expression"
+   ]
+  },
+  {
+   "kind": "outside",
+   "violation": true,
+   "name": "light:WallLamp_3",
+   "text": "light WallLamp_3 had its geometry changed, which the scope does not allow, used by WallLamp_3 (animation_data.drivers[energy#0].driver.expression: 60 - 30 * x to 60 - x * 20)",
+   "aspect": "geometry",
+   "paths": [
+    "animation_data.drivers[energy#0].driver.expression"
+   ]
+  },
+  {
+   "kind": "outside",
+   "violation": true,
+   "name": "light:WallLamp_4",
+   "text": "light WallLamp_4 had its geometry changed, which the scope does not allow, used by WallLamp_4 (animation_data.drivers[energy#0].driver.expression: 60 - 30 * x to 60 - x * 20)",
+   "aspect": "geometry",
+   "paths": [
+    "animation_data.drivers[energy#0].driver.expression"
+   ]
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:ShutterMotor",
+   "text": "ShutterMotor ended up 800.0 mm from where it was at frame 113, carried along by Shutter as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:ShutterRib_1",
+   "text": "ShutterRib_1 ended up 800.0 mm from where it was at frame 120, carried along by Shutter as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:ShutterRib_2",
+   "text": "ShutterRib_2 ended up 800.0 mm from where it was at frame 113, carried along by Shutter as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:ShutterRib_3",
+   "text": "ShutterRib_3 ended up 800.0 mm from where it was at frame 113, carried along by Shutter as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:ShutterRib_4",
+   "text": "ShutterRib_4 ended up 800.0 mm from where it was at frame 113, carried along by Shutter as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:ShutterRib_5",
+   "text": "ShutterRib_5 ended up 800.0 mm from where it was at frame 113, carried along by Shutter as in the original"
+  }
+ ],
+ "expectations": [
+  {
+   "ok": true,
+   "text": "Shutter moved by [0.136, 0.7884, 0.0] m, expected [0.13597, 0.78836, 0.0]",
+   "expect": {
+    "type": "moved",
+    "object": "Shutter",
+    "by": [
+     0.13597,
+     0.78836,
+     0.0
+    ],
+    "tolerance": 0.003,
+    "frame": 120
+   }
+  },
+  {
+   "ok": true,
+   "text": "Gantry has its origin at Z 1.7000 m, expected 1.7",
+   "expect": {
+    "type": "position",
+    "object": "Gantry",
+    "axis": "Z",
+    "value": 1.7,
+    "tolerance": 0.001,
+    "frame": 120
+   }
+  },
+  {
+   "ok": true,
+   "text": "Gantry has its origin at Z 0.5000 m, expected 0.5",
+   "expect": {
+    "type": "position",
+    "object": "Gantry",
+    "axis": "Z",
+    "value": 0.5,
+    "tolerance": 0.001,
+    "frame": 1
+   }
+  },
+  {
+   "ok": true,
+   "text": "Shutter measures 2.5000 m along X, expected 2.5",
+   "expect": {
+    "type": "size",
+    "object": "Shutter",
+    "axis": "X",
+    "value": 2.5,
+    "tolerance": 0.001
+   }
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+On the yellow digger that is working, make the dipper stick (the arm section between the boom and the bucket) 600 mm longer. It must still pivot on the end of the boom at the same point, and the same-size bucket should hang from its new end throughout the dig cycle.

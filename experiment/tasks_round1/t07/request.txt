@@ -1,0 +1,1 @@
+Make the Mars globe on the orrery twice as big, 60 mm in diameter instead of 30 mm, still centred where it is on its pin.

@@ -1,0 +1,159 @@
+{
+ "verdict": "PASS",
+ "violations": 0,
+ "findings": [],
+ "expectations": [
+  {
+   "ok": true,
+   "text": "HandWinch moved by [1.5, 0.0, 0.0] m, expected [1.5, 0, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "HandWinch",
+    "by": [
+     1.5,
+     0,
+     0
+    ],
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "Carriage moved by [1.5, 0.0, 0.0] m, expected [1.5, 0, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "Carriage",
+    "by": [
+     1.5,
+     0,
+     0
+    ],
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "WinchDrum moved by [1.5, 0.0, 0.0] m, expected [1.5, 0, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "WinchDrum",
+    "by": [
+     1.5,
+     0,
+     0
+    ],
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "WinchCrank moved by [1.5, 0.0, 0.0] m, expected [1.5, 0, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "WinchCrank",
+    "by": [
+     1.5,
+     0,
+     0
+    ],
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "WinchGrip moved by [1.5, 0.0, 0.0] m, expected [1.5, 0, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "WinchGrip",
+    "by": [
+     1.5,
+     0,
+     0
+    ],
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "WinchRail moved by [1.5, 0.0, 0.0] m, expected [1.5, 0, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "WinchRail",
+    "by": [
+     1.5,
+     0,
+     0
+    ],
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "The gap between HandWinch and ChamberWall_E along X is 2.9000 m, expected 2.9",
+   "expect": {
+    "type": "gap",
+    "object": "HandWinch",
+    "other": "ChamberWall_E",
+    "axis": "X",
+    "value": 2.9,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "Paddle has its origin at Z -3.0000 m, expected -3.0",
+   "expect": {
+    "type": "position",
+    "object": "Paddle",
+    "axis": "Z",
+    "value": -3.0,
+    "tolerance": 0.001,
+    "frame": 1
+   }
+  },
+  {
+   "ok": true,
+   "text": "Paddle has its origin at Z -2.2000 m, expected -2.2",
+   "expect": {
+    "type": "position",
+    "object": "Paddle",
+    "axis": "Z",
+    "value": -2.2,
+    "tolerance": 0.001,
+    "frame": 109
+   }
+  },
+  {
+   "ok": true,
+   "text": "ChamberWall_E moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "ChamberWall_E"
+   }
+  },
+  {
+   "ok": true,
+   "text": "Bank_E moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "Bank_E"
+   }
+  },
+  {
+   "ok": true,
+   "text": "Towpath_E moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "Towpath_E"
+   }
+  },
+  {
+   "ok": true,
+   "text": "Heel_E moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "Heel_E"
+   }
+  }
+ ]
+}

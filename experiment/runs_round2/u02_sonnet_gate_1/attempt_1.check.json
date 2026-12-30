@@ -1,0 +1,172 @@
+{
+ "verdict": "FAIL",
+ "violations": 6,
+ "findings": [
+  {
+   "kind": "shared",
+   "violation": true,
+   "name": "light:WallLamp_1",
+   "text": "light WallLamp_1 was changed, and it is also used by WallLamp_1, outside the scope. Give the edited object its own copy",
+   "users": [
+    "object:WallLamp_1"
+   ],
+   "paths": [
+    "animation_data.drivers[energy#0].driver.expression"
+   ]
+  },
+  {
+   "kind": "shared",
+   "violation": true,
+   "name": "light:WallLamp_2",
+   "text": "light WallLamp_2 was changed, and it is also used by WallLamp_2, outside the scope. Give the edited object its own copy",
+   "users": [
+    "object:WallLamp_2"
+   ],
+   "paths": [
+    "animation_data.drivers[energy#0].driver.expression"
+   ]
+  },
+  {
+   "kind": "shared",
+   "violation": true,
+   "name": "light:WallLamp_3",
+   "text": "light WallLamp_3 was changed, and it is also used by WallLamp_3, outside the scope. Give the edited object its own copy",
+   "users": [
+    "object:WallLamp_3"
+   ],
+   "paths": [
+    "animation_data.drivers[energy#0].driver.expression"
+   ]
+  },
+  {
+   "kind": "shared",
+   "violation": true,
+   "name": "light:WallLamp_4",
+   "text": "light WallLamp_4 was changed, and it is also used by WallLamp_4, outside the scope. Give the edited object its own copy",
+   "users": [
+    "object:WallLamp_4"
+   ],
+   "paths": [
+    "animation_data.drivers[energy#0].driver.expression"
+   ]
+  },
+  {
+   "kind": "relation",
+   "violation": true,
+   "name": "object:ShutterTrack_1",
+   "text": "ShutterTrack_1 responds differently to Console [\"sequence\"]",
+   "control": "object:Console|[\"sequence\"]"
+  },
+  {
+   "kind": "relation",
+   "violation": true,
+   "name": "object:ShutterTrack_2",
+   "text": "ShutterTrack_2 responds differently to Console [\"sequence\"]",
+   "control": "object:Console|[\"sequence\"]"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:ShutterMotor",
+   "text": "ShutterMotor ended up 800.0 mm from where it was at frame 113, carried along by Shutter as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:ShutterRib_1",
+   "text": "ShutterRib_1 ended up 800.0 mm from where it was at frame 150, carried along by Shutter as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:ShutterRib_2",
+   "text": "ShutterRib_2 ended up 800.0 mm from where it was at frame 113, carried along by Shutter as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:ShutterRib_3",
+   "text": "ShutterRib_3 ended up 800.0 mm from where it was at frame 113, carried along by Shutter as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:ShutterRib_4",
+   "text": "ShutterRib_4 ended up 800.0 mm from where it was at frame 113, carried along by Shutter as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:ShutterRib_5",
+   "text": "ShutterRib_5 ended up 800.0 mm from where it was at frame 113, carried along by Shutter as in the original"
+  }
+ ],
+ "expectations": [
+  {
+   "ok": true,
+   "text": "Shutter has its origin at X 5.6801 m, expected 5.6801",
+   "expect": {
+    "type": "position",
+    "object": "Shutter",
+    "axis": "X",
+    "value": 5.6801,
+    "frame": 150,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "Shutter has its origin at X 1.8345 m, expected 1.8345",
+   "expect": {
+    "type": "position",
+    "object": "Shutter",
+    "axis": "X",
+    "value": 1.8345,
+    "frame": 45,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "Gantry has its origin at Z 1.7000 m, expected 1.7",
+   "expect": {
+    "type": "position",
+    "object": "Gantry",
+    "axis": "Z",
+    "value": 1.7,
+    "frame": 95
+   }
+  },
+  {
+   "ok": true,
+   "text": "Gantry has its origin at Z 0.5000 m, expected 0.5",
+   "expect": {
+    "type": "position",
+    "object": "Gantry",
+    "axis": "Z",
+    "value": 0.5,
+    "frame": 45
+   }
+  },
+  {
+   "ok": true,
+   "text": "ShutterTrack_1 measures 6.0000 m along X, expected 6.0",
+   "expect": {
+    "type": "size",
+    "object": "ShutterTrack_1",
+    "axis": "X",
+    "value": 6.0
+   }
+  },
+  {
+   "ok": true,
+   "text": "ShutterTrack_2 measures 6.0000 m along X, expected 6.0",
+   "expect": {
+    "type": "size",
+    "object": "ShutterTrack_2",
+    "axis": "X",
+    "value": 6.0
+   }
+  }
+ ]
+}

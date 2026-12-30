@@ -1,0 +1,166 @@
+{
+ "verdict": "FAIL",
+ "violations": 4,
+ "findings": [
+  {
+   "kind": "relation",
+   "violation": true,
+   "name": "object:FeedHorn",
+   "text": "FeedHorn responds differently to RingHub (and 4 more changed links)",
+   "control": "object:RingHub",
+   "also": 4
+  },
+  {
+   "kind": "relation",
+   "violation": true,
+   "name": "object:FeedStrut_1",
+   "text": "FeedStrut_1 responds differently to RingHub (and 4 more changed links)",
+   "control": "object:RingHub",
+   "also": 4
+  },
+  {
+   "kind": "relation",
+   "violation": true,
+   "name": "object:FeedStrut_2",
+   "text": "FeedStrut_2 responds differently to RingHub (and 4 more changed links)",
+   "control": "object:RingHub",
+   "also": 4
+  },
+  {
+   "kind": "relation",
+   "violation": true,
+   "name": "object:FeedStrut_3",
+   "text": "FeedStrut_3 responds differently to RingHub (and 4 more changed links)",
+   "control": "object:RingHub",
+   "also": 4
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:CrewArray_1",
+   "text": "CrewArray_1 ended up 2592.0 mm from where it was at frame 90, carried along by CrewCapsule as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:CrewArray_2",
+   "text": "CrewArray_2 ended up 2592.0 mm from where it was at frame 90, carried along by CrewCapsule as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:CrewNozzle",
+   "text": "CrewNozzle ended up 2592.0 mm from where it was at frame 90, carried along by CrewCapsule as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:CrewThruster_1",
+   "text": "CrewThruster_1 ended up 2592.0 mm from where it was at frame 90, carried along by CrewCapsule as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:CrewThruster_2",
+   "text": "CrewThruster_2 ended up 2592.0 mm from where it was at frame 90, carried along by CrewCapsule as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:CrewThruster_3",
+   "text": "CrewThruster_3 ended up 2592.0 mm from where it was at frame 90, carried along by CrewCapsule as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:CrewThruster_4",
+   "text": "CrewThruster_4 ended up 2592.0 mm from where it was at frame 90, carried along by CrewCapsule as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:CrewTrunk",
+   "text": "CrewTrunk ended up 2592.0 mm from where it was at frame 90, carried along by CrewCapsule as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:FeedHorn",
+   "text": "FeedHorn ended up 4183.5 mm from where it was at frame 51, carried along by MainDish as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:FeedStrut_1",
+   "text": "FeedStrut_1 ended up 3878.3 mm from where it was at frame 20, carried along by MainDish as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:FeedStrut_2",
+   "text": "FeedStrut_2 ended up 3812.0 mm from where it was at frame 90, carried along by MainDish as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:FeedStrut_3",
+   "text": "FeedStrut_3 ended up 3491.5 mm from where it was at frame 120, carried along by MainDish as in the original"
+  }
+ ],
+ "expectations": [
+  {
+   "ok": true,
+   "text": "CrewCapsule has its origin at Z 15.0500 m, expected 15.05",
+   "expect": {
+    "type": "position",
+    "object": "CrewCapsule",
+    "axis": "Z",
+    "value": 15.05,
+    "frame": 20,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "CrewCapsule has its origin at Z 3.0500 m, expected 3.05",
+   "expect": {
+    "type": "position",
+    "object": "CrewCapsule",
+    "axis": "Z",
+    "value": 3.05,
+    "frame": 90,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "CrewCapsule has its origin at Z 3.0500 m, expected 3.05",
+   "expect": {
+    "type": "position",
+    "object": "CrewCapsule",
+    "axis": "Z",
+    "value": 3.05,
+    "frame": 120,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "CargoCapsule moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "CargoCapsule",
+    "frame": 90
+   }
+  },
+  {
+   "ok": true,
+   "text": "HelixAntenna_1 moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "HelixAntenna_1",
+    "frame": 100
+   }
+  }
+ ]
+}

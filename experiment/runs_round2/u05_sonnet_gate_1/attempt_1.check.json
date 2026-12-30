@@ -1,0 +1,82 @@
+{
+ "verdict": "PASS",
+ "violations": 0,
+ "findings": [
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:RoundCutter_mid",
+   "text": "RoundCutter_mid was added"
+  }
+ ],
+ "expectations": [
+  {
+   "ok": true,
+   "text": "RoundWindow_1 moved by [-0.8, 0.0, 0.0] m, expected [-0.8, 0, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "RoundWindow_1",
+    "by": [
+     -0.8,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "RoundGlass_1 moved by [-0.8, 0.0, 0.0] m, expected [-0.8, 0, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "RoundGlass_1",
+    "by": [
+     -0.8,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "RoundHood_1 moved by [-0.8, 0.0, 0.0] m, expected [-0.8, 0, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "RoundHood_1",
+    "by": [
+     -0.8,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "RoundTrim_1 moved by [-0.8, 0.0, 0.0] m, expected [-0.8, 0, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "RoundTrim_1",
+    "by": [
+     -0.8,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "RoundWindow_0 moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "RoundWindow_0"
+   }
+  },
+  {
+   "ok": true,
+   "text": "RoundWindow_2 moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "RoundWindow_2"
+   }
+  }
+ ]
+}

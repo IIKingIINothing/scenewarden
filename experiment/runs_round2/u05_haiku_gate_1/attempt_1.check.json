@@ -1,0 +1,122 @@
+{
+ "verdict": "PASS",
+ "violations": 0,
+ "findings": [
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:RoundCut_1",
+   "text": "RoundCut_1 was added"
+  }
+ ],
+ "expectations": [
+  {
+   "ok": true,
+   "text": "RoundWindow_1 moved by [-0.8, 0.0, 0.0] m, expected [-0.8, 0, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "RoundWindow_1",
+    "by": [
+     -0.8,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "RoundGlass_1 moved by [-0.8, 0.0, 0.0] m, expected [-0.8, 0, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "RoundGlass_1",
+    "by": [
+     -0.8,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "RoundTrim_1 moved by [-0.8, 0.0, 0.0] m, expected [-0.8, 0, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "RoundTrim_1",
+    "by": [
+     -0.8,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "RoundHood_1 moved by [-0.8, 0.0, 0.0] m, expected [-0.8, 0, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "RoundHood_1",
+    "by": [
+     -0.8,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "RoundWindow_0 moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "RoundWindow_0"
+   }
+  },
+  {
+   "ok": true,
+   "text": "RoundWindow_2 moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "RoundWindow_2"
+   }
+  },
+  {
+   "ok": true,
+   "text": "RoundGlass_0 moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "RoundGlass_0"
+   }
+  },
+  {
+   "ok": true,
+   "text": "RoundGlass_2 moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "RoundGlass_2"
+   }
+  },
+  {
+   "ok": true,
+   "text": "RoundCut_1 has its center at X -1.4000 m, expected -1.4",
+   "expect": {
+    "type": "position",
+    "object": "RoundCut_1",
+    "axis": "X",
+    "value": -1.4,
+    "tolerance": 0.001,
+    "point": "center"
+   }
+  },
+  {
+   "ok": true,
+   "text": "RoundCut_1 has its center at Z 5.2000 m, expected 5.2",
+   "expect": {
+    "type": "position",
+    "object": "RoundCut_1",
+    "axis": "Z",
+    "value": 5.2,
+    "tolerance": 0.001,
+    "point": "center"
+   }
+  }
+ ]
+}

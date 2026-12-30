@@ -1,0 +1,66 @@
+{
+ "verdict": "PASS",
+ "violations": 0,
+ "findings": [],
+ "expectations": [
+  {
+   "ok": true,
+   "text": "Bumper_B has its min at Z 0.3400 m, expected 0.34",
+   "expect": {
+    "type": "position",
+    "object": "Bumper_B",
+    "axis": "Z",
+    "point": "min",
+    "value": 0.34,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "Bumper_B has its max at Z 0.4600 m, expected 0.46",
+   "expect": {
+    "type": "position",
+    "object": "Bumper_B",
+    "axis": "Z",
+    "point": "max",
+    "value": 0.46,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "Bumper_B measures 8.7200 m along X, expected 8.72",
+   "expect": {
+    "type": "size",
+    "object": "Bumper_B",
+    "axis": "X",
+    "value": 8.72,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "Slats_B moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "Slats_B"
+   }
+  },
+  {
+   "ok": true,
+   "text": "Suitcase_B3 moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "Suitcase_B3"
+   }
+  },
+  {
+   "ok": true,
+   "text": "Bumper_A moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "Bumper_A"
+   }
+  }
+ ]
+}

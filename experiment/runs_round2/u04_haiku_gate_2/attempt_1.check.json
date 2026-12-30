@@ -1,0 +1,215 @@
+{
+ "verdict": "FAIL",
+ "violations": 2,
+ "findings": [
+  {
+   "kind": "outside",
+   "violation": true,
+   "name": "nodetree:Lineside",
+   "text": "nodetree Lineside had its material changed, which the scope does not allow, used by LinesideFence (nodes[Object Info].inputs[Object].default_value: Cube.007 to Fence post source)",
+   "aspect": "material",
+   "paths": [
+    "nodes[Object Info].inputs[Object].default_value"
+   ]
+  },
+  {
+   "kind": "outside",
+   "violation": true,
+   "name": "nodetree:Paling",
+   "text": "nodetree Paling had its material changed, which the scope does not allow, used by PaddockFence (nodes[Group Input].outputs[Socket_3].display_shape: LINE to CIRCLE; nodes[Object Info].inputs[Object].default_value: nothing to Fence post source; links[Group Input.Socket_3>Object Info.Object]: True to (absent))",
+   "aspect": "material",
+   "paths": [
+    "nodes[Group Input].outputs[Socket_3].display_shape",
+    "nodes[Object Info].inputs[Object].default_value",
+    "links[Group Input.Socket_3>Object Info.Object]"
+   ]
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:Fence post source",
+   "text": "Fence post source was added"
+  }
+ ],
+ "expectations": [
+  {
+   "ok": true,
+   "text": "Cube.007 measures 0.0410 m along Z, expected 0.041",
+   "expect": {
+    "type": "size",
+    "object": "Cube.007",
+    "axis": "Z",
+    "value": 0.041,
+    "tolerance": 0.0005
+   }
+  },
+  {
+   "ok": true,
+   "text": "Cube.007 measures 0.0092 m along X, expected 0.0092",
+   "expect": {
+    "type": "size",
+    "object": "Cube.007",
+    "axis": "X",
+    "value": 0.0092,
+    "tolerance": 0.0002
+   }
+  },
+  {
+   "ok": true,
+   "text": "Cube.007 measures 0.0092 m along Y, expected 0.0092",
+   "expect": {
+    "type": "size",
+    "object": "Cube.007",
+    "axis": "Y",
+    "value": 0.0092,
+    "tolerance": 0.0002
+   }
+  },
+  {
+   "ok": true,
+   "text": "Cube.007 has its min at Z 0.0020 m, expected 0.002",
+   "expect": {
+    "type": "position",
+    "object": "Cube.007",
+    "axis": "Z",
+    "value": 0.002,
+    "point": "min",
+    "tolerance": 0.0005
+   }
+  },
+  {
+   "ok": true,
+   "text": "Cube.007 has its origin at X 0.2220 m, expected 0.222",
+   "expect": {
+    "type": "position",
+    "object": "Cube.007",
+    "axis": "X",
+    "value": 0.222,
+    "tolerance": 0.0005
+   }
+  },
+  {
+   "ok": true,
+   "text": "Cube.007 has its origin at Y -0.3750 m, expected -0.375",
+   "expect": {
+    "type": "position",
+    "object": "Cube.007",
+    "axis": "Y",
+    "value": -0.375,
+    "tolerance": 0.0005
+   }
+  },
+  {
+   "ok": true,
+   "text": "LampBody_2 moves partly with Cube.007",
+   "expect": {
+    "type": "follows",
+    "object": "LampBody_2",
+    "control": "Cube.007"
+   }
+  },
+  {
+   "ok": true,
+   "text": "LampLens_2 moves rigidly with LampBody_2",
+   "expect": {
+    "type": "follows",
+    "object": "LampLens_2",
+    "control": "LampBody_2"
+   }
+  },
+  {
+   "ok": true,
+   "text": "Fence post source measures 0.0310 m along Z, expected 0.031",
+   "expect": {
+    "type": "size",
+    "object": "Fence post source",
+    "axis": "Z",
+    "value": 0.031,
+    "tolerance": 0.0005
+   }
+  },
+  {
+   "ok": true,
+   "text": "Fence post source has its origin at X 0.2220 m, expected 0.222",
+   "expect": {
+    "type": "position",
+    "object": "Fence post source",
+    "axis": "X",
+    "value": 0.222,
+    "tolerance": 0.0005
+   }
+  },
+  {
+   "ok": true,
+   "text": "GatePost_1 moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "GatePost_1"
+   }
+  },
+  {
+   "ok": true,
+   "text": "SignalBox moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "SignalBox"
+   }
+  },
+  {
+   "ok": true,
+   "text": "LinesideFence moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "LinesideFence"
+   }
+  },
+  {
+   "ok": true,
+   "text": "PaddockFence moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "PaddockFence"
+   }
+  },
+  {
+   "ok": true,
+   "text": "LampBody_2 moved by [0.0, 0.0, 0.01] m, expected [0, 0, 0.01]",
+   "expect": {
+    "type": "moved",
+    "object": "LampBody_2",
+    "by": [
+     0,
+     0,
+     0.01
+    ],
+    "tolerance": 0.0005
+   }
+  },
+  {
+   "ok": true,
+   "text": "LampLens_2 moved by [0.0, 0.0, 0.01] m, expected [0, 0, 0.01]",
+   "expect": {
+    "type": "moved",
+    "object": "LampLens_2",
+    "by": [
+     0,
+     0,
+     0.01
+    ],
+    "tolerance": 0.0005
+   }
+  },
+  {
+   "ok": true,
+   "text": "LampBody_2 has its origin at Z 0.0430 m, expected 0.043",
+   "expect": {
+    "type": "position",
+    "object": "LampBody_2",
+    "axis": "Z",
+    "value": 0.043,
+    "point": "origin",
+    "tolerance": 0.0005
+   }
+  }
+ ]
+}

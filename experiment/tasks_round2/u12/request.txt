@@ -1,0 +1,1 @@
+Have the white crew capsule finish docking at frame 90 instead of frame 120, still setting off at frame 20. Also aim the big dish antenna at the red relay satellite instead of at Earth for the whole animation.

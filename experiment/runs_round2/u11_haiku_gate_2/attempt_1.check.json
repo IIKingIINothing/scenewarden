@@ -1,0 +1,130 @@
+{
+ "verdict": "PASS",
+ "violations": 0,
+ "findings": [
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:Cowling_FuelSide",
+   "text": "Cowling_FuelSide was added"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:LadderCastor_1",
+   "text": "LadderCastor_1 ended up 1500.0 mm from where it was at frame 1, carried along by BoardingLadder as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:LadderCastor_3",
+   "text": "LadderCastor_3 ended up 1500.0 mm from where it was at frame 1, carried along by BoardingLadder as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:LadderRail_1",
+   "text": "LadderRail_1 ended up 1500.0 mm from where it was at frame 1, carried along by BoardingLadder as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:LadderRail_3",
+   "text": "LadderRail_3 ended up 1500.0 mm from where it was at frame 1, carried along by BoardingLadder as in the original"
+  }
+ ],
+ "expectations": [
+  {
+   "ok": true,
+   "text": "Cowling_FuelSide exists",
+   "expect": {
+    "type": "exists",
+    "object": "Cowling_FuelSide"
+   }
+  },
+  {
+   "ok": true,
+   "text": "Cowling_FuelSide has colours [[1.0, 0.35, 0.0]], expected [1.0, 0.35, 0.0]",
+   "expect": {
+    "type": "color",
+    "object": "Cowling_FuelSide",
+    "value": [
+     1.0,
+     0.35,
+     0.0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "Cowling_FuelSide measures 1.2400 m along X, expected 1.24",
+   "expect": {
+    "type": "size",
+    "object": "Cowling_FuelSide",
+    "axis": "X",
+    "value": 1.24,
+    "tolerance": 0.002
+   }
+  },
+  {
+   "ok": true,
+   "text": "Cowling_FuelSide has its center at X -3.4000 m, expected -3.4",
+   "expect": {
+    "type": "position",
+    "object": "Cowling_FuelSide",
+    "axis": "X",
+    "value": -3.4,
+    "point": "center",
+    "tolerance": 0.002
+   }
+  },
+  {
+   "ok": true,
+   "text": "Cowling has its center at X 3.4000 m, expected 3.4",
+   "expect": {
+    "type": "position",
+    "object": "Cowling",
+    "axis": "X",
+    "value": 3.4,
+    "point": "center",
+    "tolerance": 0.002
+   }
+  },
+  {
+   "ok": true,
+   "text": "BoardingLadder moved by [1.5, 0.0, 0.0] m, expected [1.5, 0.0, 0.0]",
+   "expect": {
+    "type": "moved",
+    "object": "BoardingLadder",
+    "by": [
+     1.5,
+     0.0,
+     0.0
+    ],
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "LadderRail_1 moved by [1.5, 0.0, 0.0] m, expected [1.5, 0.0, 0.0]",
+   "expect": {
+    "type": "moved",
+    "object": "LadderRail_1",
+    "by": [
+     1.5,
+     0.0,
+     0.0
+    ],
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "FloorStud moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "FloorStud"
+   }
+  }
+ ]
+}

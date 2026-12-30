@@ -1,0 +1,1 @@
+The top tread of the spiral stair stops short of the gallery floor. Make the spiral stair rise 200 mm per step instead of 180 mm, with the first step staying where it is and the brackets and balusters moving with their treads.
