@@ -18,3 +18,9 @@ Checker frozen at tag `frozen-1`. Tasks and graders written by a separate Claude
 **Grader errors.** Every failure in every arm is read by hand. A grader is changed only if it is wrong by the wording of the request, and then for all arms. Changes are listed.
 
 **Limits known in advance.** Small sample, synthetic scenes, one model family as builder, task author and contestant.
+
+## Amendment 1, before any agent ran
+
+The tool's author (Claude) deleted the original graders, reference edits and builder scripts by mistake while moving them out of the agents' reach: the encryption step failed and the delete still ran. The 12 scenes and requests survived unchanged. A second independent Claude Opus session, which also did not see the tool, wrote new graders from the scenes and requests alone, before any run. The tool's author still had not read the tasks.
+
+Graders frozen before any run: sha256 3911312f5bb2a1b9772d4a449cace0116ddb97fbab74de2ec244b671f9a561b3.
