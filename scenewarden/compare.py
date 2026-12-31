@@ -402,7 +402,8 @@ def expectation(e, before, after):
         block = full(e["block"])
         e = {**e, "path": known_path(after["stored"].get(block, {}), e["path"])}
         value = after["stored"].get(block, {}).get(e["path"], "(absent)")
-        ok = value == e["value"] or type(value) in (int, float) and type(e["value"]) in (int, float) \
+        named = isinstance(value, dict) and "ref" in value and e["value"] in (value["ref"], value["ref"].split(":", 1)[1])
+        ok = value == e["value"] or named or type(value) in (int, float) and type(e["value"]) in (int, float) \
             and abs(value - e["value"]) <= tolerance
         return ok, f"{label(block)} {e['path']} is {show(value)}, expected {show(e['value'])}"
     if name not in after["stored"]:
