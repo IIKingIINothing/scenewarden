@@ -1,0 +1,314 @@
+{
+ "verdict": "PASS",
+ "violations": 0,
+ "findings": [
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:front_wall",
+   "text": "front_wall changed shape, carried along by Cylinder.004 as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:front_wall_lining",
+   "text": "front_wall_lining changed shape, carried along by Cylinder.011 as in the original"
+  }
+ ],
+ "expectations": [
+  {
+   "ok": true,
+   "text": "rose_centre_glass moved by [0.0, 0.0, 0.45] m, expected [0, 0, 0.45]",
+   "expect": {
+    "type": "moved",
+    "object": "rose_centre_glass",
+    "by": [
+     0,
+     0,
+     0.45
+    ],
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "rose_inner_ring moved by [0.0, 0.0, 0.45] m, expected [0, 0, 0.45]",
+   "expect": {
+    "type": "moved",
+    "object": "rose_inner_ring",
+    "by": [
+     0,
+     0,
+     0.45
+    ],
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "rose_rim moved by [0.0, 0.0, 0.45] m, expected [0, 0, 0.45]",
+   "expect": {
+    "type": "moved",
+    "object": "rose_rim",
+    "by": [
+     0,
+     0,
+     0.45
+    ],
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "rose_petal.000 moved by [0.0, 0.0, 0.45] m, expected [0, 0, 0.45]",
+   "expect": {
+    "type": "moved",
+    "object": "rose_petal.000",
+    "by": [
+     0,
+     0,
+     0.45
+    ],
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "rose_petal.001 moved by [0.0, 0.0, 0.45] m, expected [0, 0, 0.45]",
+   "expect": {
+    "type": "moved",
+    "object": "rose_petal.001",
+    "by": [
+     0,
+     0,
+     0.45
+    ],
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "rose_petal.002 moved by [0.0, 0.0, 0.45] m, expected [0, 0, 0.45]",
+   "expect": {
+    "type": "moved",
+    "object": "rose_petal.002",
+    "by": [
+     0,
+     0,
+     0.45
+    ],
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "rose_petal.003 moved by [0.0, 0.0, 0.45] m, expected [0, 0, 0.45]",
+   "expect": {
+    "type": "moved",
+    "object": "rose_petal.003",
+    "by": [
+     0,
+     0,
+     0.45
+    ],
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "rose_petal.004 moved by [0.0, 0.0, 0.45] m, expected [0, 0, 0.45]",
+   "expect": {
+    "type": "moved",
+    "object": "rose_petal.004",
+    "by": [
+     0,
+     0,
+     0.45
+    ],
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "rose_petal.005 moved by [0.0, 0.0, 0.45] m, expected [0, 0, 0.45]",
+   "expect": {
+    "type": "moved",
+    "object": "rose_petal.005",
+    "by": [
+     0,
+     0,
+     0.45
+    ],
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "rose_petal.006 moved by [0.0, 0.0, 0.45] m, expected [0, 0, 0.45]",
+   "expect": {
+    "type": "moved",
+    "object": "rose_petal.006",
+    "by": [
+     0,
+     0,
+     0.45
+    ],
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "rose_petal.007 moved by [0.0, 0.0, 0.45] m, expected [0, 0, 0.45]",
+   "expect": {
+    "type": "moved",
+    "object": "rose_petal.007",
+    "by": [
+     0,
+     0,
+     0.45
+    ],
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "rose_spoke.000 moved by [0.0, 0.0, 0.45] m, expected [0, 0, 0.45]",
+   "expect": {
+    "type": "moved",
+    "object": "rose_spoke.000",
+    "by": [
+     0,
+     0,
+     0.45
+    ],
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "rose_spoke.001 moved by [0.0, 0.0, 0.45] m, expected [0, 0, 0.45]",
+   "expect": {
+    "type": "moved",
+    "object": "rose_spoke.001",
+    "by": [
+     0,
+     0,
+     0.45
+    ],
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "rose_spoke.002 moved by [0.0, 0.0, 0.45] m, expected [0, 0, 0.45]",
+   "expect": {
+    "type": "moved",
+    "object": "rose_spoke.002",
+    "by": [
+     0,
+     0,
+     0.45
+    ],
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "rose_spoke.003 moved by [0.0, 0.0, 0.45] m, expected [0, 0, 0.45]",
+   "expect": {
+    "type": "moved",
+    "object": "rose_spoke.003",
+    "by": [
+     0,
+     0,
+     0.45
+    ],
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "rose_spoke.004 moved by [0.0, 0.0, 0.45] m, expected [0, 0, 0.45]",
+   "expect": {
+    "type": "moved",
+    "object": "rose_spoke.004",
+    "by": [
+     0,
+     0,
+     0.45
+    ],
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "rose_spoke.005 moved by [0.0, 0.0, 0.45] m, expected [0, 0, 0.45]",
+   "expect": {
+    "type": "moved",
+    "object": "rose_spoke.005",
+    "by": [
+     0,
+     0,
+     0.45
+    ],
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "rose_spoke.006 moved by [0.0, 0.0, 0.45] m, expected [0, 0, 0.45]",
+   "expect": {
+    "type": "moved",
+    "object": "rose_spoke.006",
+    "by": [
+     0,
+     0,
+     0.45
+    ],
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "rose_spoke.007 moved by [0.0, 0.0, 0.45] m, expected [0, 0, 0.45]",
+   "expect": {
+    "type": "moved",
+    "object": "rose_spoke.007",
+    "by": [
+     0,
+     0,
+     0.45
+    ],
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "Cylinder.004 moved by [0.0, 0.0, 0.45] m, expected [0, 0, 0.45]",
+   "expect": {
+    "type": "moved",
+    "object": "Cylinder.004",
+    "by": [
+     0,
+     0,
+     0.45
+    ],
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "Cylinder.011 moved by [0.0, 0.0, 0.45] m, expected [0, 0, 0.45]",
+   "expect": {
+    "type": "moved",
+    "object": "Cylinder.011",
+    "by": [
+     0,
+     0,
+     0.45
+    ],
+    "tolerance": 0.0001
+   }
+  }
+ ]
+}

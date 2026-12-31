@@ -1,0 +1,91 @@
+{
+ "verdict": "PASS",
+ "violations": 0,
+ "findings": [],
+ "expectations": [
+  {
+   "ok": true,
+   "text": "gift_big_ribbon has colours [[0.9, 0.62, 0.12]], expected [0.9, 0.62, 0.12]",
+   "expect": {
+    "type": "color",
+    "object": "gift_big_ribbon",
+    "value": [
+     0.9,
+     0.62,
+     0.12
+    ],
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "gift_big_ribbon_lid has colours [[0.9, 0.62, 0.12]], expected [0.9, 0.62, 0.12]",
+   "expect": {
+    "type": "color",
+    "object": "gift_big_ribbon_lid",
+    "value": [
+     0.9,
+     0.62,
+     0.12
+    ],
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "gift_big_bow has colours [[0.9, 0.62, 0.12]], expected [0.9, 0.62, 0.12]",
+   "expect": {
+    "type": "color",
+    "object": "gift_big_bow",
+    "value": [
+     0.9,
+     0.62,
+     0.12
+    ],
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "Cube.031 has colours [[0.9, 0.62, 0.12]], expected [0.9, 0.62, 0.12]",
+   "expect": {
+    "type": "color",
+    "object": "Cube.031",
+    "value": [
+     0.9,
+     0.62,
+     0.12
+    ],
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "Cube.032 has colours [[0.9, 0.62, 0.12]], expected [0.9, 0.62, 0.12]",
+   "expect": {
+    "type": "color",
+    "object": "Cube.032",
+    "value": [
+     0.9,
+     0.62,
+     0.12
+    ],
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "Cube.034 has colours [[0.9, 0.62, 0.12]], expected [0.9, 0.62, 0.12]",
+   "expect": {
+    "type": "color",
+    "object": "Cube.034",
+    "value": [
+     0.9,
+     0.62,
+     0.12
+    ],
+    "tolerance": 0.0001
+   }
+  }
+ ]
+}

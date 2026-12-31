@@ -1,0 +1,20 @@
+{
+ "verdict": "PASS",
+ "violations": 0,
+ "findings": [],
+ "expectations": [
+  {
+   "ok": true,
+   "text": "duck_big has its min at Y -1.7878 m, expected -1.7878000502644857",
+   "expect": {
+    "type": "position",
+    "object": "duck_big",
+    "axis": "Y",
+    "point": "min",
+    "value": -1.7878000502644857,
+    "frame": 1,
+    "tolerance": 0.0001
+   }
+  }
+ ]
+}

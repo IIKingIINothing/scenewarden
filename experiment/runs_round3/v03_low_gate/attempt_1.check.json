@@ -1,0 +1,261 @@
+{
+ "verdict": "PASS",
+ "violations": 0,
+ "findings": [],
+ "expectations": [
+  {
+   "ok": true,
+   "text": "batten_3 moved by [0.0, 0.0, -1.2] m, expected [0, 0, -1.2]",
+   "expect": {
+    "type": "moved",
+    "object": "batten_3",
+    "by": [
+     0,
+     0,
+     -1.2
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "yoke.004 moved by [0.0, 0.0, -1.2] m, expected [0, 0, -1.2]",
+   "expect": {
+    "type": "moved",
+    "object": "yoke.004",
+    "by": [
+     0,
+     0,
+     -1.2
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "par_can.004 moved by [0.0, 0.0, -1.2] m, expected [0, 0, -1.2]",
+   "expect": {
+    "type": "moved",
+    "object": "par_can.004",
+    "by": [
+     0,
+     0,
+     -1.2
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "yoke.005 moved by [0.0, 0.0, -1.2] m, expected [0, 0, -1.2]",
+   "expect": {
+    "type": "moved",
+    "object": "yoke.005",
+    "by": [
+     0,
+     0,
+     -1.2
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "par_can.005 moved by [0.0, 0.0, -1.2] m, expected [0, 0, -1.2]",
+   "expect": {
+    "type": "moved",
+    "object": "par_can.005",
+    "by": [
+     0,
+     0,
+     -1.2
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "yoke.006 moved by [0.0, 0.0, -1.2] m, expected [0, 0, -1.2]",
+   "expect": {
+    "type": "moved",
+    "object": "yoke.006",
+    "by": [
+     0,
+     0,
+     -1.2
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "par_can.006 moved by [0.0, 0.0, -1.2] m, expected [0, 0, -1.2]",
+   "expect": {
+    "type": "moved",
+    "object": "par_can.006",
+    "by": [
+     0,
+     0,
+     -1.2
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "yoke.007 moved by [0.0, 0.0, -1.2] m, expected [0, 0, -1.2]",
+   "expect": {
+    "type": "moved",
+    "object": "yoke.007",
+    "by": [
+     0,
+     0,
+     -1.2
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "par_can.007 moved by [0.0, 0.0, -1.2] m, expected [0, 0, -1.2]",
+   "expect": {
+    "type": "moved",
+    "object": "par_can.007",
+    "by": [
+     0,
+     0,
+     -1.2
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "Empty.006 moved by [0.0, 0.0, -1.2] m, expected [0, 0, -1.2]",
+   "expect": {
+    "type": "moved",
+    "object": "Empty.006",
+    "by": [
+     0,
+     0,
+     -1.2
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "Empty.007 moved by [0.0, 0.0, -1.2] m, expected [0, 0, -1.2]",
+   "expect": {
+    "type": "moved",
+    "object": "Empty.007",
+    "by": [
+     0,
+     0,
+     -1.2
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "Empty.008 moved by [0.0, 0.0, -1.2] m, expected [0, 0, -1.2]",
+   "expect": {
+    "type": "moved",
+    "object": "Empty.008",
+    "by": [
+     0,
+     0,
+     -1.2
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "batten_1 moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "batten_1"
+   }
+  },
+  {
+   "ok": true,
+   "text": "batten_2 moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "batten_2"
+   }
+  },
+  {
+   "ok": true,
+   "text": "batten_4 moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "batten_4"
+   }
+  },
+  {
+   "ok": true,
+   "text": "batten_5 moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "batten_5"
+   }
+  },
+  {
+   "ok": true,
+   "text": "rope.006 has its min at Z 5.0000 m, expected 5",
+   "expect": {
+    "object": "rope.006",
+    "type": "position",
+    "point": "min",
+    "axis": "Z",
+    "value": 5
+   }
+  },
+  {
+   "ok": true,
+   "text": "rope.006 has its max at Z 8.9000 m, expected 8.9",
+   "expect": {
+    "object": "rope.006",
+    "type": "position",
+    "point": "max",
+    "axis": "Z",
+    "value": 8.9
+   }
+  },
+  {
+   "ok": true,
+   "text": "rope.007 has its min at Z 5.0000 m, expected 5",
+   "expect": {
+    "object": "rope.007",
+    "type": "position",
+    "point": "min",
+    "axis": "Z",
+    "value": 5
+   }
+  },
+  {
+   "ok": true,
+   "text": "rope.007 has its max at Z 8.9000 m, expected 8.9",
+   "expect": {
+    "object": "rope.007",
+    "type": "position",
+    "point": "max",
+    "axis": "Z",
+    "value": 8.9
+   }
+  },
+  {
+   "ok": true,
+   "text": "rope.008 has its min at Z 5.0000 m, expected 5",
+   "expect": {
+    "object": "rope.008",
+    "type": "position",
+    "point": "min",
+    "axis": "Z",
+    "value": 5
+   }
+  },
+  {
+   "ok": true,
+   "text": "rope.008 has its max at Z 8.9000 m, expected 8.9",
+   "expect": {
+    "object": "rope.008",
+    "type": "position",
+    "point": "max",
+    "axis": "Z",
+    "value": 8.9
+   }
+  }
+ ]
+}

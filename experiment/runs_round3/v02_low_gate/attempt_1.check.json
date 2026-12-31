@@ -1,0 +1,150 @@
+{
+ "verdict": "PASS",
+ "violations": 0,
+ "findings": [],
+ "expectations": [
+  {
+   "ok": true,
+   "text": "sightglass_flange_R2 moved by [0.0, 0.0, 0.5] m, expected [0, 0, 0.5]",
+   "expect": {
+    "type": "moved",
+    "object": "sightglass_flange_R2",
+    "by": [
+     0,
+     0,
+     0.5
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "sightglass_pane_R2 moved by [0.0, 0.0, 0.5] m, expected [0, 0, 0.5]",
+   "expect": {
+    "type": "moved",
+    "object": "sightglass_pane_R2",
+    "by": [
+     0,
+     0,
+     0.5
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "Cylinder.015 moved by [0.0, 0.0, 0.5] m, expected [0, 0, 0.5]",
+   "expect": {
+    "type": "moved",
+    "object": "Cylinder.015",
+    "by": [
+     0,
+     0,
+     0.5
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "bolt.008 moved by [0.0, 0.0, 0.5] m, expected [0, 0, 0.5]",
+   "expect": {
+    "type": "moved",
+    "object": "bolt.008",
+    "by": [
+     0,
+     0,
+     0.5
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "bolt.009 moved by [0.0, 0.0, 0.5] m, expected [0, 0, 0.5]",
+   "expect": {
+    "type": "moved",
+    "object": "bolt.009",
+    "by": [
+     0,
+     0,
+     0.5
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "bolt.010 moved by [0.0, 0.0, 0.5] m, expected [0, 0, 0.5]",
+   "expect": {
+    "type": "moved",
+    "object": "bolt.010",
+    "by": [
+     0,
+     0,
+     0.5
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "bolt.011 moved by [0.0, 0.0, 0.5] m, expected [0, 0, 0.5]",
+   "expect": {
+    "type": "moved",
+    "object": "bolt.011",
+    "by": [
+     0,
+     0,
+     0.5
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "bolt.012 moved by [0.0, 0.0, 0.5] m, expected [0, 0, 0.5]",
+   "expect": {
+    "type": "moved",
+    "object": "bolt.012",
+    "by": [
+     0,
+     0,
+     0.5
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "bolt.013 moved by [0.0, 0.0, 0.5] m, expected [0, 0, 0.5]",
+   "expect": {
+    "type": "moved",
+    "object": "bolt.013",
+    "by": [
+     0,
+     0,
+     0.5
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "bolt.014 moved by [0.0, 0.0, 0.5] m, expected [0, 0, 0.5]",
+   "expect": {
+    "type": "moved",
+    "object": "bolt.014",
+    "by": [
+     0,
+     0,
+     0.5
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "bolt.015 moved by [0.0, 0.0, 0.5] m, expected [0, 0, 0.5]",
+   "expect": {
+    "type": "moved",
+    "object": "bolt.015",
+    "by": [
+     0,
+     0,
+     0.5
+    ]
+   }
+  }
+ ]
+}

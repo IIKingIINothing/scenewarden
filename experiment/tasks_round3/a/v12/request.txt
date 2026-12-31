@@ -1,0 +1,1 @@
+On the car deck, move the three cars in lane 2 (car_L2a, car_L2b, car_L2c) forward 3 m towards the bow, which is +Y. Take away the trailer in lane 4 completely, and change the bodywork of the yellow van to white, RGB (0.9, 0.9, 0.9).

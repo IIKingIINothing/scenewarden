@@ -1,0 +1,155 @@
+{
+ "verdict": "PASS",
+ "violations": 0,
+ "findings": [],
+ "expectations": [
+  {
+   "ok": true,
+   "text": "jet measures 2.7500 m along Z, expected 2.75",
+   "expect": {
+    "frame": 1,
+    "axis": "Z",
+    "type": "size",
+    "object": "jet",
+    "value": 2.75,
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "spray_top has its origin at Z 3.2200 m, expected 3.2199999999999998",
+   "expect": {
+    "frame": 1,
+    "axis": "Z",
+    "type": "position",
+    "object": "spray_top",
+    "value": 3.2199999999999998,
+    "tolerance": 0.0001,
+    "point": "origin"
+   }
+  },
+  {
+   "ok": true,
+   "text": "spray_top measures 0.2000 m along Z, expected 0.2",
+   "expect": {
+    "frame": 1,
+    "axis": "Z",
+    "type": "size",
+    "object": "spray_top",
+    "value": 0.2,
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "jet measures 1.4593 m along Z, expected 1.459259",
+   "expect": {
+    "frame": 12,
+    "axis": "Z",
+    "type": "size",
+    "object": "jet",
+    "value": 1.459259,
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "spray_top has its origin at Z 1.9293 m, expected 1.929259",
+   "expect": {
+    "frame": 12,
+    "axis": "Z",
+    "type": "position",
+    "object": "spray_top",
+    "value": 1.929259,
+    "tolerance": 0.0001,
+    "point": "origin"
+   }
+  },
+  {
+   "ok": true,
+   "text": "spray_top measures 0.2000 m along Z, expected 0.2",
+   "expect": {
+    "frame": 12,
+    "axis": "Z",
+    "type": "size",
+    "object": "spray_top",
+    "value": 0.2,
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "jet measures 1.9037 m along Z, expected 1.903704",
+   "expect": {
+    "frame": 30,
+    "axis": "Z",
+    "type": "size",
+    "object": "jet",
+    "value": 1.903704,
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "spray_top has its origin at Z 2.3737 m, expected 2.373704",
+   "expect": {
+    "frame": 30,
+    "axis": "Z",
+    "type": "position",
+    "object": "spray_top",
+    "value": 2.373704,
+    "tolerance": 0.0001,
+    "point": "origin"
+   }
+  },
+  {
+   "ok": true,
+   "text": "spray_top measures 0.2000 m along Z, expected 0.2",
+   "expect": {
+    "frame": 30,
+    "axis": "Z",
+    "type": "size",
+    "object": "spray_top",
+    "value": 0.2,
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "jet measures 1.6500 m along Z, expected 1.65",
+   "expect": {
+    "frame": 55,
+    "axis": "Z",
+    "type": "size",
+    "object": "jet",
+    "value": 1.65,
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "spray_top has its origin at Z 2.1200 m, expected 2.12",
+   "expect": {
+    "frame": 55,
+    "axis": "Z",
+    "type": "position",
+    "object": "spray_top",
+    "value": 2.12,
+    "tolerance": 0.0001,
+    "point": "origin"
+   }
+  },
+  {
+   "ok": true,
+   "text": "spray_top measures 0.2000 m along Z, expected 0.2",
+   "expect": {
+    "frame": 55,
+    "axis": "Z",
+    "type": "size",
+    "object": "spray_top",
+    "value": 0.2,
+    "tolerance": 0.0001
+   }
+  }
+ ]
+}

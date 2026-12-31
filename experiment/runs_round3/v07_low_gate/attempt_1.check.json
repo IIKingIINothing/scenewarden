@@ -1,0 +1,36 @@
+{
+ "verdict": "PASS",
+ "violations": 0,
+ "findings": [],
+ "expectations": [
+  {
+   "ok": true,
+   "text": "vial.012 hide_render is True, expected True",
+   "expect": {
+    "type": "setting",
+    "block": "object:vial.012",
+    "path": "hide_render",
+    "value": true
+   }
+  },
+  {
+   "ok": true,
+   "text": "vial.012 hide_viewport is True, expected True",
+   "expect": {
+    "type": "setting",
+    "block": "object:vial.012",
+    "path": "hide_viewport",
+    "value": true
+   }
+  },
+  {
+   "ok": true,
+   "text": "3 objects match samples_*, expected 3",
+   "expect": {
+    "type": "count",
+    "object": "samples_*",
+    "value": 3
+   }
+  }
+ ]
+}

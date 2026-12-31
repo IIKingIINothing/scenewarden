@@ -1,0 +1,1 @@
+There are three gas bottles in the rack and room for one more at the +X end: add a fourth identical bottle there with its valve cap, at the same spacing as the others. Then make all four valve caps green, RGB (0.05, 0.5, 0.1).

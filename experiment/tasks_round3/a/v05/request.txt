@@ -1,0 +1,1 @@
+Our inspection drone is flying too low along the hull. Make its whole flight 1.5 m higher, with the same route, timing and turns otherwise.

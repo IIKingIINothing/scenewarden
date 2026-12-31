@@ -1,0 +1,218 @@
+{
+ "verdict": "PASS",
+ "violations": 0,
+ "findings": [
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "mesh:tp",
+   "text": "mesh tp is no longer in the file"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "mesh:tr",
+   "text": "mesh tr is no longer in the file"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:car_L2a_glass",
+   "text": "car_L2a_glass ended up 3000.0 mm from where it was, carried along by car_L2a as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:car_L2b_glass",
+   "text": "car_L2b_glass ended up 3000.0 mm from where it was, carried along by car_L2b as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:car_L2c_glass",
+   "text": "car_L2c_glass ended up 3000.0 mm from where it was, carried along by car_L2c as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:trailer",
+   "text": "trailer was removed"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:trailer_tarp",
+   "text": "trailer_tarp was removed"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:trailer_wheel",
+   "text": "trailer_wheel was removed"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:trailer_wheel.001",
+   "text": "trailer_wheel.001 was removed"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:wheel.012",
+   "text": "wheel.012 ended up 3000.0 mm from where it was, carried along by car_L2a as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:wheel.013",
+   "text": "wheel.013 ended up 3000.0 mm from where it was, carried along by car_L2a as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:wheel.014",
+   "text": "wheel.014 ended up 3000.0 mm from where it was, carried along by car_L2a as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:wheel.015",
+   "text": "wheel.015 ended up 3000.0 mm from where it was, carried along by car_L2a as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:wheel.016",
+   "text": "wheel.016 ended up 3000.0 mm from where it was, carried along by car_L2b as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:wheel.017",
+   "text": "wheel.017 ended up 3000.0 mm from where it was, carried along by car_L2b as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:wheel.018",
+   "text": "wheel.018 ended up 3000.0 mm from where it was, carried along by car_L2b as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:wheel.019",
+   "text": "wheel.019 ended up 3000.0 mm from where it was, carried along by car_L2b as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:wheel.020",
+   "text": "wheel.020 ended up 3000.0 mm from where it was, carried along by car_L2c as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:wheel.021",
+   "text": "wheel.021 ended up 3000.0 mm from where it was, carried along by car_L2c as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:wheel.022",
+   "text": "wheel.022 ended up 3000.0 mm from where it was, carried along by car_L2c as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:wheel.023",
+   "text": "wheel.023 ended up 3000.0 mm from where it was, carried along by car_L2c as in the original"
+  }
+ ],
+ "expectations": [
+  {
+   "ok": true,
+   "text": "car_L2a moved by [0.0, 3.0, 0.0] m, expected [0, 3, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "car_L2a",
+    "by": [
+     0,
+     3,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "car_L2b moved by [0.0, 3.0, 0.0] m, expected [0, 3, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "car_L2b",
+    "by": [
+     0,
+     3,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "car_L2c moved by [0.0, 3.0, 0.0] m, expected [0, 3, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "car_L2c",
+    "by": [
+     0,
+     3,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "trailer is gone",
+   "expect": {
+    "type": "absent",
+    "object": "trailer"
+   }
+  },
+  {
+   "ok": true,
+   "text": "trailer_tarp is gone",
+   "expect": {
+    "type": "absent",
+    "object": "trailer_tarp"
+   }
+  },
+  {
+   "ok": true,
+   "text": "trailer_wheel is gone",
+   "expect": {
+    "type": "absent",
+    "object": "trailer_wheel"
+   }
+  },
+  {
+   "ok": true,
+   "text": "trailer_wheel.001 is gone",
+   "expect": {
+    "type": "absent",
+    "object": "trailer_wheel.001"
+   }
+  },
+  {
+   "ok": true,
+   "text": "van_yellow has colours [[0.9, 0.9, 0.9]], expected [0.9, 0.9, 0.9]",
+   "expect": {
+    "type": "color",
+    "object": "van_yellow",
+    "value": [
+     0.9,
+     0.9,
+     0.9
+    ]
+   }
+  }
+ ]
+}

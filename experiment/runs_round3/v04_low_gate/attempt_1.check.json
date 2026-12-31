@@ -1,0 +1,70 @@
+{
+ "verdict": "PASS",
+ "violations": 0,
+ "findings": [],
+ "expectations": [
+  {
+   "ok": true,
+   "text": "air_spring_2 measures 0.6000 m along X, expected 0.6",
+   "expect": {
+    "type": "size",
+    "object": "air_spring_2",
+    "axis": "X",
+    "value": 0.6
+   }
+  },
+  {
+   "ok": true,
+   "text": "air_spring_2 has its center at X 0.0000 m, expected 0",
+   "expect": {
+    "type": "position",
+    "object": "air_spring_2",
+    "axis": "X",
+    "point": "center",
+    "value": 0
+   }
+  },
+  {
+   "ok": true,
+   "text": "air_spring_2 measures 0.6000 m along Y, expected 0.6",
+   "expect": {
+    "type": "size",
+    "object": "air_spring_2",
+    "axis": "Y",
+    "value": 0.6
+   }
+  },
+  {
+   "ok": true,
+   "text": "air_spring_2 has its center at Y 0.8000 m, expected 0.8",
+   "expect": {
+    "type": "position",
+    "object": "air_spring_2",
+    "axis": "Y",
+    "point": "center",
+    "value": 0.8
+   }
+  },
+  {
+   "ok": true,
+   "text": "air_spring_2 measures 0.5300 m along Z, expected 0.53",
+   "expect": {
+    "type": "size",
+    "object": "air_spring_2",
+    "axis": "Z",
+    "value": 0.53
+   }
+  },
+  {
+   "ok": true,
+   "text": "air_spring_2 has its center at Z 0.3650 m, expected 0.365",
+   "expect": {
+    "type": "position",
+    "object": "air_spring_2",
+    "axis": "Z",
+    "point": "center",
+    "value": 0.365
+   }
+  }
+ ]
+}

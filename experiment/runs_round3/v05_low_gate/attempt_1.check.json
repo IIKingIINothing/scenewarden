@@ -1,0 +1,158 @@
+{
+ "verdict": "PASS",
+ "violations": 0,
+ "findings": [
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:gimbal",
+   "text": "gimbal ended up 1500.0 mm from where it was at frame 1, carried along by uav_body as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:motor",
+   "text": "motor ended up 1500.0 mm from where it was at frame 1, carried along by uav_body as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:motor.001",
+   "text": "motor.001 ended up 1500.0 mm from where it was at frame 1, carried along by uav_body as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:motor.002",
+   "text": "motor.002 ended up 1500.0 mm from where it was at frame 1, carried along by uav_body as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:motor.003",
+   "text": "motor.003 ended up 1500.0 mm from where it was at frame 1, carried along by uav_body as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:prop",
+   "text": "prop ended up 1500.0 mm from where it was at frame 38, carried along by uav_body as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:prop.001",
+   "text": "prop.001 ended up 1500.0 mm from where it was at frame 38, carried along by uav_body as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:prop.002",
+   "text": "prop.002 ended up 1500.0 mm from where it was at frame 38, carried along by uav_body as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:prop.003",
+   "text": "prop.003 ended up 1500.0 mm from where it was at frame 38, carried along by uav_body as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:uav_skids",
+   "text": "uav_skids ended up 1500.0 mm from where it was at frame 1, carried along by uav_body as in the original"
+  }
+ ],
+ "expectations": [
+  {
+   "ok": true,
+   "text": "uav_body moved by [0.0, 0.0, 1.5] m, expected [0, 0, 1.5]",
+   "expect": {
+    "type": "moved",
+    "object": "uav_body",
+    "by": [
+     0,
+     0,
+     1.5
+    ],
+    "frame": 1,
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "uav_body moved by [0.0, 0.0, 1.5] m, expected [0, 0, 1.5]",
+   "expect": {
+    "type": "moved",
+    "object": "uav_body",
+    "by": [
+     0,
+     0,
+     1.5
+    ],
+    "frame": 38,
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "uav_body moved by [0.0, 0.0, 1.5] m, expected [0, 0, 1.5]",
+   "expect": {
+    "type": "moved",
+    "object": "uav_body",
+    "by": [
+     0,
+     0,
+     1.5
+    ],
+    "frame": 75,
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "uav_body moved by [0.0, 0.0, 1.5] m, expected [0, 0, 1.5]",
+   "expect": {
+    "type": "moved",
+    "object": "uav_body",
+    "by": [
+     0,
+     0,
+     1.5
+    ],
+    "frame": 76,
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "uav_body moved by [0.0, 0.0, 1.5] m, expected [0, 0, 1.5]",
+   "expect": {
+    "type": "moved",
+    "object": "uav_body",
+    "by": [
+     0,
+     0,
+     1.5
+    ],
+    "frame": 112,
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "uav_body moved by [0.0, 0.0, 1.5] m, expected [0, 0, 1.5]",
+   "expect": {
+    "type": "moved",
+    "object": "uav_body",
+    "by": [
+     0,
+     0,
+     1.5
+    ],
+    "frame": 150,
+    "tolerance": 0.0001
+   }
+  }
+ ]
+}

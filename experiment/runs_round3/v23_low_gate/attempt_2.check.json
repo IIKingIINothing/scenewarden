@@ -1,0 +1,1266 @@
+{
+ "verdict": "PASS",
+ "violations": 0,
+ "findings": [
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:pot_empty_1",
+   "text": "pot_empty_1 was removed"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:pot_empty_2",
+   "text": "pot_empty_2 was removed"
+  }
+ ],
+ "expectations": [
+  {
+   "ok": true,
+   "text": "pot_empty_1 is gone",
+   "expect": {
+    "type": "absent",
+    "object": "pot_empty_1"
+   }
+  },
+  {
+   "ok": true,
+   "text": "pot_empty_2 is gone",
+   "expect": {
+    "type": "absent",
+    "object": "pot_empty_2"
+   }
+  },
+  {
+   "ok": true,
+   "text": "post.000 has its min at Z 0.0500 m, expected 0.05",
+   "expect": {
+    "type": "position",
+    "object": "post.000",
+    "axis": "Z",
+    "point": "min",
+    "value": 0.05
+   }
+  },
+  {
+   "ok": true,
+   "text": "post.000 measures 0.1400 m along X, expected 0.14",
+   "expect": {
+    "type": "size",
+    "object": "post.000",
+    "axis": "X",
+    "value": 0.14,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "post.000 measures 0.1400 m along Y, expected 0.14",
+   "expect": {
+    "type": "size",
+    "object": "post.000",
+    "axis": "Y",
+    "value": 0.14,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "post.000 measures 2.7500 m along Z, expected 2.75",
+   "expect": {
+    "type": "size",
+    "object": "post.000",
+    "axis": "Z",
+    "value": 2.75,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "post.001 has its min at Z 0.0500 m, expected 0.05",
+   "expect": {
+    "type": "position",
+    "object": "post.001",
+    "axis": "Z",
+    "point": "min",
+    "value": 0.05
+   }
+  },
+  {
+   "ok": true,
+   "text": "post.001 measures 0.1400 m along X, expected 0.14",
+   "expect": {
+    "type": "size",
+    "object": "post.001",
+    "axis": "X",
+    "value": 0.14,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "post.001 measures 0.1400 m along Y, expected 0.14",
+   "expect": {
+    "type": "size",
+    "object": "post.001",
+    "axis": "Y",
+    "value": 0.14,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "post.001 measures 2.7500 m along Z, expected 2.75",
+   "expect": {
+    "type": "size",
+    "object": "post.001",
+    "axis": "Z",
+    "value": 2.75,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "post.002 has its min at Z 0.0500 m, expected 0.05",
+   "expect": {
+    "type": "position",
+    "object": "post.002",
+    "axis": "Z",
+    "point": "min",
+    "value": 0.05
+   }
+  },
+  {
+   "ok": true,
+   "text": "post.002 measures 0.1400 m along X, expected 0.14",
+   "expect": {
+    "type": "size",
+    "object": "post.002",
+    "axis": "X",
+    "value": 0.14,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "post.002 measures 0.1400 m along Y, expected 0.14",
+   "expect": {
+    "type": "size",
+    "object": "post.002",
+    "axis": "Y",
+    "value": 0.14,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "post.002 measures 2.7500 m along Z, expected 2.75",
+   "expect": {
+    "type": "size",
+    "object": "post.002",
+    "axis": "Z",
+    "value": 2.75,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "post.003 has its min at Z 0.0500 m, expected 0.05",
+   "expect": {
+    "type": "position",
+    "object": "post.003",
+    "axis": "Z",
+    "point": "min",
+    "value": 0.05
+   }
+  },
+  {
+   "ok": true,
+   "text": "post.003 measures 0.1400 m along X, expected 0.14",
+   "expect": {
+    "type": "size",
+    "object": "post.003",
+    "axis": "X",
+    "value": 0.14,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "post.003 measures 0.1400 m along Y, expected 0.14",
+   "expect": {
+    "type": "size",
+    "object": "post.003",
+    "axis": "Y",
+    "value": 0.14,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "post.003 measures 2.7500 m along Z, expected 2.75",
+   "expect": {
+    "type": "size",
+    "object": "post.003",
+    "axis": "Z",
+    "value": 2.75,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "post.004 has its min at Z 0.0500 m, expected 0.05",
+   "expect": {
+    "type": "position",
+    "object": "post.004",
+    "axis": "Z",
+    "point": "min",
+    "value": 0.05
+   }
+  },
+  {
+   "ok": true,
+   "text": "post.004 measures 0.1400 m along X, expected 0.14",
+   "expect": {
+    "type": "size",
+    "object": "post.004",
+    "axis": "X",
+    "value": 0.14,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "post.004 measures 0.1400 m along Y, expected 0.14",
+   "expect": {
+    "type": "size",
+    "object": "post.004",
+    "axis": "Y",
+    "value": 0.14,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "post.004 measures 2.7500 m along Z, expected 2.75",
+   "expect": {
+    "type": "size",
+    "object": "post.004",
+    "axis": "Z",
+    "value": 2.75,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "post.005 has its min at Z 0.0500 m, expected 0.05",
+   "expect": {
+    "type": "position",
+    "object": "post.005",
+    "axis": "Z",
+    "point": "min",
+    "value": 0.05
+   }
+  },
+  {
+   "ok": true,
+   "text": "post.005 measures 0.1400 m along X, expected 0.14",
+   "expect": {
+    "type": "size",
+    "object": "post.005",
+    "axis": "X",
+    "value": 0.14,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "post.005 measures 0.1400 m along Y, expected 0.14",
+   "expect": {
+    "type": "size",
+    "object": "post.005",
+    "axis": "Y",
+    "value": 0.14,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "post.005 measures 2.7500 m along Z, expected 2.75",
+   "expect": {
+    "type": "size",
+    "object": "post.005",
+    "axis": "Z",
+    "value": 2.75,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "beam_0 moved by [0.0, 0.0, 0.4] m, expected [0, 0, 0.4]",
+   "expect": {
+    "type": "moved",
+    "object": "beam_0",
+    "by": [
+     0,
+     0,
+     0.4
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "beam_0 measures 4.8000 m along X, expected 4.8",
+   "expect": {
+    "type": "size",
+    "object": "beam_0",
+    "axis": "X",
+    "value": 4.8,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "beam_0 measures 0.1000 m along Y, expected 0.1",
+   "expect": {
+    "type": "size",
+    "object": "beam_0",
+    "axis": "Y",
+    "value": 0.1,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "beam_0 measures 0.2000 m along Z, expected 0.2",
+   "expect": {
+    "type": "size",
+    "object": "beam_0",
+    "axis": "Z",
+    "value": 0.2,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "beam_1 moved by [0.0, 0.0, 0.4] m, expected [0, 0, 0.4]",
+   "expect": {
+    "type": "moved",
+    "object": "beam_1",
+    "by": [
+     0,
+     0,
+     0.4
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "beam_1 measures 4.8000 m along X, expected 4.8",
+   "expect": {
+    "type": "size",
+    "object": "beam_1",
+    "axis": "X",
+    "value": 4.8,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "beam_1 measures 0.1000 m along Y, expected 0.1",
+   "expect": {
+    "type": "size",
+    "object": "beam_1",
+    "axis": "Y",
+    "value": 0.1,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "beam_1 measures 0.2000 m along Z, expected 0.2",
+   "expect": {
+    "type": "size",
+    "object": "beam_1",
+    "axis": "Z",
+    "value": 0.2,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "rafter.000 moved by [0.0, 0.0, 0.4] m, expected [0, 0, 0.4]",
+   "expect": {
+    "type": "moved",
+    "object": "rafter.000",
+    "by": [
+     0,
+     0,
+     0.4
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "rafter.000 measures 0.0600 m along X, expected 0.06",
+   "expect": {
+    "type": "size",
+    "object": "rafter.000",
+    "axis": "X",
+    "value": 0.06,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "rafter.000 measures 3.6000 m along Y, expected 3.6",
+   "expect": {
+    "type": "size",
+    "object": "rafter.000",
+    "axis": "Y",
+    "value": 3.6,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "rafter.000 measures 0.1400 m along Z, expected 0.14",
+   "expect": {
+    "type": "size",
+    "object": "rafter.000",
+    "axis": "Z",
+    "value": 0.14,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "rafter.001 moved by [0.0, 0.0, 0.4] m, expected [0, 0, 0.4]",
+   "expect": {
+    "type": "moved",
+    "object": "rafter.001",
+    "by": [
+     0,
+     0,
+     0.4
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "rafter.001 measures 0.0600 m along X, expected 0.06",
+   "expect": {
+    "type": "size",
+    "object": "rafter.001",
+    "axis": "X",
+    "value": 0.06,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "rafter.001 measures 3.6000 m along Y, expected 3.6",
+   "expect": {
+    "type": "size",
+    "object": "rafter.001",
+    "axis": "Y",
+    "value": 3.6,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "rafter.001 measures 0.1400 m along Z, expected 0.14",
+   "expect": {
+    "type": "size",
+    "object": "rafter.001",
+    "axis": "Z",
+    "value": 0.14,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "rafter.002 moved by [0.0, 0.0, 0.4] m, expected [0, 0, 0.4]",
+   "expect": {
+    "type": "moved",
+    "object": "rafter.002",
+    "by": [
+     0,
+     0,
+     0.4
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "rafter.002 measures 0.0600 m along X, expected 0.06",
+   "expect": {
+    "type": "size",
+    "object": "rafter.002",
+    "axis": "X",
+    "value": 0.06,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "rafter.002 measures 3.6000 m along Y, expected 3.6",
+   "expect": {
+    "type": "size",
+    "object": "rafter.002",
+    "axis": "Y",
+    "value": 3.6,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "rafter.002 measures 0.1400 m along Z, expected 0.14",
+   "expect": {
+    "type": "size",
+    "object": "rafter.002",
+    "axis": "Z",
+    "value": 0.14,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "rafter.003 moved by [0.0, 0.0, 0.4] m, expected [0, 0, 0.4]",
+   "expect": {
+    "type": "moved",
+    "object": "rafter.003",
+    "by": [
+     0,
+     0,
+     0.4
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "rafter.003 measures 0.0600 m along X, expected 0.06",
+   "expect": {
+    "type": "size",
+    "object": "rafter.003",
+    "axis": "X",
+    "value": 0.06,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "rafter.003 measures 3.6000 m along Y, expected 3.6",
+   "expect": {
+    "type": "size",
+    "object": "rafter.003",
+    "axis": "Y",
+    "value": 3.6,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "rafter.003 measures 0.1400 m along Z, expected 0.14",
+   "expect": {
+    "type": "size",
+    "object": "rafter.003",
+    "axis": "Z",
+    "value": 0.14,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "rafter.004 moved by [0.0, 0.0, 0.4] m, expected [0, 0, 0.4]",
+   "expect": {
+    "type": "moved",
+    "object": "rafter.004",
+    "by": [
+     0,
+     0,
+     0.4
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "rafter.004 measures 0.0600 m along X, expected 0.06",
+   "expect": {
+    "type": "size",
+    "object": "rafter.004",
+    "axis": "X",
+    "value": 0.06,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "rafter.004 measures 3.6000 m along Y, expected 3.6",
+   "expect": {
+    "type": "size",
+    "object": "rafter.004",
+    "axis": "Y",
+    "value": 3.6,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "rafter.004 measures 0.1400 m along Z, expected 0.14",
+   "expect": {
+    "type": "size",
+    "object": "rafter.004",
+    "axis": "Z",
+    "value": 0.14,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "rafter.005 moved by [0.0, 0.0, 0.4] m, expected [0, 0, 0.4]",
+   "expect": {
+    "type": "moved",
+    "object": "rafter.005",
+    "by": [
+     0,
+     0,
+     0.4
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "rafter.005 measures 0.0600 m along X, expected 0.06",
+   "expect": {
+    "type": "size",
+    "object": "rafter.005",
+    "axis": "X",
+    "value": 0.06,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "rafter.005 measures 3.6000 m along Y, expected 3.6",
+   "expect": {
+    "type": "size",
+    "object": "rafter.005",
+    "axis": "Y",
+    "value": 3.6,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "rafter.005 measures 0.1400 m along Z, expected 0.14",
+   "expect": {
+    "type": "size",
+    "object": "rafter.005",
+    "axis": "Z",
+    "value": 0.14,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "rafter.006 moved by [0.0, 0.0, 0.4] m, expected [0, 0, 0.4]",
+   "expect": {
+    "type": "moved",
+    "object": "rafter.006",
+    "by": [
+     0,
+     0,
+     0.4
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "rafter.006 measures 0.0600 m along X, expected 0.06",
+   "expect": {
+    "type": "size",
+    "object": "rafter.006",
+    "axis": "X",
+    "value": 0.06,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "rafter.006 measures 3.6000 m along Y, expected 3.6",
+   "expect": {
+    "type": "size",
+    "object": "rafter.006",
+    "axis": "Y",
+    "value": 3.6,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "rafter.006 measures 0.1400 m along Z, expected 0.14",
+   "expect": {
+    "type": "size",
+    "object": "rafter.006",
+    "axis": "Z",
+    "value": 0.14,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "rafter.007 moved by [0.0, 0.0, 0.4] m, expected [0, 0, 0.4]",
+   "expect": {
+    "type": "moved",
+    "object": "rafter.007",
+    "by": [
+     0,
+     0,
+     0.4
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "rafter.007 measures 0.0600 m along X, expected 0.06",
+   "expect": {
+    "type": "size",
+    "object": "rafter.007",
+    "axis": "X",
+    "value": 0.06,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "rafter.007 measures 3.6000 m along Y, expected 3.6",
+   "expect": {
+    "type": "size",
+    "object": "rafter.007",
+    "axis": "Y",
+    "value": 3.6,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "rafter.007 measures 0.1400 m along Z, expected 0.14",
+   "expect": {
+    "type": "size",
+    "object": "rafter.007",
+    "axis": "Z",
+    "value": 0.14,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "rafter.008 moved by [0.0, 0.0, 0.4] m, expected [0, 0, 0.4]",
+   "expect": {
+    "type": "moved",
+    "object": "rafter.008",
+    "by": [
+     0,
+     0,
+     0.4
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "rafter.008 measures 0.0600 m along X, expected 0.06",
+   "expect": {
+    "type": "size",
+    "object": "rafter.008",
+    "axis": "X",
+    "value": 0.06,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "rafter.008 measures 3.6000 m along Y, expected 3.6",
+   "expect": {
+    "type": "size",
+    "object": "rafter.008",
+    "axis": "Y",
+    "value": 3.6,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "rafter.008 measures 0.1400 m along Z, expected 0.14",
+   "expect": {
+    "type": "size",
+    "object": "rafter.008",
+    "axis": "Z",
+    "value": 0.14,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "lantern_0 moved by [0.0, 0.0, 0.4] m, expected [0, 0, 0.4]",
+   "expect": {
+    "type": "moved",
+    "object": "lantern_0",
+    "by": [
+     0,
+     0,
+     0.4
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "lantern_0 measures 0.2200 m along X, expected 0.22",
+   "expect": {
+    "type": "size",
+    "object": "lantern_0",
+    "axis": "X",
+    "value": 0.22,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "lantern_0 measures 0.2200 m along Y, expected 0.22",
+   "expect": {
+    "type": "size",
+    "object": "lantern_0",
+    "axis": "Y",
+    "value": 0.22,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "lantern_0 measures 0.2500 m along Z, expected 0.25",
+   "expect": {
+    "type": "size",
+    "object": "lantern_0",
+    "axis": "Z",
+    "value": 0.25,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "lantern_1 moved by [0.0, 0.0, 0.4] m, expected [0, 0, 0.4]",
+   "expect": {
+    "type": "moved",
+    "object": "lantern_1",
+    "by": [
+     0,
+     0,
+     0.4
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "lantern_1 measures 0.2200 m along X, expected 0.22",
+   "expect": {
+    "type": "size",
+    "object": "lantern_1",
+    "axis": "X",
+    "value": 0.22,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "lantern_1 measures 0.2200 m along Y, expected 0.22",
+   "expect": {
+    "type": "size",
+    "object": "lantern_1",
+    "axis": "Y",
+    "value": 0.22,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "lantern_1 measures 0.2500 m along Z, expected 0.25",
+   "expect": {
+    "type": "size",
+    "object": "lantern_1",
+    "axis": "Z",
+    "value": 0.25,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "lantern_2 moved by [0.0, 0.0, 0.4] m, expected [0, 0, 0.4]",
+   "expect": {
+    "type": "moved",
+    "object": "lantern_2",
+    "by": [
+     0,
+     0,
+     0.4
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "lantern_2 measures 0.2200 m along X, expected 0.22",
+   "expect": {
+    "type": "size",
+    "object": "lantern_2",
+    "axis": "X",
+    "value": 0.22,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "lantern_2 measures 0.2200 m along Y, expected 0.22",
+   "expect": {
+    "type": "size",
+    "object": "lantern_2",
+    "axis": "Y",
+    "value": 0.22,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "lantern_2 measures 0.2500 m along Z, expected 0.25",
+   "expect": {
+    "type": "size",
+    "object": "lantern_2",
+    "axis": "Z",
+    "value": 0.25,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "lantern_3 moved by [0.0, 0.0, 0.4] m, expected [0, 0, 0.4]",
+   "expect": {
+    "type": "moved",
+    "object": "lantern_3",
+    "by": [
+     0,
+     0,
+     0.4
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "lantern_3 measures 0.2200 m along X, expected 0.22",
+   "expect": {
+    "type": "size",
+    "object": "lantern_3",
+    "axis": "X",
+    "value": 0.22,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "lantern_3 measures 0.2200 m along Y, expected 0.22",
+   "expect": {
+    "type": "size",
+    "object": "lantern_3",
+    "axis": "Y",
+    "value": 0.22,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "lantern_3 measures 0.2500 m along Z, expected 0.25",
+   "expect": {
+    "type": "size",
+    "object": "lantern_3",
+    "axis": "Z",
+    "value": 0.25,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "lantern_4 moved by [0.0, 0.0, 0.4] m, expected [0, 0, 0.4]",
+   "expect": {
+    "type": "moved",
+    "object": "lantern_4",
+    "by": [
+     0,
+     0,
+     0.4
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "lantern_4 measures 0.2200 m along X, expected 0.22",
+   "expect": {
+    "type": "size",
+    "object": "lantern_4",
+    "axis": "X",
+    "value": 0.22,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "lantern_4 measures 0.2200 m along Y, expected 0.22",
+   "expect": {
+    "type": "size",
+    "object": "lantern_4",
+    "axis": "Y",
+    "value": 0.22,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "lantern_4 measures 0.2500 m along Z, expected 0.25",
+   "expect": {
+    "type": "size",
+    "object": "lantern_4",
+    "axis": "Z",
+    "value": 0.25,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "lantern_cord_0 moved by [0.0, 0.0, 0.4] m, expected [0, 0, 0.4]",
+   "expect": {
+    "type": "moved",
+    "object": "lantern_cord_0",
+    "by": [
+     0,
+     0,
+     0.4
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "lantern_cord_0 measures 0.0104 m along X, expected 0.01",
+   "expect": {
+    "type": "size",
+    "object": "lantern_cord_0",
+    "axis": "X",
+    "value": 0.01,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "lantern_cord_0 measures 0.0120 m along Y, expected 0.012",
+   "expect": {
+    "type": "size",
+    "object": "lantern_cord_0",
+    "axis": "Y",
+    "value": 0.012,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "lantern_cord_0 measures 0.3500 m along Z, expected 0.35",
+   "expect": {
+    "type": "size",
+    "object": "lantern_cord_0",
+    "axis": "Z",
+    "value": 0.35,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "lantern_cord_1 moved by [0.0, 0.0, 0.4] m, expected [0, 0, 0.4]",
+   "expect": {
+    "type": "moved",
+    "object": "lantern_cord_1",
+    "by": [
+     0,
+     0,
+     0.4
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "lantern_cord_1 measures 0.0104 m along X, expected 0.01",
+   "expect": {
+    "type": "size",
+    "object": "lantern_cord_1",
+    "axis": "X",
+    "value": 0.01,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "lantern_cord_1 measures 0.0120 m along Y, expected 0.012",
+   "expect": {
+    "type": "size",
+    "object": "lantern_cord_1",
+    "axis": "Y",
+    "value": 0.012,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "lantern_cord_1 measures 0.3500 m along Z, expected 0.35",
+   "expect": {
+    "type": "size",
+    "object": "lantern_cord_1",
+    "axis": "Z",
+    "value": 0.35,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "lantern_cord_2 moved by [0.0, 0.0, 0.4] m, expected [0, 0, 0.4]",
+   "expect": {
+    "type": "moved",
+    "object": "lantern_cord_2",
+    "by": [
+     0,
+     0,
+     0.4
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "lantern_cord_2 measures 0.0104 m along X, expected 0.01",
+   "expect": {
+    "type": "size",
+    "object": "lantern_cord_2",
+    "axis": "X",
+    "value": 0.01,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "lantern_cord_2 measures 0.0120 m along Y, expected 0.012",
+   "expect": {
+    "type": "size",
+    "object": "lantern_cord_2",
+    "axis": "Y",
+    "value": 0.012,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "lantern_cord_2 measures 0.3500 m along Z, expected 0.35",
+   "expect": {
+    "type": "size",
+    "object": "lantern_cord_2",
+    "axis": "Z",
+    "value": 0.35,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "lantern_cord_3 moved by [0.0, 0.0, 0.4] m, expected [0, 0, 0.4]",
+   "expect": {
+    "type": "moved",
+    "object": "lantern_cord_3",
+    "by": [
+     0,
+     0,
+     0.4
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "lantern_cord_3 measures 0.0104 m along X, expected 0.01",
+   "expect": {
+    "type": "size",
+    "object": "lantern_cord_3",
+    "axis": "X",
+    "value": 0.01,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "lantern_cord_3 measures 0.0120 m along Y, expected 0.012",
+   "expect": {
+    "type": "size",
+    "object": "lantern_cord_3",
+    "axis": "Y",
+    "value": 0.012,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "lantern_cord_3 measures 0.3500 m along Z, expected 0.35",
+   "expect": {
+    "type": "size",
+    "object": "lantern_cord_3",
+    "axis": "Z",
+    "value": 0.35,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "lantern_cord_4 moved by [0.0, 0.0, 0.4] m, expected [0, 0, 0.4]",
+   "expect": {
+    "type": "moved",
+    "object": "lantern_cord_4",
+    "by": [
+     0,
+     0,
+     0.4
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "lantern_cord_4 measures 0.0104 m along X, expected 0.01",
+   "expect": {
+    "type": "size",
+    "object": "lantern_cord_4",
+    "axis": "X",
+    "value": 0.01,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "lantern_cord_4 measures 0.0120 m along Y, expected 0.012",
+   "expect": {
+    "type": "size",
+    "object": "lantern_cord_4",
+    "axis": "Y",
+    "value": 0.012,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "lantern_cord_4 measures 0.3500 m along Z, expected 0.35",
+   "expect": {
+    "type": "size",
+    "object": "lantern_cord_4",
+    "axis": "Z",
+    "value": 0.35,
+    "tolerance": 0.001
+   }
+  }
+ ]
+}

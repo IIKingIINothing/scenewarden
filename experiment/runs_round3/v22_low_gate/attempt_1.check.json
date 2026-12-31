@@ -1,0 +1,111 @@
+{
+ "verdict": "PASS",
+ "violations": 0,
+ "findings": [],
+ "expectations": [
+  {
+   "ok": true,
+   "text": "seats_row1 moved by [-0.35, 0.0, 0.0] m, expected [-0.35, 0, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "seats_row1",
+    "by": [
+     -0.35,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "Empty moved by [-0.35, 0.0, 0.0] m, expected [-0.35, 0, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "Empty",
+    "by": [
+     -0.35,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "Empty.003 moved by [-0.35, 0.0, 0.0] m, expected [-0.35, 0, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "Empty.003",
+    "by": [
+     -0.35,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "seats_row2 moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "seats_row2"
+   }
+  },
+  {
+   "ok": true,
+   "text": "seats_row3 moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "seats_row3"
+   }
+  },
+  {
+   "ok": true,
+   "text": "seats_row4 moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "seats_row4"
+   }
+  },
+  {
+   "ok": true,
+   "text": "seats_row5 moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "seats_row5"
+   }
+  },
+  {
+   "ok": true,
+   "text": "seats_row1 measures 0.4450 m along X, expected 0.445",
+   "expect": {
+    "type": "size",
+    "object": "seats_row1",
+    "axis": "X",
+    "value": 0.445,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "seats_row1 measures 18.9400 m along Y, expected 18.94",
+   "expect": {
+    "type": "size",
+    "object": "seats_row1",
+    "axis": "Y",
+    "value": 18.94,
+    "tolerance": 0.001
+   }
+  },
+  {
+   "ok": true,
+   "text": "seats_row1 measures 0.8700 m along Z, expected 0.87",
+   "expect": {
+    "type": "size",
+    "object": "seats_row1",
+    "axis": "Z",
+    "value": 0.87,
+    "tolerance": 0.001
+   }
+  }
+ ]
+}

@@ -1,0 +1,341 @@
+{
+ "verdict": "PASS",
+ "violations": 0,
+ "findings": [
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:bus_12_dest",
+   "text": "bus_12_dest ended up 12000.0 mm from where it was, carried along by bus_12 as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:bus_12_windows",
+   "text": "bus_12_windows ended up 12000.0 mm from where it was, carried along by bus_12 as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:bus_12_windscreen",
+   "text": "bus_12_windscreen ended up 12000.0 mm from where it was, carried along by bus_12 as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:bus_15_dest",
+   "text": "bus_15_dest ended up 12000.0 mm from where it was, carried along by bus_15 as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:bus_15_windows",
+   "text": "bus_15_windows ended up 12000.0 mm from where it was, carried along by bus_15 as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:bus_15_windscreen",
+   "text": "bus_15_windscreen ended up 12000.0 mm from where it was, carried along by bus_15 as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:spare_tyre",
+   "text": "spare_tyre was removed"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:spare_tyre.001",
+   "text": "spare_tyre.001 was removed"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:wheel.004",
+   "text": "wheel.004 ended up 12000.0 mm from where it was, carried along by bus_12 as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:wheel.005",
+   "text": "wheel.005 ended up 12000.0 mm from where it was, carried along by bus_12 as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:wheel.006",
+   "text": "wheel.006 ended up 12000.0 mm from where it was, carried along by bus_12 as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:wheel.007",
+   "text": "wheel.007 ended up 12000.0 mm from where it was, carried along by bus_12 as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:wheel.012",
+   "text": "wheel.012 ended up 12000.0 mm from where it was, carried along by bus_15 as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:wheel.013",
+   "text": "wheel.013 ended up 12000.0 mm from where it was, carried along by bus_15 as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:wheel.014",
+   "text": "wheel.014 ended up 12000.0 mm from where it was, carried along by bus_15 as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:wheel.015",
+   "text": "wheel.015 ended up 12000.0 mm from where it was, carried along by bus_15 as in the original"
+  }
+ ],
+ "expectations": [
+  {
+   "ok": true,
+   "text": "bus_12 moved by [12.0, 0.0, 0.0] m, expected [12, 0, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "bus_12",
+    "by": [
+     12,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "bus_12_dest moved by [12.0, 0.0, 0.0] m, expected [12, 0, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "bus_12_dest",
+    "by": [
+     12,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "bus_12_windows moved by [12.0, 0.0, 0.0] m, expected [12, 0, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "bus_12_windows",
+    "by": [
+     12,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "bus_12_windscreen moved by [12.0, 0.0, 0.0] m, expected [12, 0, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "bus_12_windscreen",
+    "by": [
+     12,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "wheel.004 moved by [12.0, 0.0, 0.0] m, expected [12, 0, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "wheel.004",
+    "by": [
+     12,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "wheel.005 moved by [12.0, 0.0, 0.0] m, expected [12, 0, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "wheel.005",
+    "by": [
+     12,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "wheel.006 moved by [12.0, 0.0, 0.0] m, expected [12, 0, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "wheel.006",
+    "by": [
+     12,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "wheel.007 moved by [12.0, 0.0, 0.0] m, expected [12, 0, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "wheel.007",
+    "by": [
+     12,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "bus_15 moved by [-12.0, 0.0, 0.0] m, expected [-12, 0, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "bus_15",
+    "by": [
+     -12,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "bus_15_dest moved by [-12.0, 0.0, 0.0] m, expected [-12, 0, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "bus_15_dest",
+    "by": [
+     -12,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "bus_15_windows moved by [-12.0, 0.0, 0.0] m, expected [-12, 0, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "bus_15_windows",
+    "by": [
+     -12,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "bus_15_windscreen moved by [-12.0, 0.0, 0.0] m, expected [-12, 0, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "bus_15_windscreen",
+    "by": [
+     -12,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "wheel.012 moved by [-12.0, 0.0, 0.0] m, expected [-12, 0, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "wheel.012",
+    "by": [
+     -12,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "wheel.013 moved by [-12.0, 0.0, 0.0] m, expected [-12, 0, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "wheel.013",
+    "by": [
+     -12,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "wheel.014 moved by [-12.0, 0.0, 0.0] m, expected [-12, 0, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "wheel.014",
+    "by": [
+     -12,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "wheel.015 moved by [-12.0, 0.0, 0.0] m, expected [-12, 0, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "wheel.015",
+    "by": [
+     -12,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "spare_tyre is gone",
+   "expect": {
+    "type": "absent",
+    "object": "spare_tyre"
+   }
+  },
+  {
+   "ok": true,
+   "text": "spare_tyre.001 is gone",
+   "expect": {
+    "type": "absent",
+    "object": "spare_tyre.001"
+   }
+  },
+  {
+   "ok": true,
+   "text": "pillar_1 has colours [[0.8, 0.6, 0.04]], expected [0.8, 0.6, 0.04]",
+   "expect": {
+    "type": "color",
+    "object": "pillar_1",
+    "value": [
+     0.8,
+     0.6,
+     0.04
+    ]
+   }
+  }
+ ]
+}

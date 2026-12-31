@@ -1,0 +1,171 @@
+{
+ "verdict": "PASS",
+ "violations": 0,
+ "findings": [
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "material:valve cap grey",
+   "text": "material valve cap grey changed for all 3 objects that use it"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:gas bottle.003",
+   "text": "gas bottle.003 was added"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:valve cap.003",
+   "text": "valve cap.003 was added"
+  }
+ ],
+ "expectations": [
+  {
+   "ok": true,
+   "text": "4 objects match gas bottle*, expected 4",
+   "expect": {
+    "type": "count",
+    "object": "gas bottle*",
+    "value": 4
+   }
+  },
+  {
+   "ok": true,
+   "text": "gas bottle.003 has its origin at X 2.2000 m, expected 2.2",
+   "expect": {
+    "type": "position",
+    "object": "gas bottle.003",
+    "axis": "X",
+    "value": 2.2,
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "gas bottle.003 has its origin at Y 3.6200 m, expected 3.62",
+   "expect": {
+    "type": "position",
+    "object": "gas bottle.003",
+    "axis": "Y",
+    "value": 3.62,
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "gas bottle.003 has its origin at Z 0.0600 m, expected 0.06",
+   "expect": {
+    "type": "position",
+    "object": "gas bottle.003",
+    "axis": "Z",
+    "value": 0.06,
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "4 objects match valve cap*, expected 4",
+   "expect": {
+    "type": "count",
+    "object": "valve cap*",
+    "value": 4
+   }
+  },
+  {
+   "ok": true,
+   "text": "valve cap.003 has its origin at X 2.2000 m, expected 2.2",
+   "expect": {
+    "type": "position",
+    "object": "valve cap.003",
+    "axis": "X",
+    "value": 2.2,
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "valve cap.003 has its origin at Y 3.6200 m, expected 3.62",
+   "expect": {
+    "type": "position",
+    "object": "valve cap.003",
+    "axis": "Y",
+    "value": 3.62,
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "valve cap.003 has its origin at Z 1.4600 m, expected 1.46",
+   "expect": {
+    "type": "position",
+    "object": "valve cap.003",
+    "axis": "Z",
+    "value": 1.46,
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "valve cap has colours [[0.05, 0.5, 0.1]], expected [0.05, 0.5, 0.1]",
+   "expect": {
+    "type": "color",
+    "object": "valve cap",
+    "value": [
+     0.05,
+     0.5,
+     0.1
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "valve cap.001 has colours [[0.05, 0.5, 0.1]], expected [0.05, 0.5, 0.1]",
+   "expect": {
+    "type": "color",
+    "object": "valve cap.001",
+    "value": [
+     0.05,
+     0.5,
+     0.1
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "valve cap.002 has colours [[0.05, 0.5, 0.1]], expected [0.05, 0.5, 0.1]",
+   "expect": {
+    "type": "color",
+    "object": "valve cap.002",
+    "value": [
+     0.05,
+     0.5,
+     0.1
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "valve cap.003 has colours [[0.05, 0.5, 0.1]], expected [0.05, 0.5, 0.1]",
+   "expect": {
+    "type": "color",
+    "object": "valve cap.003",
+    "value": [
+     0.05,
+     0.5,
+     0.1
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "valve cap.003 moves rigidly with gas bottle.003",
+   "expect": {
+    "type": "follows",
+    "object": "valve cap.003",
+    "control": "gas bottle.003"
+   }
+  }
+ ]
+}

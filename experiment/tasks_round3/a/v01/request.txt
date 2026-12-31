@@ -1,0 +1,1 @@
+Please shift the whole Line B conveyor 1.5 m towards the back wall (+Y), so there is a wider walkway between it and Line A. Line A stays where it is.

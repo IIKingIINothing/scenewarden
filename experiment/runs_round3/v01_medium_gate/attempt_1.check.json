@@ -1,0 +1,352 @@
+{
+ "verdict": "PASS",
+ "violations": 0,
+ "findings": [],
+ "expectations": [
+  {
+   "ok": true,
+   "text": "belt_B moved by [0.0, 1.5, 0.0] m, expected [0, 1.5, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "belt_B",
+    "by": [
+     0,
+     1.5,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "end_drum_B moved by [0.0, 1.5, 0.0] m, expected [0, 1.5, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "end_drum_B",
+    "by": [
+     0,
+     1.5,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "end_drum_B.001 moved by [0.0, 1.5, 0.0] m, expected [0, 1.5, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "end_drum_B.001",
+    "by": [
+     0,
+     1.5,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "gearmotor_B moved by [0.0, 1.5, 0.0] m, expected [0, 1.5, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "gearmotor_B",
+    "by": [
+     0,
+     1.5,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "leg_B moved by [0.0, 1.5, 0.0] m, expected [0, 1.5, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "leg_B",
+    "by": [
+     0,
+     1.5,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "leg_B.001 moved by [0.0, 1.5, 0.0] m, expected [0, 1.5, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "leg_B.001",
+    "by": [
+     0,
+     1.5,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "leg_B.002 moved by [0.0, 1.5, 0.0] m, expected [0, 1.5, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "leg_B.002",
+    "by": [
+     0,
+     1.5,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "leg_B.003 moved by [0.0, 1.5, 0.0] m, expected [0, 1.5, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "leg_B.003",
+    "by": [
+     0,
+     1.5,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "leg_B.004 moved by [0.0, 1.5, 0.0] m, expected [0, 1.5, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "leg_B.004",
+    "by": [
+     0,
+     1.5,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "siderail_B1 moved by [0.0, 1.5, 0.0] m, expected [0, 1.5, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "siderail_B1",
+    "by": [
+     0,
+     1.5,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "siderail_B2 moved by [0.0, 1.5, 0.0] m, expected [0, 1.5, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "siderail_B2",
+    "by": [
+     0,
+     1.5,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "NurbsPath.004 moved by [0.0, 1.5, 0.0] m, expected [0, 1.5, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "NurbsPath.004",
+    "by": [
+     0,
+     1.5,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "carton.006 moved by [0.0, 1.5, 0.0] m, expected [0, 1.5, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "carton.006",
+    "by": [
+     0,
+     1.5,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "carton.007 moved by [0.0, 1.5, 0.0] m, expected [0, 1.5, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "carton.007",
+    "by": [
+     0,
+     1.5,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "carton.008 moved by [0.0, 1.5, 0.0] m, expected [0, 1.5, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "carton.008",
+    "by": [
+     0,
+     1.5,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "carton.006 moved by [0.0, 1.5, 0.0] m, expected [0, 1.5, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "carton.006",
+    "by": [
+     0,
+     1.5,
+     0
+    ],
+    "frame": 150
+   }
+  },
+  {
+   "ok": true,
+   "text": "carton.007 moved by [0.0, 1.5, 0.0] m, expected [0, 1.5, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "carton.007",
+    "by": [
+     0,
+     1.5,
+     0
+    ],
+    "frame": 150
+   }
+  },
+  {
+   "ok": true,
+   "text": "carton.008 moved by [0.0, 1.5, 0.0] m, expected [0, 1.5, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "carton.008",
+    "by": [
+     0,
+     1.5,
+     0
+    ],
+    "frame": 150
+   }
+  },
+  {
+   "ok": true,
+   "text": "belt_A moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "belt_A"
+   }
+  },
+  {
+   "ok": true,
+   "text": "end_drum_A moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "end_drum_A"
+   }
+  },
+  {
+   "ok": true,
+   "text": "end_drum_A.001 moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "end_drum_A.001"
+   }
+  },
+  {
+   "ok": true,
+   "text": "gearmotor_A moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "gearmotor_A"
+   }
+  },
+  {
+   "ok": true,
+   "text": "leg_A moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "leg_A"
+   }
+  },
+  {
+   "ok": true,
+   "text": "leg_A.001 moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "leg_A.001"
+   }
+  },
+  {
+   "ok": true,
+   "text": "leg_A.002 moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "leg_A.002"
+   }
+  },
+  {
+   "ok": true,
+   "text": "leg_A.003 moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "leg_A.003"
+   }
+  },
+  {
+   "ok": true,
+   "text": "leg_A.004 moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "leg_A.004"
+   }
+  },
+  {
+   "ok": true,
+   "text": "siderail_A1 moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "siderail_A1"
+   }
+  },
+  {
+   "ok": true,
+   "text": "siderail_A2 moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "siderail_A2"
+   }
+  },
+  {
+   "ok": true,
+   "text": "NurbsPath.003 moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "NurbsPath.003"
+   }
+  },
+  {
+   "ok": true,
+   "text": "The gap between siderail_A2 and siderail_B1 along Y is 3.6700 m, expected 3.67",
+   "expect": {
+    "type": "gap",
+    "object": "siderail_A2",
+    "other": "siderail_B1",
+    "axis": "Y",
+    "value": 3.67,
+    "tolerance": 0.001
+   }
+  }
+ ]
+}

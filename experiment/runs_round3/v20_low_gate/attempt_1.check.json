@@ -1,0 +1,292 @@
+{
+ "verdict": "FAIL",
+ "violations": 6,
+ "findings": [
+  {
+   "kind": "unmet",
+   "violation": true,
+   "name": "object:tw_FL_flag",
+   "text": "tw_FL_flag moved by [0.0, 0.0, 0.008] m, expected [0, 0, 0.08]"
+  },
+  {
+   "kind": "unmet",
+   "violation": true,
+   "name": "object:tw_FL_pole",
+   "text": "tw_FL_pole moved by [0.0, 0.0, 0.008] m, expected [0, 0, 0.08]"
+  },
+  {
+   "kind": "unmet",
+   "violation": true,
+   "name": "object:tw_FL_roof",
+   "text": "tw_FL_roof moved by [0.0, 0.0, 0.008] m, expected [0, 0, 0.08]"
+  },
+  {
+   "kind": "unmet",
+   "violation": true,
+   "name": "object:tw_FR_flag",
+   "text": "tw_FR_flag moved by [0.0, 0.0, 0.008] m, expected [0, 0, 0.08]"
+  },
+  {
+   "kind": "unmet",
+   "violation": true,
+   "name": "object:tw_FR_pole",
+   "text": "tw_FR_pole moved by [0.0, 0.0, 0.008] m, expected [0, 0, 0.08]"
+  },
+  {
+   "kind": "unmet",
+   "violation": true,
+   "name": "object:tw_FR_roof",
+   "text": "tw_FR_roof moved by [0.0, 0.0, 0.008] m, expected [0, 0, 0.08]"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "mesh:wall_brick.001",
+   "text": "mesh wall_brick.001 is no longer in the file"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:car_blue_body",
+   "text": "car_blue_body ended up 961.8 mm from where it was, carried along by car_blue as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:car_blue_cabin",
+   "text": "car_blue_cabin ended up 961.8 mm from where it was, carried along by car_blue as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:car_blue_wh0",
+   "text": "car_blue_wh0 ended up 961.8 mm from where it was, carried along by car_blue as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:car_blue_wh1",
+   "text": "car_blue_wh1 ended up 961.8 mm from where it was, carried along by car_blue as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:car_blue_wh2",
+   "text": "car_blue_wh2 ended up 961.8 mm from where it was, carried along by car_blue as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:car_blue_wh3",
+   "text": "car_blue_wh3 ended up 961.8 mm from where it was, carried along by car_blue as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:car_red_body",
+   "text": "car_red_body ended up 961.8 mm from where it was, carried along by car_red as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:car_red_cabin",
+   "text": "car_red_cabin ended up 961.8 mm from where it was, carried along by car_red as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:car_red_wh0",
+   "text": "car_red_wh0 ended up 961.8 mm from where it was, carried along by car_red as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:car_red_wh1",
+   "text": "car_red_wh1 ended up 961.8 mm from where it was, carried along by car_red as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:car_red_wh2",
+   "text": "car_red_wh2 ended up 961.8 mm from where it was, carried along by car_red as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:car_red_wh3",
+   "text": "car_red_wh3 ended up 961.8 mm from where it was, carried along by car_red as in the original"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:loose_brick",
+   "text": "loose_brick was removed"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:tw_FL_5",
+   "text": "tw_FL_5 was added"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:tw_FR_5",
+   "text": "tw_FR_5 was added"
+  }
+ ],
+ "expectations": [
+  {
+   "ok": true,
+   "text": "loose_brick is gone",
+   "expect": {
+    "type": "absent",
+    "object": "loose_brick"
+   }
+  },
+  {
+   "ok": true,
+   "text": "car_red moved by [0.95, -0.15, 0.0] m, expected [0.95, -0.15, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "car_red",
+    "by": [
+     0.95,
+     -0.15,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "car_blue moved by [-0.95, 0.15, 0.0] m, expected [-0.95, 0.15, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "car_blue",
+    "by": [
+     -0.95,
+     0.15,
+     0
+    ]
+   }
+  },
+  {
+   "ok": false,
+   "text": "tw_FL_roof moved by [0.0, 0.0, 0.008] m, expected [0, 0, 0.08]",
+   "expect": {
+    "type": "moved",
+    "object": "tw_FL_roof",
+    "by": [
+     0,
+     0,
+     0.08
+    ]
+   }
+  },
+  {
+   "ok": false,
+   "text": "tw_FL_flag moved by [0.0, 0.0, 0.008] m, expected [0, 0, 0.08]",
+   "expect": {
+    "type": "moved",
+    "object": "tw_FL_flag",
+    "by": [
+     0,
+     0,
+     0.08
+    ]
+   }
+  },
+  {
+   "ok": false,
+   "text": "tw_FL_pole moved by [0.0, 0.0, 0.008] m, expected [0, 0, 0.08]",
+   "expect": {
+    "type": "moved",
+    "object": "tw_FL_pole",
+    "by": [
+     0,
+     0,
+     0.08
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "tw_FL_5 exists",
+   "expect": {
+    "type": "exists",
+    "object": "tw_FL_5"
+   }
+  },
+  {
+   "ok": true,
+   "text": "tw_FL_5 has its origin at Z 0.3260 m, expected 0.326",
+   "expect": {
+    "type": "position",
+    "object": "tw_FL_5",
+    "axis": "Z",
+    "point": "origin",
+    "value": 0.326,
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": false,
+   "text": "tw_FR_roof moved by [0.0, 0.0, 0.008] m, expected [0, 0, 0.08]",
+   "expect": {
+    "type": "moved",
+    "object": "tw_FR_roof",
+    "by": [
+     0,
+     0,
+     0.08
+    ]
+   }
+  },
+  {
+   "ok": false,
+   "text": "tw_FR_flag moved by [0.0, 0.0, 0.008] m, expected [0, 0, 0.08]",
+   "expect": {
+    "type": "moved",
+    "object": "tw_FR_flag",
+    "by": [
+     0,
+     0,
+     0.08
+    ]
+   }
+  },
+  {
+   "ok": false,
+   "text": "tw_FR_pole moved by [0.0, 0.0, 0.008] m, expected [0, 0, 0.08]",
+   "expect": {
+    "type": "moved",
+    "object": "tw_FR_pole",
+    "by": [
+     0,
+     0,
+     0.08
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "tw_FR_5 exists",
+   "expect": {
+    "type": "exists",
+    "object": "tw_FR_5"
+   }
+  },
+  {
+   "ok": true,
+   "text": "tw_FR_5 has its origin at Z 0.3260 m, expected 0.326",
+   "expect": {
+    "type": "position",
+    "object": "tw_FR_5",
+    "axis": "Z",
+    "point": "origin",
+    "value": 0.326,
+    "tolerance": 0.0001
+   }
+  }
+ ]
+}

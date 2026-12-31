@@ -1,0 +1,1 @@
+The square steel base plate at the bottom of air spring 2 should be 600 mm x 600 mm instead of 400 x 400, still centred under the spring and still 30 mm thick. Leave the rubber sleeve and the other two springs alone.

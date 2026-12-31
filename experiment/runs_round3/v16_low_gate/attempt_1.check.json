@@ -1,0 +1,382 @@
+{
+ "verdict": "PASS",
+ "violations": 0,
+ "findings": [
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "mesh:oar.004",
+   "text": "mesh oar.004 is no longer in the file"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "mesh:oar.005",
+   "text": "mesh oar.005 is no longer in the file"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "mesh:rowboat_old",
+   "text": "mesh rowboat_old is no longer in the file"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "mesh:th.004",
+   "text": "mesh th.004 is no longer in the file"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "mesh:th.005",
+   "text": "mesh th.005 is no longer in the file"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:deck_bay.005",
+   "text": "deck_bay.005 was added"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:deck_bay.006",
+   "text": "deck_bay.006 was added"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:jpost_L6",
+   "text": "jpost_L6 was added"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:jpost_L7",
+   "text": "jpost_L7 was added"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:jpost_R6",
+   "text": "jpost_R6 was added"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:jpost_R7",
+   "text": "jpost_R7 was added"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:rail_L6",
+   "text": "rail_L6 was added"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:rail_L7",
+   "text": "rail_L7 was added"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:rail_R6",
+   "text": "rail_R6 was added"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:rail_R7",
+   "text": "rail_R7 was added"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:rope_L6",
+   "text": "rope_L6 was added"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:rope_L7",
+   "text": "rope_L7 was added"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:rope_R6",
+   "text": "rope_R6 was added"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:rope_R7",
+   "text": "rope_R7 was added"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:rowboat_old",
+   "text": "rowboat_old was removed"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:rowboat_old_oarL",
+   "text": "rowboat_old_oarL was removed"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:rowboat_old_oarR",
+   "text": "rowboat_old_oarR was removed"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:rowboat_old_thwart0",
+   "text": "rowboat_old_thwart0 was removed"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:rowboat_old_thwart1",
+   "text": "rowboat_old_thwart1 was removed"
+  }
+ ],
+ "expectations": [
+  {
+   "ok": true,
+   "text": "rowboat_old is gone",
+   "expect": {
+    "type": "absent",
+    "object": "rowboat_old"
+   }
+  },
+  {
+   "ok": true,
+   "text": "rowboat_old_oarL is gone",
+   "expect": {
+    "type": "absent",
+    "object": "rowboat_old_oarL"
+   }
+  },
+  {
+   "ok": true,
+   "text": "rowboat_old_oarR is gone",
+   "expect": {
+    "type": "absent",
+    "object": "rowboat_old_oarR"
+   }
+  },
+  {
+   "ok": true,
+   "text": "rowboat_old_thwart0 is gone",
+   "expect": {
+    "type": "absent",
+    "object": "rowboat_old_thwart0"
+   }
+  },
+  {
+   "ok": true,
+   "text": "rowboat_old_thwart1 is gone",
+   "expect": {
+    "type": "absent",
+    "object": "rowboat_old_thwart1"
+   }
+  },
+  {
+   "ok": true,
+   "text": "7 objects match deck_bay*, expected 7",
+   "expect": {
+    "type": "count",
+    "object": "deck_bay*",
+    "value": 7
+   }
+  },
+  {
+   "ok": true,
+   "text": "deck_bay.005 has its origin at Y 10.0000 m, expected 10",
+   "expect": {
+    "type": "position",
+    "object": "deck_bay.005",
+    "axis": "Y",
+    "point": "origin",
+    "value": 10
+   }
+  },
+  {
+   "ok": true,
+   "text": "deck_bay.006 has its origin at Y 12.0000 m, expected 12",
+   "expect": {
+    "type": "position",
+    "object": "deck_bay.006",
+    "axis": "Y",
+    "point": "origin",
+    "value": 12
+   }
+  },
+  {
+   "ok": true,
+   "text": "14 objects match rail*, expected 14",
+   "expect": {
+    "type": "count",
+    "object": "rail*",
+    "value": 14
+   }
+  },
+  {
+   "ok": true,
+   "text": "rail_L6 has its origin at Y 11.0000 m, expected 11",
+   "expect": {
+    "type": "position",
+    "object": "rail_L6",
+    "axis": "Y",
+    "point": "origin",
+    "value": 11
+   }
+  },
+  {
+   "ok": true,
+   "text": "rail_R6 has its origin at Y 11.0000 m, expected 11",
+   "expect": {
+    "type": "position",
+    "object": "rail_R6",
+    "axis": "Y",
+    "point": "origin",
+    "value": 11
+   }
+  },
+  {
+   "ok": true,
+   "text": "rail_L7 has its origin at Y 13.0000 m, expected 13",
+   "expect": {
+    "type": "position",
+    "object": "rail_L7",
+    "axis": "Y",
+    "point": "origin",
+    "value": 13
+   }
+  },
+  {
+   "ok": true,
+   "text": "rail_R7 has its origin at Y 13.0000 m, expected 13",
+   "expect": {
+    "type": "position",
+    "object": "rail_R7",
+    "axis": "Y",
+    "point": "origin",
+    "value": 13
+   }
+  },
+  {
+   "ok": true,
+   "text": "14 objects match rope*, expected 14",
+   "expect": {
+    "type": "count",
+    "object": "rope*",
+    "value": 14
+   }
+  },
+  {
+   "ok": true,
+   "text": "rope_L6 has its origin at Y 10.0000 m, expected 10",
+   "expect": {
+    "type": "position",
+    "object": "rope_L6",
+    "axis": "Y",
+    "point": "origin",
+    "value": 10
+   }
+  },
+  {
+   "ok": true,
+   "text": "rope_R6 has its origin at Y 10.0000 m, expected 10",
+   "expect": {
+    "type": "position",
+    "object": "rope_R6",
+    "axis": "Y",
+    "point": "origin",
+    "value": 10
+   }
+  },
+  {
+   "ok": true,
+   "text": "rope_L7 has its origin at Y 12.0000 m, expected 12",
+   "expect": {
+    "type": "position",
+    "object": "rope_L7",
+    "axis": "Y",
+    "point": "origin",
+    "value": 12
+   }
+  },
+  {
+   "ok": true,
+   "text": "rope_R7 has its origin at Y 12.0000 m, expected 12",
+   "expect": {
+    "type": "position",
+    "object": "rope_R7",
+    "axis": "Y",
+    "point": "origin",
+    "value": 12
+   }
+  },
+  {
+   "ok": true,
+   "text": "14 objects match jpost*, expected 14",
+   "expect": {
+    "type": "count",
+    "object": "jpost*",
+    "value": 14
+   }
+  },
+  {
+   "ok": true,
+   "text": "jpost_L6 has its origin at Y 11.0000 m, expected 11",
+   "expect": {
+    "type": "position",
+    "object": "jpost_L6",
+    "axis": "Y",
+    "point": "origin",
+    "value": 11
+   }
+  },
+  {
+   "ok": true,
+   "text": "jpost_R6 has its origin at Y 11.0000 m, expected 11",
+   "expect": {
+    "type": "position",
+    "object": "jpost_R6",
+    "axis": "Y",
+    "point": "origin",
+    "value": 11
+   }
+  },
+  {
+   "ok": true,
+   "text": "jpost_L7 has its origin at Y 13.0000 m, expected 13",
+   "expect": {
+    "type": "position",
+    "object": "jpost_L7",
+    "axis": "Y",
+    "point": "origin",
+    "value": 13
+   }
+  },
+  {
+   "ok": true,
+   "text": "jpost_R7 has its origin at Y 13.0000 m, expected 13",
+   "expect": {
+    "type": "position",
+    "object": "jpost_R7",
+    "axis": "Y",
+    "point": "origin",
+    "value": 13
+   }
+  }
+ ]
+}

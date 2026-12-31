@@ -1,0 +1,178 @@
+{
+ "verdict": "FAIL",
+ "violations": 1,
+ "findings": [
+  {
+   "kind": "shared",
+   "violation": true,
+   "name": "material:podium carpet",
+   "text": "material podium carpet was changed, and it is also used by podium_top, outside the scope. Give the edited object its own copy",
+   "users": [
+    "object:podium_top"
+   ],
+   "paths": [
+    "node_tree.nodes[Principled BSDF].inputs[Base Color].default_value",
+    "diffuse_color"
+   ]
+  }
+ ],
+ "expectations": [
+  {
+   "ok": true,
+   "text": "chair_front moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "chair_front"
+   }
+  },
+  {
+   "ok": true,
+   "text": "chair_front.001 moved by [0.43, 0.0, 0.0] m, expected [0.43, 0, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "chair_front.001",
+    "by": [
+     0.43,
+     0,
+     0
+    ],
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "chair_front.002 moved by [0.26, 0.0, 0.0] m, expected [0.26, 0, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "chair_front.002",
+    "by": [
+     0.26,
+     0,
+     0
+    ],
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "chair_front.003 moved by [0.34, 0.0, 0.0] m, expected [0.34, 0, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "chair_front.003",
+    "by": [
+     0.34,
+     0,
+     0
+    ],
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "chair_front.004 moved by [0.77, 0.0, 0.0] m, expected [0.77, 0, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "chair_front.004",
+    "by": [
+     0.77,
+     0,
+     0
+    ],
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "chair_front.005 moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "chair_front.005"
+   }
+  },
+  {
+   "ok": true,
+   "text": "stand_front moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "stand_front"
+   }
+  },
+  {
+   "ok": true,
+   "text": "stand_front.001 moved by [0.43, 0.0, 0.0] m, expected [0.43, 0, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "stand_front.001",
+    "by": [
+     0.43,
+     0,
+     0
+    ],
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "stand_front.002 moved by [0.26, 0.0, 0.0] m, expected [0.26, 0, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "stand_front.002",
+    "by": [
+     0.26,
+     0,
+     0
+    ],
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "stand_front.003 moved by [0.34, 0.0, 0.0] m, expected [0.34, 0, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "stand_front.003",
+    "by": [
+     0.34,
+     0,
+     0
+    ],
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "stand_front.004 moved by [0.77, 0.0, 0.0] m, expected [0.77, 0, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "stand_front.004",
+    "by": [
+     0.77,
+     0,
+     0
+    ],
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "stand_front.005 moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "stand_front.005"
+   }
+  },
+  {
+   "ok": true,
+   "text": "podium_top has colours [[0.02, 0.05, 0.25]], expected [0.02, 0.05, 0.25]",
+   "expect": {
+    "type": "color",
+    "object": "podium_top",
+    "value": [
+     0.02,
+     0.05,
+     0.25
+    ]
+   }
+  }
+ ]
+}

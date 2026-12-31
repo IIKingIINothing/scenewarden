@@ -1,0 +1,51 @@
+{
+ "verdict": "PASS",
+ "violations": 0,
+ "findings": [],
+ "expectations": [
+  {
+   "ok": true,
+   "text": "vial.012 hide_viewport is True, expected True",
+   "expect": {
+    "type": "setting",
+    "block": "vial.012",
+    "path": "hide_viewport",
+    "value": true
+   }
+  },
+  {
+   "ok": true,
+   "text": "vial.012 hide_render is True, expected True",
+   "expect": {
+    "type": "setting",
+    "block": "vial.012",
+    "path": "hide_render",
+    "value": true
+   }
+  },
+  {
+   "ok": true,
+   "text": "samples_A moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "samples_A"
+   }
+  },
+  {
+   "ok": true,
+   "text": "samples_B moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "samples_B"
+   }
+  },
+  {
+   "ok": true,
+   "text": "samples_C moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "samples_C"
+   }
+  }
+ ]
+}

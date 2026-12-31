@@ -1,0 +1,1 @@
+The six chairs in the front row are unevenly spaced. Leave the two end chairs where they are and space the four between them evenly along the row, with each music stand straight in front of its chair as now. And make the grey carpet on top of the conductor's podium dark blue, RGB (0.02, 0.05, 0.25).

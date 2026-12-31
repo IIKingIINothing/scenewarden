@@ -8,9 +8,13 @@ SceneWarden checks an AI's edit to a Blender scene before a person accepts it. T
 
 ## Does it help?
 
-It was tested twice. The first version did not help. The second did, on new tasks.
+It depends on the AI. In three rounds, each on new tasks:
 
-![Outcomes with and without the checker in both rounds](docs/outcomes.png)
+1. Version 0.1 did not help Claude Haiku and Sonnet.
+2. Version 0.2 helped Claude Haiku and Sonnet.
+3. Version 0.2 made no difference to the results of OpenAI's Codex, which got every edit right with and without it.
+
+![Outcomes with and without the checker in all three rounds](docs/outcomes.png)
 
 | Round 2, 36 edits each way | AI alone | AI with SceneWarden |
 |---|---|---|
@@ -23,9 +27,11 @@ It was tested twice. The first version did not help. The second did, on new task
 - **How sure this is.** Pairing the edits by task and model, the exact McNemar test gives p = 0.04 for right edits and p = 0.01 for unwarned wrong edits. Repeats of one task are not independent. Counting whole tasks, five improved and none got worse, which gives p = 0.06. Treat this as promising and small.
 - **Where the gain came from.** With SceneWarden 29 of 36 first attempts were already right. Repairs after a failed check fixed 4 more. The first attempts were graded after the results were known, so this part is exploratory.
 - **What it costs.** Half the edits still ask a person to look, and 16 of those 18 were fine. Haiku's median run took 114 seconds, up from 69.
+- **Round 3, Codex.** 24 new tasks, 16 of them with a hidden dependency, once each way at medium effort and again at low effort. All 96 final edits were right, so there was nothing for the checker to save. No errors in 24 edits still leaves room for a true error rate of up to 14% (95% interval). With SceneWarden, 5 of 48 right edits were flagged for a person and the median run took 38 seconds, up from 35. It caught one wrong first attempt at each effort level, on the same task, and Codex fixed both. Codex alone got that task right the first time.
+- **What round 3 cannot say.** The tasks differ from round 2, and no Claude model has tried them. So the rounds do not compare Codex with Claude, and the round 3 tasks may simply be easier.
 - **Round 1.** Version 0.1 blocked 9 of 21 right edits, so only 12 of 24 were delivered, against 19 of 24 for the AI alone. It also let 3 wrong edits through. Reading those failures led to version 0.2.
 
-The tool was called SceneGate during these tests, so the records use that name. The [protocol](experiment/PROTOCOL.md) records every change of plan, including 18 voided runs and graders deleted by mistake and rewritten before use. Every script, scope and verdict from round 2 is in [experiment/runs_round2](experiment/runs_round2).
+The tool was called SceneGate during these tests, so the records use that name. The [protocol](experiment/PROTOCOL.md) records every change of plan, including 18 voided runs and graders deleted by mistake and rewritten before use. Every script, scope and verdict from round 2 is in [experiment/runs_round2](experiment/runs_round2), and from round 3 in [experiment/runs_round3](experiment/runs_round3).
 
 ## What it catches
 
@@ -38,7 +44,7 @@ It also names hidden links before the edit, such as "Moving Hinged door also mov
 
 ## Try it
 
-You need Python 3.10 or later and Blender. It was built and tested with Blender 5.2.6 on Linux. There is nothing else to install.
+You need Python 3.10 or later and Blender. It was built with Blender 5.2.6 on Linux, and the tests of version 0.2.0 also passed with Blender 5.3.1 on Linux and Windows. There is nothing else to install.
 
 ```
 export SCENEWARDEN_BLENDER=/path/to/blender
@@ -65,7 +71,8 @@ An AI client can use the same steps through `python3 -m scenewarden mcp`. Approv
 ## Limits
 
 - A wrong scope passes. In the one unwarned wrong edit, the AI had decided the floor studs should move with the ladder and wrote that down. A person has to read the scope.
-- The same family of AI built the tool, wrote the tasks and did the edits. The scenes are synthetic. Other models and real production files are untested.
+- The benefit has been shown only for Claude Haiku and Sonnet, in one small round. An AI that rarely makes these mistakes gains nothing measurable here and still pays in time and flags.
+- The same family of AI built the tool, wrote all the tasks and did the edits in rounds 1 and 2. The scenes are synthetic. Real production files are untested.
 - Two tasks turn on a judgement call about what counts as damage. Without them the count is 24 of 30 right alone and 29 of 30 with SceneWarden.
 - It checks structure, positions and settings. It does not judge whether the result looks good.
 - Edit scripts run as normal Python in Blender. SceneWarden keeps the original safe from ordinary mistakes. It is not a sandbox for hostile code.

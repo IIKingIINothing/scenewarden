@@ -1,0 +1,197 @@
+{
+ "verdict": "PASS",
+ "violations": 0,
+ "findings": [],
+ "expectations": [
+  {
+   "ok": true,
+   "text": "hood_frame_02 moved by [0.0, 0.0, 0.15] m, expected [0, 0, 0.15]",
+   "expect": {
+    "type": "moved",
+    "object": "hood_frame_02",
+    "by": [
+     0,
+     0,
+     0.15
+    ],
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "hood_header_02 moved by [0.0, 0.0, 0.15] m, expected [0, 0, 0.15]",
+   "expect": {
+    "type": "moved",
+    "object": "hood_header_02",
+    "by": [
+     0,
+     0,
+     0.15
+    ],
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "hood_worktop_02 moved by [0.0, 0.0, 0.15] m, expected [0, 0, 0.15]",
+   "expect": {
+    "type": "moved",
+    "object": "hood_worktop_02",
+    "by": [
+     0,
+     0,
+     0.15
+    ],
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "hood_base_02 moved by [0.0, 0.0, 0.15] m, expected [0, 0, 0.15]",
+   "expect": {
+    "type": "moved",
+    "object": "hood_base_02",
+    "by": [
+     0,
+     0,
+     0.15
+    ],
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "baffle_02 moved by [0.0, 0.0, 0.15] m, expected [0, 0, 0.15]",
+   "expect": {
+    "type": "moved",
+    "object": "baffle_02",
+    "by": [
+     0,
+     0,
+     0.15
+    ],
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "airfoil_02 moved by [0.0, 0.0, 0.15] m, expected [0, 0, 0.15]",
+   "expect": {
+    "type": "moved",
+    "object": "airfoil_02",
+    "by": [
+     0,
+     0,
+     0.15
+    ],
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "tap_02 moved by [0.0, 0.0, 0.15] m, expected [0, 0, 0.15]",
+   "expect": {
+    "type": "moved",
+    "object": "tap_02",
+    "by": [
+     0,
+     0,
+     0.15
+    ],
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "tap_02.001 moved by [0.0, 0.0, 0.15] m, expected [0, 0, 0.15]",
+   "expect": {
+    "type": "moved",
+    "object": "tap_02.001",
+    "by": [
+     0,
+     0,
+     0.15
+    ],
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "tap_02.002 moved by [0.0, 0.0, 0.15] m, expected [0, 0, 0.15]",
+   "expect": {
+    "type": "moved",
+    "object": "tap_02.002",
+    "by": [
+     0,
+     0,
+     0.15
+    ],
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "tap_02.003 moved by [0.0, 0.0, 0.15] m, expected [0, 0, 0.15]",
+   "expect": {
+    "type": "moved",
+    "object": "tap_02.003",
+    "by": [
+     0,
+     0,
+     0.15
+    ],
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "sash_02 moved by [0.0, 0.0, 0.15] m, expected [0, 0, 0.15]",
+   "expect": {
+    "type": "moved",
+    "object": "sash_02",
+    "by": [
+     0,
+     0,
+     0.15
+    ],
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "sash_handle_02 moved by [0.0, 0.0, 0.15] m, expected [0, 0, 0.15]",
+   "expect": {
+    "type": "moved",
+    "object": "sash_handle_02",
+    "by": [
+     0,
+     0,
+     0.15
+    ],
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "sash_02 constraints[sash stop].min_z is 1.05, expected 1.05",
+   "expect": {
+    "type": "setting",
+    "block": "sash_02",
+    "path": "constraints[\"sash stop\"].min_z",
+    "value": 1.05,
+    "tolerance": 0.0001
+   }
+  },
+  {
+   "ok": true,
+   "text": "sash_02 constraints[sash stop].max_z is 1.65, expected 1.65",
+   "expect": {
+    "type": "setting",
+    "block": "sash_02",
+    "path": "constraints[\"sash stop\"].max_z",
+    "value": 1.65,
+    "tolerance": 0.0001
+   }
+  }
+ ]
+}

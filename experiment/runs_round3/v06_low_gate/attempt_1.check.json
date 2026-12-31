@@ -1,0 +1,81 @@
+{
+ "verdict": "PASS",
+ "violations": 0,
+ "findings": [
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:red_door_L",
+   "text": "red_door_L was added"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:red_door_R",
+   "text": "red_door_R was added"
+  }
+ ],
+ "expectations": [
+  {
+   "ok": true,
+   "text": "red_door_L has colours [[0.8, 0.05, 0.05]], expected [0.8, 0.05, 0.05]",
+   "expect": {
+    "type": "color",
+    "object": "red_door_L",
+    "value": [
+     0.8,
+     0.05,
+     0.05
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "red_door_R has colours [[0.8, 0.05, 0.05]], expected [0.8, 0.05, 0.05]",
+   "expect": {
+    "type": "color",
+    "object": "red_door_R",
+    "value": [
+     0.8,
+     0.05,
+     0.05
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "c20_door_L has colours [[0.03, 0.08, 0.25]], expected [0.03, 0.08, 0.25]",
+   "expect": {
+    "type": "color",
+    "object": "c20_door_L",
+    "value": [
+     0.03,
+     0.08,
+     0.25
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "c20_door_R has colours [[0.03, 0.08, 0.25]], expected [0.03, 0.08, 0.25]",
+   "expect": {
+    "type": "color",
+    "object": "c20_door_R",
+    "value": [
+     0.03,
+     0.08,
+     0.25
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "cont_20.008 moves rigidly with trailer_red",
+   "expect": {
+    "type": "follows",
+    "object": "cont_20.008",
+    "control": "trailer_red"
+   }
+  }
+ ]
+}

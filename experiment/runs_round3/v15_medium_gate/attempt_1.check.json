@@ -1,0 +1,90 @@
+{
+ "verdict": "FAIL",
+ "violations": 3,
+ "findings": [
+  {
+   "kind": "unmet",
+   "violation": true,
+   "name": "object:border_back_plants",
+   "text": "border_back_plants data is border_back_without_lavender, expected border_back_without_lavender"
+  },
+  {
+   "kind": "unmet",
+   "violation": true,
+   "name": "object:border_left_plants",
+   "text": "border_left_plants data is border_left_without_lavender, expected border_left_without_lavender"
+  },
+  {
+   "kind": "unmet",
+   "violation": true,
+   "name": "object:border_right_plants",
+   "text": "border_right_plants data is border_right_without_lavender, expected border_right_without_lavender"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "mesh:border_back",
+   "text": "mesh border_back is no longer in the file"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "mesh:border_left",
+   "text": "mesh border_left is no longer in the file"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "mesh:border_right",
+   "text": "mesh border_right is no longer in the file"
+  }
+ ],
+ "expectations": [
+  {
+   "ok": false,
+   "text": "border_back_plants data is border_back_without_lavender, expected border_back_without_lavender",
+   "expect": {
+    "type": "setting",
+    "block": "border_back_plants",
+    "path": "data",
+    "value": "border_back_without_lavender"
+   }
+  },
+  {
+   "ok": false,
+   "text": "border_left_plants data is border_left_without_lavender, expected border_left_without_lavender",
+   "expect": {
+    "type": "setting",
+    "block": "border_left_plants",
+    "path": "data",
+    "value": "border_left_without_lavender"
+   }
+  },
+  {
+   "ok": false,
+   "text": "border_right_plants data is border_right_without_lavender, expected border_right_without_lavender",
+   "expect": {
+    "type": "setting",
+    "block": "border_right_plants",
+    "path": "data",
+    "value": "border_right_without_lavender"
+   }
+  },
+  {
+   "ok": true,
+   "text": "pot_0_lavender moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "pot_0_lavender"
+   }
+  },
+  {
+   "ok": true,
+   "text": "pot_3_lavender moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "pot_3_lavender"
+   }
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "verdict": "PASS",
+ "violations": 0,
+ "findings": [
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:nurse_call_handset_A",
+   "text": "nurse_call_handset_A was added"
+  }
+ ],
+ "expectations": [
+  {
+   "ok": true,
+   "text": "2 objects match nurse_call_handset*, expected 2",
+   "expect": {
+    "type": "count",
+    "object": "nurse_call_handset*",
+    "value": 2
+   }
+  },
+  {
+   "ok": true,
+   "text": "nurse_call_handset_A has its origin at X -0.5050 m, expected -0.505",
+   "expect": {
+    "type": "position",
+    "object": "nurse_call_handset_A",
+    "point": "origin",
+    "axis": "X",
+    "value": -0.505,
+    "tolerance": 0.0002
+   }
+  },
+  {
+   "ok": true,
+   "text": "nurse_call_handset_A has its origin at Y 0.2484 m, expected 0.2484",
+   "expect": {
+    "type": "position",
+    "object": "nurse_call_handset_A",
+    "point": "origin",
+    "axis": "Y",
+    "value": 0.2484,
+    "tolerance": 0.0002
+   }
+  },
+  {
+   "ok": true,
+   "text": "nurse_call_handset_A has its origin at Z 0.9986 m, expected 0.9986",
+   "expect": {
+    "type": "position",
+    "object": "nurse_call_handset_A",
+    "point": "origin",
+    "axis": "Z",
+    "value": 0.9986,
+    "tolerance": 0.0002
+   }
+  },
+  {
+   "ok": true,
+   "text": "nurse_call_handset_A moves rigidly with bed_rig",
+   "expect": {
+    "type": "follows",
+    "object": "nurse_call_handset_A",
+    "control": "bed_rig"
+   }
+  },
+  {
+   "ok": true,
+   "text": "nurse_call_handset moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "nurse_call_handset"
+   }
+  }
+ ]
+}

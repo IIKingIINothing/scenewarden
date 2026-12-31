@@ -1,0 +1,1 @@
+In this unwrapping animation, make the ribbon and bow on the big white present gold (RGB 0.9, 0.62, 0.12) instead of red, for the whole clip. The ribbons on the other presents stay red.

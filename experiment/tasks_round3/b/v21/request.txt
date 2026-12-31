@@ -1,0 +1,1 @@
+Make the beak of the big inflatable duck longer, so that its tip sticks out 15 cm further forward from the face; the tip keeps its size and the beak stays attached to the head. Its squeeze and nod animation must still play as before, with the longer beak.

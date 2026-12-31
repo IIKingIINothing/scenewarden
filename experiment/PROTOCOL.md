@@ -99,3 +99,21 @@ Rules added for the counted runs, the same for both arms:
 * Codex's printed event list can leave out some tool calls. So the runs are made without `--ephemeral`, Codex's own saved session file is kept for each run, and the two rules above are checked against that file as well as the printed list. If the saved file turns out to be incomplete too, the results say that these checks may have missed something.
 
 Limit on use: the runs share a personal weekly allowance, so the batch starts no new run once 25% of it is used. The order is shuffled. If it stops early, the remaining runs are finished later in the same order. If they are never finished, only tasks with both arms complete are compared, and the results say how many.
+
+### Round 3 results, written after grading
+
+All 96 counted runs finished: 48 at medium effort and 48 at low effort. None was repeated, cut off or refused by the sandbox. The batch stayed under the limit on use.
+
+| Effort | Arm | Right | Wrong | Flagged for a person | First attempt right | Median seconds |
+|---|---|---|---|---|---|---|
+| medium (primary) | plain | 24 of 24 | 0 | not applicable | 24 | 35 |
+| medium (primary) | gate | 24 of 24 | 0 | 2 | 23 | 38.5 |
+| low | plain | 24 of 24 | 0 | not applicable | 24 | 35 |
+| low | gate | 24 of 24 | 0 | 3 | 23 | 38 |
+
+* No pair differed, so the exact McNemar test gives p = 1. The exact 95% interval for the error rate is 0 to 14% in every row. Results are the same for the 16 tasks with a hidden dependency and the 8 without.
+* The gate arm took longer by a median of 4 seconds at medium effort (95% interval 0 to 7) and 5 seconds at low effort (0 to 8).
+* No grader was changed. A perfect score is suspicious, so the graders were tried again on the unedited scenes as Codex received them, and all 24 rejected them. When the tasks were written, the graders also rejected every planted wrong edit.
+* Every run's printed list and session file were searched for other runs, the task sources, the graders and Codex's own records. No run opened any of them.
+* The checker stopped 7 first attempts. Two were wrong, both on v20, where the roofs of two towers ended up too low. Five were right: in three the AI's own scope or expected value was off, one expected value could not be measured because the mesh had been replaced, and one was a fault in SceneWarden, which compared a mesh with its name and called them different. That fault is fixed after this round, with a test.
+* The tasks had not been tried on a weaker model first, so nothing shows how hard they are. That was a gap in the plan.

@@ -1,0 +1,214 @@
+{
+ "verdict": "PASS",
+ "violations": 0,
+ "findings": [],
+ "expectations": [
+  {
+   "ok": true,
+   "text": "goal_N_backbar moved by [0.0, 2.0, 0.0] m, expected [0, 2, 0]",
+   "expect": {
+    "object": "goal_N_backbar",
+    "type": "moved",
+    "by": [
+     0,
+     2,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "goal_N_bar moved by [0.0, 2.0, 0.0] m, expected [0, 2, 0]",
+   "expect": {
+    "object": "goal_N_bar",
+    "type": "moved",
+    "by": [
+     0,
+     2,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "goal_N_net moved by [0.0, 2.0, 0.0] m, expected [0, 2, 0]",
+   "expect": {
+    "object": "goal_N_net",
+    "type": "moved",
+    "by": [
+     0,
+     2,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "goal_N_postL moved by [0.0, 2.0, 0.0] m, expected [0, 2, 0]",
+   "expect": {
+    "object": "goal_N_postL",
+    "type": "moved",
+    "by": [
+     0,
+     2,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "goal_N_postR moved by [0.0, 2.0, 0.0] m, expected [0, 2, 0]",
+   "expect": {
+    "object": "goal_N_postR",
+    "type": "moved",
+    "by": [
+     0,
+     2,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "goal_N_sideL moved by [0.0, 2.0, 0.0] m, expected [0, 2, 0]",
+   "expect": {
+    "object": "goal_N_sideL",
+    "type": "moved",
+    "by": [
+     0,
+     2,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "goal_N_sideR moved by [0.0, 2.0, 0.0] m, expected [0, 2, 0]",
+   "expect": {
+    "object": "goal_N_sideR",
+    "type": "moved",
+    "by": [
+     0,
+     2,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "goal_N_stayL moved by [0.0, 2.0, 0.0] m, expected [0, 2, 0]",
+   "expect": {
+    "object": "goal_N_stayL",
+    "type": "moved",
+    "by": [
+     0,
+     2,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "goal_N_stayR moved by [0.0, 2.0, 0.0] m, expected [0, 2, 0]",
+   "expect": {
+    "object": "goal_N_stayR",
+    "type": "moved",
+    "by": [
+     0,
+     2,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "hk_N_mid moved by [0.0, 2.0, 0.0] m, expected [0, 2, 0]",
+   "expect": {
+    "object": "hk_N_mid",
+    "type": "moved",
+    "by": [
+     0,
+     2,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "hk_N_top_L moved by [0.0, 2.0, 0.0] m, expected [0, 2, 0]",
+   "expect": {
+    "object": "hk_N_top_L",
+    "type": "moved",
+    "by": [
+     0,
+     2,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "hk_N_top_R moved by [0.0, 2.0, 0.0] m, expected [0, 2, 0]",
+   "expect": {
+    "object": "hk_N_top_R",
+    "type": "moved",
+    "by": [
+     0,
+     2,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "goalline_N moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "object": "goalline_N",
+    "type": "unmoved"
+   }
+  },
+  {
+   "ok": true,
+   "text": "goal_S_net moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "object": "goal_S_net",
+    "type": "unmoved"
+   }
+  },
+  {
+   "ok": true,
+   "text": "centre_circle moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "object": "centre_circle",
+    "type": "unmoved"
+   }
+  },
+  {
+   "ok": true,
+   "text": "goal_N_net moves partly with hk_N_mid",
+   "expect": {
+    "type": "follows",
+    "object": "goal_N_net",
+    "control": "hk_N_mid"
+   }
+  },
+  {
+   "ok": true,
+   "text": "goal_N_net moves partly with hk_N_top_L",
+   "expect": {
+    "type": "follows",
+    "object": "goal_N_net",
+    "control": "hk_N_top_L"
+   }
+  },
+  {
+   "ok": true,
+   "text": "goal_N_net moves partly with hk_N_top_R",
+   "expect": {
+    "type": "follows",
+    "object": "goal_N_net",
+    "control": "hk_N_top_R"
+   }
+  }
+ ]
+}

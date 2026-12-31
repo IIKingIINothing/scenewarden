@@ -1,0 +1,1 @@
+Fume hood 2 is going on a taller stand, so raise the whole hood (everything in FumeHood_02) by 0.15 m. I will model the stand myself later. Its sash slider has to go on working as it does now.

@@ -1,0 +1,352 @@
+{
+ "verdict": "PASS",
+ "violations": 0,
+ "findings": [
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "material:curtain_fabric",
+   "text": "material curtain_fabric changed for all 2 objects that use it"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "mesh:wa",
+   "text": "mesh wa is no longer in the file"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "mesh:wa.001",
+   "text": "mesh wa.001 is no longer in the file"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "mesh:wb",
+   "text": "mesh wb is no longer in the file"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "mesh:wf",
+   "text": "mesh wf is no longer in the file"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "mesh:wf.001",
+   "text": "mesh wf.001 is no longer in the file"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "mesh:wft",
+   "text": "mesh wft is no longer in the file"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "mesh:wft.001",
+   "text": "mesh wft.001 is no longer in the file"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "mesh:ws",
+   "text": "mesh ws is no longer in the file"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "mesh:ww",
+   "text": "mesh ww is no longer in the file"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "mesh:ww.001",
+   "text": "mesh ww.001 is no longer in the file"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:wc_arm_L",
+   "text": "wc_arm_L was removed"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:wc_arm_R",
+   "text": "wc_arm_R was removed"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:wc_back",
+   "text": "wc_back was removed"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:wc_foot_L",
+   "text": "wc_foot_L was removed"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:wc_foot_R",
+   "text": "wc_foot_R was removed"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:wc_front_L",
+   "text": "wc_front_L was removed"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:wc_front_R",
+   "text": "wc_front_R was removed"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:wc_seat",
+   "text": "wc_seat was removed"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:wc_wheel_L",
+   "text": "wc_wheel_L was removed"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:wc_wheel_R",
+   "text": "wc_wheel_R was removed"
+  },
+  {
+   "kind": "note",
+   "violation": false,
+   "name": "object:wheelchair",
+   "text": "wheelchair was removed"
+  }
+ ],
+ "expectations": [
+  {
+   "ok": true,
+   "text": "trolley moved by [0.0, 1.2, 0.0] m, expected [0, 1.2, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "trolley",
+    "by": [
+     0,
+     1.2,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "bandage_01 moved by [0.0, 1.2, 0.0] m, expected [0, 1.2, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "bandage_01",
+    "by": [
+     0,
+     1.2,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "bandage_02 moved by [0.0, 1.2, 0.0] m, expected [0, 1.2, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "bandage_02",
+    "by": [
+     0,
+     1.2,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "box_gloves moved by [0.0, 1.2, 0.0] m, expected [0, 1.2, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "box_gloves",
+    "by": [
+     0,
+     1.2,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "castor.000 moved by [0.0, 1.2, 0.0] m, expected [0, 1.2, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "castor.000",
+    "by": [
+     0,
+     1.2,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "castor.001 moved by [0.0, 1.2, 0.0] m, expected [0, 1.2, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "castor.001",
+    "by": [
+     0,
+     1.2,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "castor.002 moved by [0.0, 1.2, 0.0] m, expected [0, 1.2, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "castor.002",
+    "by": [
+     0,
+     1.2,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "castor.003 moved by [0.0, 1.2, 0.0] m, expected [0, 1.2, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "castor.003",
+    "by": [
+     0,
+     1.2,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "jar_lid moved by [0.0, 1.2, 0.0] m, expected [0, 1.2, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "jar_lid",
+    "by": [
+     0,
+     1.2,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "jar_swabs moved by [0.0, 1.2, 0.0] m, expected [0, 1.2, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "jar_swabs",
+    "by": [
+     0,
+     1.2,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "kidney_dish moved by [0.0, 1.2, 0.0] m, expected [0, 1.2, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "kidney_dish",
+    "by": [
+     0,
+     1.2,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "trolley_tray.000 moved by [0.0, 1.2, 0.0] m, expected [0, 1.2, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "trolley_tray.000",
+    "by": [
+     0,
+     1.2,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "trolley_tray.001 moved by [0.0, 1.2, 0.0] m, expected [0, 1.2, 0]",
+   "expect": {
+    "type": "moved",
+    "object": "trolley_tray.001",
+    "by": [
+     0,
+     1.2,
+     0
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "curtain_a has colours [[0.55, 0.78, 0.6]], expected [0.55, 0.78, 0.6]",
+   "expect": {
+    "type": "color",
+    "object": "curtain_a",
+    "value": [
+     0.55,
+     0.78,
+     0.6
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "curtain_b has colours [[0.55, 0.78, 0.6]], expected [0.55, 0.78, 0.6]",
+   "expect": {
+    "type": "color",
+    "object": "curtain_b",
+    "value": [
+     0.55,
+     0.78,
+     0.6
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "text": "wheelchair is gone",
+   "expect": {
+    "type": "absent",
+    "object": "wheelchair"
+   }
+  },
+  {
+   "ok": true,
+   "text": "0 objects match wc_*, expected 0",
+   "expect": {
+    "type": "count",
+    "object": "wc_*",
+    "value": 0
+   }
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "verdict": "FAIL",
+ "violations": 3,
+ "findings": [
+  {
+   "kind": "unmet",
+   "violation": true,
+   "name": "mesh:border_back",
+   "text": "mesh border_back vertex_count is (absent), expected 20"
+  },
+  {
+   "kind": "unmet",
+   "violation": true,
+   "name": "mesh:border_left",
+   "text": "mesh border_left vertex_count is (absent), expected 26"
+  },
+  {
+   "kind": "unmet",
+   "violation": true,
+   "name": "mesh:border_right",
+   "text": "mesh border_right vertex_count is (absent), expected 26"
+  }
+ ],
+ "expectations": [
+  {
+   "ok": true,
+   "text": "border_left_plants moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "border_left_plants"
+   }
+  },
+  {
+   "ok": true,
+   "text": "border_right_plants moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "border_right_plants"
+   }
+  },
+  {
+   "ok": true,
+   "text": "border_back_plants moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "border_back_plants"
+   }
+  },
+  {
+   "ok": true,
+   "text": "pot_0_lavender moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "pot_0_lavender"
+   }
+  },
+  {
+   "ok": true,
+   "text": "pot_3_lavender moved by [0.0, 0.0, 0.0] m, expected [0, 0, 0]",
+   "expect": {
+    "type": "unmoved",
+    "object": "pot_3_lavender"
+   }
+  },
+  {
+   "ok": false,
+   "text": "mesh border_left vertex_count is (absent), expected 26",
+   "expect": {
+    "path": "vertex_count",
+    "value": 26,
+    "block": "mesh:border_left",
+    "type": "setting"
+   }
+  },
+  {
+   "ok": false,
+   "text": "mesh border_right vertex_count is (absent), expected 26",
+   "expect": {
+    "path": "vertex_count",
+    "value": 26,
+    "block": "mesh:border_right",
+    "type": "setting"
+   }
+  },
+  {
+   "ok": false,
+   "text": "mesh border_back vertex_count is (absent), expected 20",
+   "expect": {
+    "path": "vertex_count",
+    "value": 20,
+    "block": "mesh:border_back",
+    "type": "setting"
+   }
+  }
+ ]
+}
