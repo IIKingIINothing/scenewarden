@@ -96,3 +96,6 @@ Rules added for the counted runs, the same for both arms:
 * A run in which Codex worked but every command it tried was refused by the sandbox is a setup failure. It is repeated from a fresh folder and listed. A run with no edit for any other reason counts as it stands.
 * A run that was cut off by the machine (app closed, restart, power) is repeated from a fresh folder and listed.
 * The sandbox does not stop Codex from reading other folders; only the instructions do. Every run's record is searched for paths outside its own folder. A run that opened another run's folder or the task sources is listed, and the results are given with and without it.
+* Codex's printed event list can leave out some tool calls. So the runs are made without `--ephemeral`, Codex's own saved session file is kept for each run, and the two rules above are checked against that file as well as the printed list. If the saved file turns out to be incomplete too, the results say that these checks may have missed something.
+
+Limit on use: the runs share a personal weekly allowance, so the batch starts no new run once 25% of it is used. The order is shuffled. If it stops early, the remaining runs are finished later in the same order. If they are never finished, only tasks with both arms complete are compared, and the results say how many.
