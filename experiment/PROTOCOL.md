@@ -61,3 +61,5 @@ Before any round 2 run, a dry run on a round 1 scene showed that a wildcard in a
 | `frozen-1` | 3a62a2d7276005a475874240f0cf737f603a172b |
 | `frozen-2` | bfb787edafcfe53c8d21779a7d5201f624b909f0 |
 | `frozen-2b`, used for every round 2 run | 8489fcd4cf50c8a0eacf37b720b682ec0b1c402b |
+
+On December 30, 2026 a private link was removed from the commit messages, which changed every commit id. The table gives the new ids. The files in each frozen commit, its author and its dates are unchanged.
