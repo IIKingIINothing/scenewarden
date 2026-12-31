@@ -81,3 +81,18 @@ On December 30, 2026 a private link was removed from the commit messages, which 
 **Grader errors.** Every wrong edit is read by hand. A grader changes only if it is wrong by the wording of the request, for both arms, and results are given both before and after the change.
 
 **Setup check.** Both arms run once on a round 1 task to prove the setup works. Those runs are not counted.
+
+### Round 3 setup notes, written before the first counted run
+
+Practice on the round 1 task (not counted) found two setup faults on Windows, and both were fixed without changing the tasks, the instructions or SceneWarden:
+
+* `run.py` passes `-c windows.sandbox=elevated`, because leaving out the user's Codex settings also left out the setting that lets its sandbox run commands. The sandbox stays on.
+* `do.cmd` uses the Python that ships with Blender 5.3.1, which the sandbox account can read.
+
+After that, one plain and two gate practice runs finished with a saved edit. Four earlier practice runs failed on these faults.
+
+Rules added for the counted runs, the same for both arms:
+
+* A run in which Codex worked but every command it tried was refused by the sandbox is a setup failure. It is repeated from a fresh folder and listed. A run with no edit for any other reason counts as it stands.
+* A run that was cut off by the machine (app closed, restart, power) is repeated from a fresh folder and listed.
+* The sandbox does not stop Codex from reading other folders; only the instructions do. Every run's record is searched for paths outside its own folder. A run that opened another run's folder or the task sources is listed, and the results are given with and without it.
