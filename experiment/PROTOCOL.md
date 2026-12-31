@@ -63,3 +63,21 @@ Before any round 2 run, a dry run on a round 1 scene showed that a wildcard in a
 | `frozen-2b`, used for every round 2 run | 8489fcd4cf50c8a0eacf37b720b682ec0b1c402b |
 
 On December 30, 2026 a private link was removed from the commit messages, which changed every commit id. The table gives the new ids. The files in each frozen commit, its author and its dates are unchanged.
+
+# Round 3, written before any round 3 run
+
+**Question.** Does the checker help an AI from another company, on another system? Codex (OpenAI) runs on a Windows PC with Blender 5.3.1. The checker is unchanged since round 2 apart from the rename: commit 33678273282bb1150884b54493a2a42049c9ee51.
+
+**Tasks.** 24 new ones, written by two more independent Claude Opus sessions that were told not to look at the tool. 16 have a hidden dependency and 8 have none. The brief asked for tasks with no judgement calls, the main fault of round 2. The tool's author wrote the brief and has not read the tasks or graders. All reference edits graded as intended in Blender 5.3.1 on Linux. sha256 of the task archive: f6c608c521f49a7a65edeb652f6484ee78453aac33e7e491377d4eea522408b9.
+
+**Arms.** plain and gate, with round 2's instructions. Only the command prefix and the tool's name differ.
+
+**Runs.** gpt-6.3-astra through codex exec at medium effort, once per task and arm: 48 runs. The user's settings, rules and memories are off, and each run has its own folder. A run that ends before reaching the model, for example at a usage limit, is not a result and is repeated from a fresh folder. A run over 30 minutes counts as it stands. If the allowance permits, the same 48 are repeated at low effort and reported separately, whatever medium shows.
+
+**Outcomes.** As in round 2. (a) Correct final edits per arm. (b) Wrong edits with no warning. Also right edits flagged or held, time and tokens, and results split by tasks with and without a hidden dependency. The medium runs are primary.
+
+**Analysis.** The task is the unit, with one pair each, so the exact McNemar test applies directly. A bootstrap over tasks gives the interval. Grading runs on Linux in Blender 5.3.1 after all runs of an effort level finish.
+
+**Grader errors.** Every wrong edit is read by hand. A grader changes only if it is wrong by the wording of the request, for both arms, and results are given both before and after the change.
+
+**Setup check.** Both arms run once on a round 1 task to prove the setup works. Those runs are not counted.
